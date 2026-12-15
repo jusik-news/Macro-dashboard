@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15 17:44 KST",
- "generated_iso": "2026-12-15T17:44:22+09:00",
+ "generated_at": "2026-12-15 17:46 KST",
+ "generated_iso": "2026-12-15T17:46:16+09:00",
  "tickers": {
   "PLTR": {
    "symbol": "PLTR",
@@ -234,8 +234,8 @@
       "revenue": 275750000000,
       "eps": 175.09,
       "analysts": 43,
-      "source": "DeltaScreener (Financial Modeling Prep 컨센서스, 2026-12-12 조회)",
-      "as_of": "2026-12-12"
+      "source": "StockAnalysis.com (2026-12-15 조회)",
+      "as_of": "2026-12-15"
      },
      {
       "year": 2028,
