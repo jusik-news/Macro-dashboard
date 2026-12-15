@@ -808,6 +808,225 @@
     color: var(--ink-muted);
   }
   .notice strong { color: var(--ink); }
+  /* ---------- 상단 탭: 거시·매크로 / 종목 ---------- */
+  .tabs-main {
+    display: flex;
+    gap: 5px;
+    padding: 4px;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .tabs-main button {
+    flex: 1 1 0;
+    min-width: 0;
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--ink-muted);
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    padding: 10px 6px;
+    border-radius: 9px;
+    cursor: pointer;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .tabs-main button.active {
+    background: var(--surface);
+    color: var(--ink);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.10);
+  }
+
+  /* ---------- 종목 검색 · 밸류에이션 ---------- */
+  .stk-search-row { display: flex; gap: 8px; }
+  .stk-input {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 11px 12px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--ink);
+    font-family: var(--mono);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .stk-input::placeholder {
+    color: var(--ink-muted);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-transform: none;
+  }
+  .stk-input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .stk-go {
+    padding: 11px 16px;
+    border: 0;
+    border-radius: 10px;
+    background: var(--ink);
+    color: var(--bg);
+    font-family: var(--sans);
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .chip {
+    appearance: none;
+    cursor: pointer;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-family: var(--mono);
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+  .chip.active { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+  .stk-msg {
+    margin-top: 10px;
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: var(--ink);
+    background: var(--warn-soft);
+    border: 1px dashed var(--line);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+
+  .stk-cols { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  @media (min-width: 900px) {
+    .stk-cols { grid-template-columns: 1fr 1fr; align-items: start; }
+    .stk-cols > .card.span2 { grid-column: 1 / -1; }
+  }
+
+  .stk-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .stk-name { font-size: 18px; font-weight: 800; letter-spacing: -0.02em; }
+  .stk-sub { font-size: 11.5px; color: var(--ink-muted); margin-top: 3px; line-height: 1.45; }
+  .stk-price { text-align: right; font-family: var(--mono); margin-left: auto; }
+  .stk-price b { font-size: 25px; font-weight: 800; letter-spacing: -0.02em; }
+  .stk-chg { font-size: 13px; font-weight: 700; margin-top: 1px; }
+  .stk-up { color: var(--bad); }
+  .stk-down { color: var(--cool); }
+  .stk-flat { color: var(--ink-muted); }
+
+  .stk-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 14px;
+  }
+  @media (min-width: 560px) { .stk-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (min-width: 980px) { .stk-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .stk-kv { background: var(--surface-2); border-radius: 10px; padding: 9px 10px; min-width: 0; }
+  .stk-kv .k { font-size: 10.5px; color: var(--ink-muted); font-weight: 700; letter-spacing: 0.01em; }
+  .stk-kv .v {
+    font-family: var(--mono);
+    font-size: 15px;
+    font-weight: 700;
+    margin-top: 2px;
+    word-break: break-word;
+    line-height: 1.25;
+  }
+  .stk-kv .s { font-size: 10.5px; color: var(--ink-muted); margin-top: 2px; }
+
+  .stk-verdict {
+    margin-top: 12px;
+    font-size: 12.5px;
+    line-height: 1.7;
+    background: var(--accent-soft);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .stk-verdict b { font-weight: 800; }
+
+  .tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table.stk-tbl { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 100%; }
+  .stk-tbl th, .stk-tbl td {
+    padding: 7px 6px;
+    text-align: right;
+    border-bottom: 1px solid var(--line);
+    white-space: nowrap;
+  }
+  .stk-tbl th:first-child, .stk-tbl td:first-child {
+    text-align: left;
+    font-weight: 700;
+    padding-left: 0;
+  }
+  .stk-tbl thead th { font-size: 11px; color: var(--ink-muted); font-weight: 700; padding-bottom: 5px; }
+  .stk-tbl .num { font-family: var(--mono); }
+  .stk-tbl tbody tr:last-child td { border-bottom: 0; }
+  .stk-tbl td.est { background: var(--accent-soft); }
+  .stk-tbl thead th.est { color: var(--accent); }
+  .stk-tbl .dimv { color: var(--ink-muted); }
+
+  .sim-years { display: flex; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; }
+  .sim-row {
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: 8px;
+    align-items: center;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .sim-row:last-of-type { border-bottom: 0; }
+  .sim-lab { font-family: var(--mono); font-size: 12px; font-weight: 700; color: var(--ink-muted); }
+  .sim-ctl { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .sim-ctl input {
+    width: 100%;
+    min-width: 0;
+    padding: 7px 8px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--surface);
+    color: var(--ink);
+    font-family: var(--mono);
+    font-size: 13.5px;
+    font-weight: 700;
+  }
+  .sim-ctl input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .sim-base { font-size: 10.5px; color: var(--ink-muted); font-family: var(--mono); }
+  .sim-out { text-align: right; min-width: 0; }
+  .sim-out b { font-family: var(--mono); font-size: 15px; display: block; }
+  .sim-out span { font-family: var(--mono); font-size: 11.5px; font-weight: 700; }
+  .sim-sum {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: var(--surface-2);
+    font-size: 12.5px;
+    line-height: 1.6;
+  }
+  .sim-sum b { font-family: var(--mono); font-size: 15px; }
+
+  .news-item {
+    display: block;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--line);
+    text-decoration: none;
+    color: inherit;
+  }
+  .news-item:last-child { border-bottom: 0; }
+  .news-item:hover .news-t { text-decoration: underline; }
+  .news-t { font-size: 13px; font-weight: 600; line-height: 1.45; }
+  .news-m { font-size: 11px; color: var(--ink-muted); margin-top: 3px; font-family: var(--mono); }
+
+  .stk-src { font-size: 11px; line-height: 1.65; color: var(--ink-muted); }
+  .stk-src b { color: var(--ink); }
 </style>
 </head>
 <body>
@@ -819,10 +1038,16 @@
     </div>
     <div class="meta">
       <span>기준 2026-12-14 08:04 KST·수집</span>
-      <span class="pill"><span class="dot"></span>리플레이션 · 확장 후반</span>
+      <span class="pill" id="macroPill"><span class="dot"></span>리플레이션 · 확장 후반</span>
     </div>
   </header>
 
+    <nav class="tabs-main" role="tablist" aria-label="대시보드 화면 선택">
+    <button type="button" class="active" data-tab="macro">🌐 거시·매크로 국면</button>
+    <button type="button" data-tab="stock">📊 종목 검색·밸류에이션</button>
+  </nav>
+
+  <div id="panel-macro">
   <section class="main-grid">
     <div class="card">
       <div class="card-head">
@@ -927,6 +1152,21 @@
   </section>
 
   <section class="ind-grid" id="indGrid"></section>
+
+  </div>
+
+  <div id="panel-stock" hidden>
+    <section class="card">
+      <div class="stk-search-row">
+        <input class="stk-input" id="stkInput" type="search" autocomplete="off" spellcheck="false"
+               placeholder="티커 입력 (예: PLTR, MU)" aria-label="종목 티커 검색" />
+        <button class="stk-go" id="stkGo" type="button">조회</button>
+      </div>
+      <div class="chip-row" id="stkChips"></div>
+      <div class="stk-msg" id="stkMsg" hidden></div>
+    </section>
+    <div class="stk-cols" id="stkBody"></div>
+  </div>
 
   <div class="footnote">
     • <strong>10월 CPI YoY 공백 안내:</strong> 2025년 10월 미국 정부 셧다운으로 조사 지수가 비어 있어 BLS가 10월 YoY를 발표하지 않았습니다(직전 9월 YoY +3.74%, 근원 +2.56%). 11월분(12/10)부터 정상 산출됩니다.<br>
@@ -1464,6 +1704,465 @@ const LIVE = {
   renderMatrix();
   renderCycle();
   renderIndicators();
+
+  /* STOCKS-DATA-START */
+const STOCKS_DATA = {"generated_at":"2026-12-15 17:42 KST","generated_iso":"2026-12-15T17:42:26+09:00","tickers":{"PLTR":{"symbol":"PLTR","name":"Palantir Technologies","sector":"소프트웨어 · AI 데이터 분석","peer_group":"software","fiscal_note":"12월 결산","note":null,"price":{"value":175.89,"change_abs":-3.94,"change_pct":-2.19,"close_note":"Dec 14, 2026, 4:00 PM EST"},"market_cap":423810000000.0,"enterprise_value":413470000000.0,"shares_out":2410000000.0,"float":2120000000.0,"short":{"interest":52660000.0,"pct_float":2.49,"pct_shares":2.19,"days_to_cover":2.04},"multiples":{"pe_ttm":123.9,"pe_fwd":76.3,"ps":58.15,"ps_fwd":35.51,"pb":37.74,"peg":1.29,"p_fcf":104.54},"ttm":{"revenue":7290000000.0,"eps":1.42,"net_income":3670000000.0,"fcf":4050000000.0,"gross_margin":84.74,"profit_margin":50.34,"roe":40.91},"balance":{"basis":"TTM","period":"2026-09-30","cash":10562000000.0,"total_assets":13413000000.0,"total_liabilities":2068000000.0,"equity":11345000000.0,"total_debt":225270000.0,"net_cash":10336000000.0,"bps":4.66,"shares":2409000000.0,"current_assets":12768000000.0,"current_liabilities":1798000000.0},"estimates":{"years":[{"year":2025,"label":"2025A","is_estimate":false,"revenue":4480000000,"eps":0.75,"analysts":null,"source":"StockAnalysis.com (2026-12-15 조회)","as_of":"2026-12-15"},{"year":2026,"label":"2026E","is_estimate":true,"revenue":8550000000,"eps":1.71,"analysts":33,"source":"StockAnalysis.com (2026-12-15 조회)","as_of":"2026-12-15"},{"year":2027,"label":"2027E","is_estimate":true,"revenue":13230000000,"eps":2.54,"analysts":26,"source":"DeltaScreener (Financial Modeling Prep 컨센서스, 2026-12-09 조회)","as_of":"2026-12-09"},{"year":2028,"label":"2028E","is_estimate":true,"revenue":19460000000,"eps":3.8,"analysts":25,"source":"DeltaScreener (Financial Modeling Prep 컨센서스, 2026-12-09 조회)","as_of":"2026-12-09"},{"year":2029,"label":"2029E","is_estimate":true,"revenue":31670000000,"eps":6.4,"analysts":12,"source":"DeltaScreener (Financial Modeling Prep 컨센서스, 2026-12-09 조회)","as_of":"2026-12-09"}]},"growth":{"rev_3y":63.06,"eps_3y":70.73},"target":{"mean":223.06,"rating":"Buy"},"earnings_date":"Feb 1, 2027","news":[{"title":"Dan Ives Says Palantir’s AI Play Is About 'Giving Customers The Use Cases'— 'Karp’s Been That Sort Of Flashlight In A Dark Tunnel’","publisher":"Stocktwits","date":"2026-12-15","url":"https://stocktwits.com/news-articles/markets/equity/dan-ives-palantir-ai-enterprise-use-cases-pltr-stock/cN5UNpJRaG5"},{"title":"Palantir Among Early Winners From Congress' Stop-Gap Funding Bill","publisher":"Yahoo Finance","date":"2026-12-15","url":"https://finance.yahoo.com/m/86746555-d809-3e0f-a219-f56e987e7771/palantir-among-early-winners.html"},{"title":"Cathie Wood Is Pulling Millions From Palantir and Cloudflare Stocks. Here’s Why.","publisher":"Barchart","date":"2026-12-14","url":"https://www.barchart.com/story/news/9273436/cathie-wood-is-pulling-millions-from-palantir-and-cloudflare-stocks-heres-why"},{"title":"Is Palantir Stock Really Safe As Tech Falls?","publisher":"trefis.com","date":"2026-12-14","url":"https://www.trefis.com/stock/pltr/articles/634561/is-palantir-stock-really-safe-as-tech-falls/2026-12-14"},{"title":"Will Palantir Be Paying a Dividend in 5 Years?","publisher":"Motley Fool","date":"2026-12-14","url":"https://www.fool.com/investing/2026/12/13/will-palantir-be-paying-a-dividend-in-5-years/"}],"sources":{"quote_multiples":"StockAnalysis.com /statistics/ (가격·배수·공매도·TTM)","balance":"StockAnalysis.com /financials/balance-sheet/ (최근 분기·회계연도)","estimates_2026":"StockAnalysis.com /forecast/ (S&P Global 컨센서스)","estimates_out_years":"notes/stocks_manual.json (DeltaScreener=Financial Modeling Prep 컨센서스)","news":"Yahoo Finance 헤드라인 RSS"}},"MU":{"symbol":"MU","name":"Micron Technology","sector":"반도체 · 메모리(HBM/D램/낸드)","peer_group":"semiconductor","fiscal_note":"8월 결산 — FY2027E는 2027년 8월 마감 회계연도","note":null,"price":{"value":739.65,"change_abs":-17.1,"change_pct":-2.26,"close_note":"Dec 14, 2026, 4:00 PM EST"},"market_cap":839450000000.0,"enterprise_value":771180000000.0,"shares_out":1130000000.0,"float":1130000000.0,"short":{"interest":24410000.0,"pct_float":2.16,"pct_shares":2.15,"days_to_cover":0.65},"multiples":{"pe_ttm":9.95,"pe_fwd":4.23,"ps":6.3,"ps_fwd":3.04,"pb":6.05,"peg":0.05,"p_fcf":14.24},"ttm":{"revenue":133190000000.0,"eps":74.33,"net_income":84970000000.0,"fcf":58960000000.0,"gross_margin":80.72,"profit_margin":63.8,"roe":88.26},"balance":{"basis":"FY 2026","period":"2026-09-03","cash":43434000000.0,"total_assets":195888000000.0,"total_liabilities":57510000000.0,"equity":138378000000.0,"total_debt":5179000000.0,"net_cash":68274000000.0,"bps":122.35,"shares":1131000000.0,"current_assets":91070000000.0,"current_liabilities":27482000000.0},"estimates":{"years":[{"year":2026,"label":"2026A","is_estimate":false,"revenue":133190000000,"eps":75.52,"analysts":null,"source":"StockAnalysis.com (2026-12-15 조회)","as_of":"2026-12-15"},{"year":2027,"label":"2027E","is_estimate":true,"revenue":275750000000,"eps":175.09,"analysts":43,"source":"DeltaScreener (Financial Modeling Prep 컨센서스, 2026-12-12 조회)","as_of":"2026-12-12"},{"year":2028,"label":"2028E","is_estimate":true,"revenue":319450000000,"eps":206.48,"analysts":31,"source":"DeltaScreener (Financial Modeling Prep 컨센서스, 2026-12-12 조회)","as_of":"2026-12-12"},{"year":2029,"label":"2029E","is_estimate":true,"revenue":312130000000,"eps":194.31,"analysts":16,"source":"DeltaScreener (Financial Modeling Prep 컨센서스, 2026-12-12 조회)","as_of":"2026-12-12"}]},"growth":{"rev_3y":32.8,"eps_3y":37.12},"target":{"mean":1394.58,"rating":"Strong Buy"},"earnings_date":"Dec 17, 2026","news":[{"title":"SK Hynix Reportedly Plans a Chip Plant in Ohio. Here's My Take on Micron Stock Now.","publisher":"Motley Fool","date":"2026-12-15","url":"https://www.fool.com/investing/2026/12/14/sk-hynix-reportedly-plans-a-chip-plant-in-ohio-here-s-my-take-on-micron-stock-now/"},{"title":"AI Is at “the Cusp of Recursive Self-Improvement,” Says Micron’s CEO. He Needs That to Keep Demand Running Hot","publisher":"TIKR","date":"2026-12-15","url":"https://www.tikr.com/blog/ai-is-at-the-cusp-of-recursive-self-improvement-says-microns-ceo-he-needs-that-to-keep-demand-running-hot?ref=yahoofinance"},{"title":"Micron Has Tumbled Since June: Why Rosenblatt Still Sees 157% Upside","publisher":"TIKR","date":"2026-12-15","url":"https://www.tikr.com/blog/micron-has-tumbled-since-june-why-rosenblatt-still-sees-157-upside?ref=yahoofinance"},{"title":"Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade","publisher":"Motley Fool","date":"2026-12-15","url":"https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/"},{"title":"Why Did Micron Stock Pop Today?","publisher":"Motley Fool","date":"2026-12-15","url":"https://www.fool.com/investing/2026/12/14/why-did-micron-stock-pop-today/"}],"sources":{"quote_multiples":"StockAnalysis.com /statistics/ (가격·배수·공매도·TTM)","balance":"StockAnalysis.com /financials/balance-sheet/ (최근 분기·회계연도)","estimates_2026":"StockAnalysis.com /forecast/ (S&P Global 컨센서스)","estimates_out_years":"notes/stocks_manual.json (DeltaScreener=Financial Modeling Prep 컨센서스)","news":"Yahoo Finance 헤드라인 RSS"}},"GOOGL":{"symbol":"GOOGL","name":"Alphabet (Google)","sector":"인터넷 · 검색광고 · 클라우드","peer_group":"internet","fiscal_note":"12월 결산","note":"컨센서스상 2027E EPS가 2026E보다 낮게 잡혀 있습니다(출처: TenetInvesting/DeltaScreener). 일회성 항목이 섞인 기준 차이로 보이나 원문에 명시된 바는 없어, 연도 간 EPS 증감률은 참고만 하십시오.","price":{"value":266.59,"change_abs":-2.26,"change_pct":-0.84,"close_note":"Dec 14, 2026, 4:00 PM EST"},"market_cap":3280000000000.0,"enterprise_value":3160000000000.0,"shares_out":12290000000.0,"float":10950000000.0,"short":{"interest":87520000.0,"pct_float":0.8,"pct_shares":0.71,"days_to_cover":2.13},"multiples":{"pe_ttm":13.94,"pe_fwd":19.4,"ps":6.96,"ps_fwd":5.47,"pb":4.97,"peg":1.11,"p_fcf":165.97},"ttm":{"revenue":471100000000.0,"eps":19.12,"net_income":235310000000.0,"fcf":19750000000.0,"gross_margin":60.86,"profit_margin":50.03,"roe":44.29},"balance":{"basis":"TTM","period":"2026-09-30","cash":265098000000.0,"total_assets":1003312000000.0,"total_liabilities":325763000000.0,"equity":677549000000.0,"total_debt":150331000000.0,"net_cash":114767000000.0,"bps":53.65,"shares":12294000000.0,"current_assets":374665000000.0,"current_liabilities":134501000000.0},"estimates":{"years":[{"year":2025,"label":"2025A","is_estimate":false,"revenue":402840000000,"eps":10.81,"analysts":null,"source":"StockAnalysis.com (2026-12-15 조회)","as_of":"2026-12-15"},{"year":2026,"label":"2026E","is_estimate":true,"revenue":499640000000,"eps":19.61,"analysts":39,"source":"TenetInvesting/DeltaScreener 컨센서스 (2026-12-11 조회, GAAP 기준)","as_of":"2026-12-11"},{"year":2027,"label":"2027E","is_estimate":true,"revenue":637890000000,"eps":14.96,"analysts":41,"source":"TenetInvesting/DeltaScreener 컨센서스 (2026-12-11 조회, GAAP 기준)","as_of":"2026-12-11"},{"year":2028,"label":"2028E","is_estimate":true,"revenue":785850000000,"eps":18.37,"analysts":40,"source":"TenetInvesting/DeltaScreener 컨센서스 (2026-12-11 조회, GAAP 기준)","as_of":"2026-12-11"},{"year":2029,"label":"2029E","is_estimate":true,"revenue":918620000000,"eps":21.51,"analysts":29,"source":"TenetInvesting/DeltaScreener 컨센서스 (2026-12-11 조회, GAAP 기준)","as_of":"2026-12-11"}]},"growth":{"rev_3y":24.93,"eps_3y":20.13},"target":{"mean":392.16,"rating":"Strong Buy"},"earnings_date":"Feb 3, 2027","news":[{"title":"Nscale Reportedly Eyes Arrangements With Google, Nvidia After Delaying IPO Amid Financing Strain","publisher":"Stocktwits","date":"2026-12-15","url":"https://stocktwits.com/news-articles/markets/equity/nscale-reportedly-eyes-arrangements-with-google-nvidia-after-delaying-ipo-amid-financing-strain/cN5UAqnRaGK"},{"title":"Magnite Sees Flat DV+ in 2027, With Google Remedies and OpenAI as Potential Upside","publisher":"MarketBeat","date":"2026-12-15","url":"https://www.marketbeat.com/instant-alerts/event-magnite-sees-flat-dv-in-2027-with-google-remedies-and-openai-as-potential-upside-2026-12-14/?utm_source=yahoofinance&utm_medium=yahoofinance"},{"title":"SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal","publisher":"Yahoo Finance","date":"2026-12-15","url":"https://finance.yahoo.com/technology/articles/spacex-faces-fresh-competition-ex-043006534.html"},{"title":"Google and Meta Still Need Oracle’s GPUs: Oracle Co-CEO Says ‘Sharing That Kind of Buffer’ Beats Building for Peak Demand","publisher":"Yahoo Finance","date":"2026-12-15","url":"https://finance.yahoo.com/technology/ai/articles/google-meta-still-oracle-gpus-030505017.html"},{"title":"Billionaires Laura and John Arnold’s Foundation Reported a $345 Million 13F Portfolio, Up 4.5%, With Just 5 Positions and Alphabet as Its Biggest Stock","publisher":"247wallst.com","date":"2026-12-15","url":"https://247wallst.com/investing/2026/12/14/billionaires-laura-and-john-arnolds-foundation-reported-a-345-million-13f-portfolio-up-4-5-with-just-5-positions-and-alphabet-as-its-biggest-stock/"}],"sources":{"quote_multiples":"StockAnalysis.com /statistics/ (가격·배수·공매도·TTM)","balance":"StockAnalysis.com /financials/balance-sheet/ (최근 분기·회계연도)","estimates_2026":"StockAnalysis.com /forecast/ (S&P Global 컨센서스)","estimates_out_years":"notes/stocks_manual.json (DeltaScreener=Financial Modeling Prep 컨센서스)","news":"Yahoo Finance 헤드라인 RSS"}},"FIG":{"symbol":"FIG","name":"Figma","sector":"소프트웨어 · 디자인 협업","peer_group":"software","fiscal_note":"12월 결산 — 2025년 상장","note":null,"price":{"value":15.04,"change_abs":-0.54,"change_pct":-3.47,"close_note":"Dec 14, 2026, 4:00 PM EST"},"market_cap":8060000000.000001,"enterprise_value":6440000000.0,"shares_out":535630000.0,"float":312190000.0,"short":{"interest":31420000.0,"pct_float":10.06,"pct_shares":5.87,"days_to_cover":2.51},"multiples":{"pe_ttm":null,"pe_fwd":43.82,"ps":5.76,"ps_fwd":4.65,"pb":5.21,"peg":2.32,"p_fcf":35.91},"ttm":{"revenue":1400000000.0,"eps":-1.07,"net_income":-562460000.0,"fcf":224360000.0,"gross_margin":81.38,"profit_margin":-40.21,"roe":-38.36},"balance":{"basis":"TTM","period":"2026-09-30","cash":1720000000.0,"total_assets":2491000000.0,"total_liabilities":946920000.0,"equity":1544000000.0,"total_debt":104140000.0,"net_cash":1616000000.0,"bps":2.89,"shares":535049999.99999994,"current_assets":2068000000.0,"current_liabilities":844180000.0},"estimates":{"years":[{"year":2025,"label":"2025A","is_estimate":false,"revenue":1060000000,"eps":0.3,"analysts":null,"source":"StockAnalysis.com (2026-12-15 조회)","as_of":"2026-12-15"},{"year":2026,"label":"2026E","is_estimate":true,"revenue":1500000000,"eps":0.34,"analysts":15,"source":"Seeking Alpha/DeltaScreener 컨센서스 (2026-12-10 조회, 정규화 EPS)","as_of":"2026-12-10"},{"year":2027,"label":"2027E","is_estimate":true,"revenue":1860000000,"eps":0.4,"analysts":13,"source":"DeltaScreener (Financial Modeling Prep 컨센서스, 2026-12-10 조회)","as_of":"2026-12-10"},{"year":2028,"label":"2028E","is_estimate":true,"revenue":2290000000,"eps":0.51,"analysts":13,"source":"DeltaScreener (Financial Modeling Prep 컨센서스, 2026-12-10 조회)","as_of":"2026-12-10"},{"year":2029,"label":"2029E","is_estimate":true,"revenue":2840000000,"eps":0.76,"analysts":11,"source":"DeltaScreener (Financial Modeling Prep 컨센서스, 2026-12-10 조회)","as_of":"2026-12-10"}]},"growth":{"rev_3y":29.39,"eps_3y":18.73},"target":{"mean":27.41,"rating":"Buy"},"earnings_date":"Nov 4, 2026","news":[{"title":"Figma (FIG) Shares Dropped, So What Is Behind The Latest Attention?","publisher":"Yahoo Finance","date":"2026-12-12","url":"https://finance.yahoo.com/markets/stocks/articles/figma-fig-shares-dropped-behind-221026246.html"},{"title":"Figma vs. Snowflake: Which Stock Is a Better Buy for 2027?","publisher":"Motley Fool","date":"2026-12-11","url":"https://www.fool.com/coverage/better-buy/2026/12/10/figma-vs-snowflake-which-stock-is-a-better-buy-for-2027/"},{"title":"What Will Decide Figma Stock Over The Next Six Months?","publisher":"trefis.com","date":"2026-12-11","url":"https://www.trefis.com/stock/fig/articles/633594/what-will-decide-figma-stock-over-the-next-six-months/2026-12-10"},{"title":"Everyone Thinks Figma Is Eating Adobe—The $10.45B Cash-Flow Gap Tells Another Story","publisher":"247wallst.com","date":"2026-12-11","url":"https://247wallst.com/investing/2026/12/10/everyone-thinks-figma-is-eating-adobe-the-10-45b-cash-flow-gap-tells-another-story/"},{"title":"Figma vs. SentinelOne: Which Tech Stock Is a Better Buy for 2027?","publisher":"Motley Fool","date":"2026-12-10","url":"https://www.fool.com/coverage/better-buy/2026/12/09/figma-vs-sentinelone-which-tech-stock-is-a-better-buy-for-2027/"}],"sources":{"quote_multiples":"StockAnalysis.com /statistics/ (가격·배수·공매도·TTM)","balance":"StockAnalysis.com /financials/balance-sheet/ (최근 분기·회계연도)","estimates_2026":"StockAnalysis.com /forecast/ (S&P Global 컨센서스)","estimates_out_years":"notes/stocks_manual.json (DeltaScreener=Financial Modeling Prep 컨센서스)","news":"Yahoo Finance 헤드라인 RSS"}}}};
+/* STOCKS-DATA-END */
+  /* ================= 종목 검색·밸류에이션 탭 ================= */
+  var SD = (typeof STOCKS_DATA !== 'undefined' && STOCKS_DATA) ? STOCKS_DATA : null;
+  var stkSym = null;
+  var simYear = null;
+
+  function stk$(id) { return document.getElementById(id); }
+
+  function esc(s) {
+    return String(s === null || s === undefined ? '' : s).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+  function fMoney(n, d) {
+    if (n === null || n === undefined || isNaN(n)) return '—';
+    var dd = (d === undefined || d === null) ? 2 : d;
+    return '$' + Number(n).toLocaleString('en-US', { minimumFractionDigits: dd, maximumFractionDigits: dd });
+  }
+  function fBig(n) {
+    if (n === null || n === undefined || isNaN(n)) return '—';
+    var a = Math.abs(n);
+    if (a >= 1e12) return '$' + (n / 1e12).toFixed(2) + 'T';
+    if (a >= 1e9) return '$' + (n / 1e9).toFixed(2) + 'B';
+    if (a >= 1e6) return '$' + (n / 1e6).toFixed(1) + 'M';
+    return '$' + Math.round(n).toLocaleString('en-US');
+  }
+  function fShares(n) {
+    if (n === null || n === undefined || isNaN(n)) return '—';
+    if (Math.abs(n) >= 1e9) return (n / 1e9).toFixed(2) + 'B주';
+    return (n / 1e6).toFixed(1) + 'M주';
+  }
+  function fNum(n, d) {
+    if (n === null || n === undefined || isNaN(n)) return '—';
+    var dd = d || 0;
+    return Number(n).toLocaleString('en-US', { minimumFractionDigits: dd, maximumFractionDigits: dd });
+  }
+  function fPct(n, d) {
+    if (n === null || n === undefined || isNaN(n)) return '—';
+    var dd = (d === undefined || d === null) ? 1 : d;
+    return (n > 0 ? '+' : '') + Number(n).toFixed(dd) + '%';
+  }
+  function fX(n) { return (n === null || n === undefined || isNaN(n)) ? '—' : Number(n).toFixed(1) + '배'; }
+
+  /* ---- 배수 판단 코멘트 ---- */
+  function stkVerdict(t) {
+    var m = t.multiples || {}, g = t.growth || {}, lines = [];
+    if (m.peg !== null && m.peg !== undefined) {
+      var w = m.peg < 1 ? '성장률 대비 낮은 편' : m.peg < 2 ? '성장률 대비 무난한 편'
+        : m.peg < 3 ? '성장률 대비 부담스러운 편' : '성장률 대비 크게 부담스러운 편';
+      lines.push('<b>PEG ' + Number(m.peg).toFixed(2) + '</b> — ' + w +
+        ' (향후 3년 EPS 성장 컨센서스 ' + fPct(g.eps_3y) + ' 기준)');
+    }
+    if (m.pe_ttm !== null && m.pe_fwd !== null && m.pe_ttm) {
+      var r = m.pe_fwd / m.pe_ttm;
+      lines.push('<b>Forward PER ' + fX(m.pe_fwd) + '</b> / Trailing ' + fX(m.pe_ttm) + ' — ' +
+        (r < 0.85 ? '이익 성장이 반영돼 앞으로의 배수가 낮아진 상태'
+          : r > 1.15 ? '이익 감소가 반영돼 앞으로의 배수가 오히려 높은 상태'
+            : '이익이 크게 늘지 않는 것으로 보이는 수준'));
+    } else if ((m.pe_ttm === null || m.pe_ttm === undefined) && m.pe_fwd !== null) {
+      lines.push('Trailing PER은 적자(손실)로 산출되지 않고, <b>Forward PER ' + fX(m.pe_fwd) + '</b>만 유효합니다');
+    }
+    if (m.ps !== null && m.ps !== undefined) {
+      lines.push('<b>PSR ' + Number(m.ps).toFixed(1) + '배</b>(Forward ' + fX(m.ps_fwd) + ') · <b>PBR ' + fX(m.pb) + '</b>' +
+        (g.rev_3y !== null && g.rev_3y !== undefined ? ' · 향후 3년 매출 성장 컨센서스 ' + fPct(g.rev_3y) : ''));
+    }
+    var peers = [];
+    if (SD && SD.tickers) {
+      Object.keys(SD.tickers).forEach(function (k) {
+        var p = SD.tickers[k];
+        if (k !== t.symbol && p.peer_group === t.peer_group && p.multiples) peers.push(p);
+      });
+    }
+    if (peers.length) {
+      var txt = peers.map(function (p) { return p.symbol + ' ' + fX(p.multiples.pe_fwd); }).join(', ');
+      lines.push('같은 업종으로 묶은 등록 종목의 Forward PER — <b>' + t.symbol + ' ' + fX(m.pe_fwd) + '</b> / ' + txt);
+    } else {
+      lines.push('동일 업종으로 묶인 다른 등록 종목이 없어 동종업계 배수 비교는 넣지 않았습니다');
+    }
+    return lines.map(function (x) { return '• ' + x; }).join('<br>');
+  }
+
+  /* ---- 요약 카드 ---- */
+  function summaryHtml(t) {
+    var p = t.price || {}, m = t.multiples || {}, sh = t.short || {};
+    var chg = p.change_pct;
+    var dir = (chg === null || chg === undefined || chg === 0) ? 'stk-flat' : (chg > 0 ? 'stk-up' : 'stk-down');
+    var arrow = (chg === null || chg === undefined || chg === 0) ? '—' : (chg > 0 ? '▲' : '▼');
+    var kv = function (k, v, s) {
+      return '<div class="stk-kv"><div class="k">' + k + '</div><div class="v">' + v + '</div>' +
+        (s ? '<div class="s">' + s + '</div>' : '') + '</div>';
+    };
+    var head =
+      '<div class="stk-head">' +
+        '<div><div class="stk-name">' + esc(t.name) + '</div>' +
+          '<div class="stk-sub">' + esc(t.symbol) + ' · ' + esc(t.sector) + ' · ' + esc(t.fiscal_note) + '</div></div>' +
+        '<div class="stk-price"><b>' + fMoney(p.value) + '</b>' +
+          '<div class="stk-chg ' + dir + '">' + arrow + ' ' + fMoney(Math.abs(p.change_abs === null || p.change_abs === undefined ? 0 : p.change_abs)) +
+            ' (' + fPct(chg, 2) + ')</div>' +
+          '<div class="stk-sub">' + esc(p.close_note || '') + ' 종가</div></div>' +
+      '</div>';
+    var grid =
+      '<div class="stk-grid">' +
+        kv('시가총액', fBig(t.market_cap), 'EV ' + fBig(t.enterprise_value)) +
+        kv('발행주식수', fShares(t.shares_out), '유동주식 ' + fShares(t.float)) +
+        kv('공매도 비중', (sh.pct_float === null || sh.pct_float === undefined ? '—' : Number(sh.pct_float).toFixed(2) + '%'),
+          '발행주식 대비 ' + (sh.pct_shares === null || sh.pct_shares === undefined ? '—' : Number(sh.pct_shares).toFixed(2) + '%')) +
+        kv('공매도 잔고', fShares(sh.interest), '커버 ' + (sh.days_to_cover == null ? '—' : Number(sh.days_to_cover).toFixed(1) + '일분')) +
+        kv('PER (TTM)', fX(m.pe_ttm), 'Forward ' + fX(m.pe_fwd)) +
+        kv('PSR', fX(m.ps), 'Forward ' + fX(m.ps_fwd)) +
+        kv('PBR', fX(m.pb), 'PEG ' + (m.peg == null ? '—' : Number(m.peg).toFixed(2))) +
+        kv('컨센서스 목표가', fMoney((t.target || {}).mean, 2), esc((t.target || {}).rating || '') + ' · ' +
+          (t.earnings_date ? '다음 실적 ' + esc(t.earnings_date) : '')) +
+      '</div>';
+    var note = t.note ? '<div class="stk-verdict" style="background:var(--warn-soft)">' + esc(t.note) + '</div>' : '';
+    return '<section class="card span2">' + head + grid +
+      '<div class="stk-verdict">' + stkVerdict(t) + '</div>' + note + '</section>';
+  }
+
+  /* ---- 대차대조표 ---- */
+  function balanceHtml(t) {
+    var b = t.balance || {};
+    var row = function (k, v, cls) {
+      return '<tr><td>' + k + '</td><td class="num ' + (cls || '') + '">' + v + '</td></tr>';
+    };
+    var debtRatio = (b.total_liabilities != null && b.equity) ? (b.total_liabilities / b.equity * 100) : null;
+    var netLabel = (b.net_cash == null) ? '순현금(순부채)' : (b.net_cash >= 0 ? '순현금' : '순부채');
+    var netVal = (b.net_cash == null) ? '—' : fBig(Math.abs(b.net_cash));
+    return '<section class="card">' +
+      '<div class="card-head"><h2 class="card-title">대차대조표 요약</h2>' +
+        '<span class="card-sub">' + esc((b.basis || '') + ' · ' + (b.period || '기준일 미확인')) + '</span></div>' +
+      '<div class="tbl-wrap"><table class="stk-tbl"><tbody>' +
+        row('현금성 자산', fBig(b.cash)) +
+        row('총부채(차입)', fBig(b.total_debt)) +
+        row(netLabel, netVal, b.net_cash >= 0 ? 'stk-up' : 'stk-down') +
+        row('총자산', fBig(b.total_assets)) +
+        row('총부채합계', fBig(b.total_liabilities)) +
+        row('자기자본(장부가)', fBig(b.equity)) +
+        row('주당순자산(BPS)', fMoney(b.bps)) +
+        row('부채비율(부채/자본)', debtRatio == null ? '—' : Number(debtRatio).toFixed(1) + '%') +
+      '</tbody></table></div>' +
+      '<div class="stk-src" style="margin-top:8px">현금성 자산은 현금 및 단기투자 합계입니다. 순현금(순부채) = 현금성 자산 − 총부채.</div>' +
+      '</section>';
+  }
+
+  /* ---- 2026~2029 컨센서스 표 ---- */
+  function estTableHtml(t) {
+    var ys = (t.estimates && t.estimates.years) || [];
+    if (!ys.length) return '<section class="card"><div class="card-head"><h2 class="card-title">컨센서스 추정치</h2></div><div class="stk-src">수집된 추정치가 없습니다.</div></section>';
+    var col = function (i) { return ys[i].is_estimate ? 'est' : ''; };
+    var head = '<tr><th>항목</th>' + ys.map(function (y, i) {
+      return '<th class="num ' + col(i) + '">' + esc(y.label) + '</th>';
+    }).join('') + '</tr>';
+    function growthRow(label, key, fmt) {
+      return '<tr><td>' + label + '</td>' + ys.map(function (y, i) {
+        if (i === 0 || y[key] == null || ys[i - 1][key] == null || !ys[i - 1][key]) {
+          return '<td class="num dimv ' + col(i) + '">—</td>';
+        }
+        var g = (y[key] / ys[i - 1][key] - 1) * 100;
+        return '<td class="num ' + col(i) + '">' + fPct(g, 1) + '</td>';
+      }).join('') + '</tr>';
+    }
+    var rows =
+      '<tr><td>매출</td>' + ys.map(function (y, i) {
+        return '<td class="num ' + col(i) + '">' + fBig(y.revenue) + '</td>';
+      }).join('') + '</tr>' +
+      growthRow('매출 성장률', 'revenue') +
+      '<tr><td>EPS</td>' + ys.map(function (y, i) {
+        return '<td class="num ' + col(i) + '">' + fMoney(y.eps) + '</td>';
+      }).join('') + '</tr>' +
+      growthRow('EPS 성장률', 'eps') +
+      '<tr><td>애널리스트</td>' + ys.map(function (y, i) {
+        return '<td class="num ' + col(i) + '">' + (y.analysts == null ? '—' : y.analysts + '명') + '</td>';
+      }).join('') + '</tr>';
+    var srcLine = ys.filter(function (y) { return y.is_estimate; }).map(function (y) {
+      return y.label + ' ' + esc(y.source || '출처 미확인') + (y.as_of ? ' · 기준 ' + esc(y.as_of) : '');
+    });
+    var uniq = srcLine.filter(function (v, i, a) { return a.indexOf(v) === i; });
+    return '<section class="card">' +
+      '<div class="card-head"><h2 class="card-title">컨센서스 추정치</h2>' +
+        '<span class="card-sub">' + esc(t.fiscal_note || '') + '</span></div>' +
+      '<div class="tbl-wrap"><table class="stk-tbl"><thead>' + head + '</thead><tbody>' + rows + '</tbody></table></div>' +
+      '<div class="stk-src" style="margin-top:8px">' + uniq.join('<br>') + '</div>' +
+      '</section>';
+  }
+
+  /* ---- 적정주가 시뮬레이터 ---- */
+  function estFor(t, year) {
+    var ys = (t.estimates && t.estimates.years) || [], out = null;
+    ys.forEach(function (y) { if (y.year === year) out = y; });
+    return out;
+  }
+  function simYears(t) {
+    var baseYear = parseInt(String((SD && SD.generated_at) || '').slice(0, 4), 10);
+    if (!baseYear) baseYear = new Date().getFullYear();
+    var all = ((t.estimates && t.estimates.years) || []).filter(function (y) {
+      return y.is_estimate && (y.eps != null || y.revenue != null);
+    });
+    var ahead = all.filter(function (y) { return y.year > baseYear; });
+    return ahead.length ? ahead : all;
+  }
+  function bpsAt(t, year) {
+    var b = t.balance || {};
+    if (b.bps == null) return null;
+    var ys = (t.estimates && t.estimates.years) || [], sum = 0;
+    for (var i = 0; i < ys.length; i++) {
+      var y = ys[i];
+      if (!y.is_estimate) continue;
+      if (y.year > year) break;
+      if (y.eps == null) return null;
+      sum += y.eps;
+    }
+    return b.bps + sum;
+  }
+  function simBase(t, year) {
+    var est = estFor(t, year), b = t.balance || {}, p = (t.price || {}).value;
+    var shares = b.shares || t.shares_out || null;
+    var out = { per: null, psr: null, pbr: null, eps: null, revPsh: null, bps: null, price: p };
+    if (est && est.eps != null && est.eps > 0) {
+      out.eps = est.eps;
+      if (p != null) out.per = p / est.eps;
+    }
+    if (est && est.revenue != null && shares) {
+      out.revPsh = est.revenue / shares;
+      if (p != null && out.revPsh > 0) out.psr = p / out.revPsh;
+    }
+    var bps = bpsAt(t, year);
+    if (bps != null && bps > 0) {
+      out.bps = bps;
+      if (p != null) out.pbr = p / bps;
+    }
+    return out;
+  }
+
+  function simCardHtml(t) {
+    var ys = simYears(t);
+    if (!ys.length) {
+      return '<section class="card span2" id="stkSimCard"><div class="card-head"><h2 class="card-title">적정주가 시뮬레이터</h2></div>' +
+        '<div class="stk-src">연도별 컨센서스가 없어 계산할 수 없습니다.</div></section>';
+    }
+    if (!simYear || !estFor(t, simYear)) simYear = ys[0].year;
+    var base = simBase(t, simYear);
+    var chips = ys.map(function (y) {
+      return '<button class="chip' + (y.year === simYear ? ' active' : '') + '" type="button" data-simyear="' + y.year + '">' + esc(y.label) + '</button>';
+    }).join('');
+    var def = {
+      per: base.per == null ? null : Math.round(base.per * 10) / 10,
+      psr: base.psr == null ? null : Math.round(base.psr * 10) / 10,
+      pbr: base.pbr == null ? null : Math.round(base.pbr * 10) / 10
+    };
+    function row(k, label, baseVal, defVal, unit) {
+      if (baseVal == null || defVal == null) {
+        return '<div class="sim-row"><div class="sim-lab">' + label + '</div>' +
+          '<div class="sim-ctl"><span class="sim-base">계산 불가</span></div>' +
+          '<div class="sim-out"><b>—</b><span class="stk-flat">기준값 없음</span></div></div>';
+      }
+      return '<div class="sim-row">' +
+        '<div class="sim-lab">' + label + '</div>' +
+        '<div class="sim-ctl"><input id="simIn_' + k + '" type="number" step="0.1" min="0" inputmode="decimal" value="' + defVal + '" aria-label="목표 ' + label + '">' +
+          '<span class="sim-base">' + unit + ' ' + (k === 'per' ? fMoney(baseVal) : fMoney(baseVal, 2)) + '</span></div>' +
+        '<div class="sim-out"><b id="simOut_' + k + '">—</b><span id="simGap_' + k + '" class="stk-flat">—</span></div>' +
+        '</div>';
+    }
+    var body =
+      row('per', 'PER', base.eps, def.per, 'EPS') +
+      row('psr', 'PSR', base.revPsh, def.psr, '주당매출') +
+      row('pbr', 'PBR', base.bps, def.pbr, 'BPS(추정)');
+    return '<section class="card span2" id="stkSimCard" data-base="' + esc(JSON.stringify(base)) + '">' +
+      '<div class="card-head"><h2 class="card-title">적정주가 시뮬레이터</h2>' +
+        '<span class="card-sub">현재가 ' + fMoney((t.price || {}).value) + ' 기준</span></div>' +
+      '<div class="sim-years">' + chips + '</div>' + body +
+      '<div class="sim-sum" id="simSum">—</div>' +
+      '<div class="stk-src" style="margin-top:8px">목표 배수는 지금 주가가 그 해 실적에 매기고 있는 배수에서 시작합니다. 값을 바꾸면 적정주가와 현재가 대비 괴리율이 바로 다시 계산됩니다. ' +
+      'BPS(추정)는 최근 분기 BPS에 그 해까지의 EPS 컨센서스를 더한 값(배당 미반영 가정)이라 실제 장부가와 다를 수 있습니다.</div>' +
+      '</section>';
+  }
+
+  function simUpdate() {
+    var t = SD.tickers[stkSym];
+    var card = stk$('stkSimCard');
+    if (!t || !card) return;
+    var base = {};
+    try { base = JSON.parse(card.getAttribute('data-base') || '{}'); } catch (e) { base = {}; }
+    var p = base.price;
+    var res = [];
+    ['per', 'psr', 'pbr'].forEach(function (k) {
+      var inp = stk$('simIn_' + k);
+      if (!inp) return;
+      var target = parseFloat(inp.value);
+      var b = k === 'per' ? base.eps : (k === 'psr' ? base.revPsh : base.bps);
+      var out = stk$('simOut_' + k), gap = stk$('simGap_' + k);
+      if (!b || isNaN(target)) { if (out) out.textContent = '—'; if (gap) gap.textContent = '—'; return; }
+      var v = target * b;
+      res.push(v);
+      if (out) out.textContent = fMoney(v);
+      if (gap && p) {
+        var g = (v / p - 1) * 100;
+        gap.textContent = fPct(g, 1);
+        gap.className = g > 0 ? 'stk-up' : (g < 0 ? 'stk-down' : 'stk-flat');
+      }
+    });
+    var sum = stk$('simSum');
+    if (sum) {
+      if (!res.length) { sum.innerHTML = '목표 배수를 입력하면 적정주가가 계산됩니다.'; return; }
+      var avg = res.reduce(function (a, b) { return a + b; }, 0) / res.length;
+      var g = p ? (avg / p - 1) * 100 : null;
+      sum.innerHTML = '세 방법 평균 적정주가 <b>' + fMoney(avg) + '</b> · 현재가 대비 ' +
+        '<span class="' + (g > 0 ? 'stk-up' : (g < 0 ? 'stk-down' : 'stk-flat')) + '">' + fPct(g, 1) + '</span>' +
+        ' <span class="stk-dim">(' + res.length + '개 방법 평균, ' + esc((estFor(t, simYear) || {}).label || '') + ' 실적 기준)</span>';
+    }
+  }
+
+  function simBind(t) {
+    var card = stk$('stkSimCard');
+    if (!card) return;
+    card.querySelectorAll('[data-simyear]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        simYear = parseInt(btn.getAttribute('data-simyear'), 10);
+        var old = stk$('stkSimCard');
+        var tmp = document.createElement('div');
+        tmp.innerHTML = simCardHtml(t);
+        old.parentNode.replaceChild(tmp.firstElementChild, old);
+        simBind(t);
+      });
+    });
+    ['per', 'psr', 'pbr'].forEach(function (k) {
+      var el = stk$('simIn_' + k);
+      if (el) el.addEventListener('input', simUpdate);
+    });
+    simUpdate();
+  }
+
+  /* ---- 뉴스 ---- */
+  function newsHtml(t) {
+    var list = t.news || [];
+    var items = list.length ? list.map(function (n) {
+      return '<a class="news-item" href="' + esc(n.url) + '" target="_blank" rel="noopener">' +
+        '<div class="news-t">' + esc(n.title) + '</div>' +
+        '<div class="news-m">' + esc(n.publisher || '') + (n.date ? ' · ' + esc(n.date) : '') + '</div></a>';
+    }).join('') : '<div class="stk-src">수집된 뉴스가 없습니다.</div>';
+    return '<section class="card span2"><div class="card-head"><h2 class="card-title">최신 뉴스</h2>' +
+      '<span class="card-sub">' + list.length + '건 · Yahoo Finance 헤드라인 기준</span></div>' + items + '</section>';
+  }
+
+  function srcHtml(t) {
+    return '<section class="card span2"><div class="card-head"><h2 class="card-title">데이터 출처와 한계</h2>' +
+      '<span class="card-sub">' + esc((SD && SD.generated_at) || '') + ' 수집</span></div>' +
+      '<div class="stk-src">' +
+        '• <b>시세·배수·공매도·TTM 실적</b>: StockAnalysis.com /statistics/ — ' + esc(t.price && t.price.close_note ? t.price.close_note : '최근 종가') + ' 기준입니다.<br>' +
+        '• <b>대차대조표</b>: StockAnalysis.com /financials/balance-sheet/ 최근 분기(또는 최근 회계연도) 기준.<br>' +
+        '• <b>2026E 이후 컨센서스</b>: StockAnalysis.com /forecast/(S&P Global) 무료 공개 범위 + DeltaScreener(Financial Modeling Prep) 컨센서스. 무료 피드가 막아 둔 2027~2029년 값은 출처·기준일을 표 아래에 적었습니다.<br>' +
+        '• <b>배수와 추정치의 기준이 다를 수 있습니다</b>: 배수는 출처 표기값 그대로이고, EPS 추정치는 출처별로 조정(비GAAP)·GAAP 기준이 섞여 있어 배수와 곱이 정확히 맞지 않을 수 있습니다.<br>' +
+        '• 컨센서스는 애널리스트들의 예측이며 결과가 아닙니다. 먼 곳의 연도일수록 추정 인원이 적고 편차가 큽니다. 이 화면은 참고 자료이며 투자 권유가 아닙니다.' +
+      '</div></section>';
+  }
+
+  /* ---- 렌더 ---- */
+  function renderStock(sym) {
+    if (!SD || !SD.tickers || !SD.tickers[sym]) return;
+    stkSym = sym;
+    simYear = null;
+    var t = SD.tickers[sym];
+    stk$('stkBody').innerHTML = summaryHtml(t) + balanceHtml(t) + estTableHtml(t) + simCardHtml(t) + newsHtml(t) + srcHtml(t);
+    simBind(t);
+    document.querySelectorAll('#stkChips .chip').forEach(function (c) {
+      c.classList.toggle('active', c.getAttribute('data-sym') === sym);
+    });
+    try { sessionStorage.setItem('stk_sym', sym); } catch (e) {}
+  }
+
+  function showUnknown(q) {
+    var keys = SD && SD.tickers ? Object.keys(SD.tickers) : [];
+    var msg = stk$('stkMsg');
+    if (!msg) return;
+    msg.innerHTML = '현재 <b>' + keys.join('·') + '</b>가 등록되어 있으며, 새 종목 추가는 피클 채팅으로 요청하시면 바로 반영됩니다.' +
+      (q ? '<br><span class="stk-src">입력한 티커: ' + esc(q) + '</span>' : '');
+    msg.hidden = false;
+  }
+
+  function submitSearch() {
+    var inp = stk$('stkInput');
+    if (!inp) return;
+    var q = (inp.value || '').trim().toUpperCase();
+    if (!q) return;
+    if (SD && SD.tickers && SD.tickers[q]) {
+      stk$('stkMsg').hidden = true;
+      renderStock(q);
+    } else {
+      showUnknown(q);
+    }
+  }
+
+  function buildChips() {
+    var row = stk$('stkChips');
+    if (!row || !SD || !SD.tickers) return;
+    row.innerHTML = Object.keys(SD.tickers).map(function (k) {
+      return '<button class="chip" type="button" data-sym="' + esc(k) + '">' + esc(k) + '</button>';
+    }).join('');
+    row.querySelectorAll('.chip').forEach(function (c) {
+      c.addEventListener('click', function () {
+        stk$('stkMsg').hidden = true;
+        renderStock(c.getAttribute('data-sym'));
+      });
+    });
+  }
+
+  function setTab(name) {
+    var macro = stk$('panel-macro'), stock = stk$('panel-stock');
+    if (!macro || !stock) return;
+    macro.hidden = name !== 'macro';
+    stock.hidden = name !== 'stock';
+    document.querySelectorAll('.tabs-main button').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-tab') === name);
+    });
+    var h1 = document.querySelector('h1'), kick = document.querySelector('.kicker');
+    var pill = stk$('macroPill');
+    if (h1) h1.textContent = name === 'stock' ? '종목 검색 · 밸류에이션' : '거시·매크로 국면 대시보드';
+    if (kick) kick.textContent = name === 'stock' ? 'US STOCK VALUATION' : 'US MACRO & MARKET REGIME';
+    if (pill) pill.style.display = name === 'stock' ? 'none' : '';
+    try { sessionStorage.setItem('stk_tab', name); } catch (e) {}
+  }
+
+  function initStocks() {
+    if (!SD || !SD.tickers) return;
+    buildChips();
+    var saved = null;
+    try { saved = sessionStorage.getItem('stk_sym'); } catch (e) {}
+    var sym = (saved && SD.tickers[saved]) ? saved : Object.keys(SD.tickers)[0];
+    if (sym) renderStock(sym);
+    var go = stk$('stkGo'), inp = stk$('stkInput');
+    if (go) go.addEventListener('click', submitSearch);
+    if (inp) {
+      inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') submitSearch(); });
+      inp.addEventListener('input', function () { if (stk$('stkMsg')) stk$('stkMsg').hidden = true; });
+    }
+    document.querySelectorAll('.tabs-main button').forEach(function (b) {
+      b.addEventListener('click', function () { setTab(b.getAttribute('data-tab')); });
+    });
+    var savedTab = null;
+    try { savedTab = sessionStorage.getItem('stk_tab'); } catch (e) {}
+    setTab(savedTab === 'stock' ? 'stock' : 'macro');
+    /* 웹(GitHub Pages)에서는 stocks.json 이 더 최신이면 그것을 쓴다. */
+    if (location.protocol === 'http:' || location.protocol === 'https:') {
+      fetch('stocks.json', { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (d) {
+          if (d && d.tickers && d.generated_at && (!SD || String(d.generated_at) > String(SD.generated_at))) {
+            SD = d;
+            buildChips();
+            if (stkSym && SD.tickers[stkSym]) renderStock(stkSym);
+          }
+        })
+        .catch(function () {});
+    }
+  }
+  initStocks();
+
 </script>
 </body>
 </html>
