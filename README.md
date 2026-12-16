@@ -19,7 +19,7 @@
 | `.nojekyll` | GitHub Pages의 Jekyll 처리 생략 |
 | `deploy.sh` | 푸시 → Pages 활성화 → 배포 검증까지 한 번에 수행 |
 
-GitHub Pages: `main` 브랜치 `/` 루트, 주소 `https://madotna2412-creator.github.io/Macro-dashboard/` (대문자 `M`)
+GitHub Pages: `main` 브랜치 `/` 루트, 주소 `https://jusik-news.github.io/Macro-dashboard/` (대문자 `M`)
 
 ## 수치 갱신 방법
 
