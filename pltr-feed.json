@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-15T17:25:00+09:00",
+  "updated_at": "2026-12-16T09:12:11+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
-  "items": []
+  "items": [
+    {
+      "id": "798450fc0951",
+      "published_at": "2026-12-16T09:12:11+09:00",
+      "category": "밤사이보고서",
+      "title": "Zeta Global·Palantir 전략적 파트너십 확대 (Tealium 연동)",
+      "summary": "Zeta Global의 Tealium 고객 데이터 플랫폼을 Palantir Foundry에 연동해 기업 자사 데이터 기반 AI 모델 파인튜닝을 지원합니다.",
+      "source_url": "https://www.quantisnow.com/insight/zeta-global-and-palantir-expand-strategic-partnership-to-include-tealium-6828944"
+    }
+  ]
 }
