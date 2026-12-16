@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16 09:05 KST",
- "generated_iso": "2026-12-16T09:05:30+09:00",
+ "generated_at": "2026-12-16 13:14 KST",
+ "generated_iso": "2026-12-16T13:14:21+09:00",
  "tickers": {
   "PLTR": {
    "symbol": "PLTR",
@@ -185,12 +185,12 @@
    },
    "multiples": {
     "pe_ttm": 10.0,
-    "pe_fwd": 4.24,
-    "ps": 6.5,
-    "ps_fwd": 3.13,
-    "pb": 6.05,
+    "pe_fwd": 4.25,
+    "ps": 6.33,
+    "ps_fwd": 3.06,
+    "pb": 6.07,
     "peg": 0.05,
-    "p_fcf": 14.68
+    "p_fcf": 14.31
    },
    "ttm": {
     "revenue": 133190000000.0,
@@ -474,11 +474,11 @@
    "multiples": {
     "pe_ttm": null,
     "pe_fwd": 42.54,
-    "ps": 5.58,
-    "ps_fwd": 4.5,
-    "pb": 5.21,
-    "peg": 2.32,
-    "p_fcf": 34.78
+    "ps": 5.59,
+    "ps_fwd": 4.51,
+    "pb": 5.06,
+    "peg": 2.25,
+    "p_fcf": 34.86
    },
    "ttm": {
     "revenue": 1400000000.0,
