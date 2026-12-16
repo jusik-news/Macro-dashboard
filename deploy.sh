@@ -4,7 +4,7 @@
 #       bash deploy.sh --verify   (배포 상태 확인만)
 set -uo pipefail
 
-OWNER="madotna2412-creator"
+OWNER="jusik-news"
 REPO="macro-dashboard"
 SLUG="$OWNER/$REPO"
 URL="https://$OWNER.github.io/$REPO/"
