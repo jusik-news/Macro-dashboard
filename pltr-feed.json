@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-16T09:12:11+09:00",
+  "updated_at": "2026-12-16T09:12:12+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "071092195823",
+      "published_at": "2026-12-16T09:12:12+09:00",
+      "category": "밤사이보고서",
+      "title": "미 국방부 자율 무인기 오케스트레이터(AVO) 챌린지 최종 선정",
+      "summary": "1명의 운용자가 다종 무인기 함대를 지휘하는 미 국방부 AVO 챌린지에서 안두릴·스페이스X와 함께 최종 선정됐습니다(총 최대 1억 달러 규모).",
+      "source_url": "https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/"
+    },
     {
       "id": "798450fc0951",
       "published_at": "2026-12-16T09:12:11+09:00",
