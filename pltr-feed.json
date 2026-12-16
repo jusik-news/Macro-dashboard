@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-16T09:12:12+09:00",
+  "updated_at": "2026-12-16T12:16:16+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "df483aec699b",
+      "published_at": "2026-12-16T12:16:16+09:00",
+      "category": "거시시황",
+      "title": "2026-12-16 거시·매크로 시황 요약 (리플레이션 · 둔화기)",
+      "summary": "2×2 국면은 리플레이션(성장↑×물가↑), 경기순환은 3단계 둔화기(Late Cycle)입니다. S&P 500 6,893.46(-1.30%), VIX 25.40(+3.21%), 미 10년물 4.84%·2년물 4.67%(실질 10Y 2.77%, BEI 2.07%), 달러인덱스 105.81, 원/달러 1,343.45원, 11월 CPI +3.68%·PPI +5.71%입니다. 다가오는 주요 일정은 미시간대 소비자심리 최종(12/18)과 11월 PCE(12/23)입니다.",
+      "source_url": "https://madotna2412-creator.github.io/Macro-dashboard/?date=2026-12-16"
+    },
     {
       "id": "071092195823",
       "published_at": "2026-12-16T09:12:12+09:00",
