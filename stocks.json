@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16 13:14 KST",
- "generated_iso": "2026-12-16T13:14:21+09:00",
+ "generated_at": "2026-12-17 09:01 KST",
+ "generated_iso": "2026-12-17T09:01:36+09:00",
  "tickers": {
   "PLTR": {
    "symbol": "PLTR",
@@ -10,13 +10,13 @@
    "fiscal_note": "12월 결산",
    "note": null,
    "price": {
-    "value": 177.96,
-    "change_abs": 2.07,
-    "change_pct": 1.18,
-    "close_note": "Dec 15, 2026, 4:00 PM EST"
+    "value": 182.96,
+    "change_abs": 5.0,
+    "change_pct": 2.81,
+    "close_note": "Dec 16, 2026, 4:00 PM EST"
    },
-   "market_cap": 428790000000.0,
-   "enterprise_value": 418460000000.0,
+   "market_cap": 440840000000.0,
+   "enterprise_value": 430510000000.0,
    "shares_out": 2410000000.0,
    "float": 2120000000.0,
    "short": {
@@ -26,13 +26,13 @@
     "days_to_cover": 2.04
    },
    "multiples": {
-    "pe_ttm": 125.36,
-    "pe_fwd": 77.2,
-    "ps": 58.83,
-    "ps_fwd": 35.92,
-    "pb": 38.18,
-    "peg": 1.3,
-    "p_fcf": 105.77
+    "pe_ttm": 128.89,
+    "pe_fwd": 79.36,
+    "ps": 60.49,
+    "ps_fwd": 36.93,
+    "pb": 39.26,
+    "peg": 1.34,
+    "p_fcf": 108.74
    },
    "ttm": {
     "revenue": 7290000000.0,
@@ -66,8 +66,8 @@
       "revenue": 4480000000,
       "eps": 0.75,
       "analysts": null,
-      "source": "StockAnalysis.com (2026-12-16 조회)",
-      "as_of": "2026-12-16"
+      "source": "StockAnalysis.com (2026-12-17 조회)",
+      "as_of": "2026-12-17"
      },
      {
       "year": 2026,
@@ -76,8 +76,8 @@
       "revenue": 8550000000,
       "eps": 1.71,
       "analysts": 33,
-      "source": "StockAnalysis.com (2026-12-16 조회)",
-      "as_of": "2026-12-16"
+      "source": "StockAnalysis.com (2026-12-17 조회)",
+      "as_of": "2026-12-17"
      },
      {
       "year": 2027,
@@ -113,43 +113,43 @@
    },
    "growth": {
     "rev_3y": 63.06,
-    "eps_3y": 70.73
+    "eps_3y": 71.83
    },
    "target": {
-    "mean": 223.06,
+    "mean": 222.58,
     "rating": "Buy"
    },
    "earnings_date": "Feb 1, 2027",
    "news": [
     {
-     "title": "Palantir Technologies Inc. (PLTR) Increases Despite Market Slip: Here's What You Need to Know",
+     "title": "Why Palantir Technologies (PLTR) Is Back In The Spotlight",
      "publisher": "Yahoo Finance",
-     "date": "2026-12-16",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-inc-pltr-increases-214503022.html"
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-palantir-technologies-pltr-back-211327754.html"
     },
     {
-     "title": "Zacks Investment Ideas feature highlights: Palantir Technologies, Zeta Global and Meta Platforms",
+     "title": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR)",
      "publisher": "Yahoo Finance",
-     "date": "2026-12-16",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-173700423.html"
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/data-partnership-expansion-could-big-201004736.html"
     },
     {
-     "title": "Palantir shares climb on Zeta Global $525 million Tealium deal",
-     "publisher": "Yahoo Finance",
-     "date": "2026-12-16",
-     "url": "https://finance.yahoo.com/technology/ai/articles/palantir-shares-climb-zeta-global-170430422.html"
+     "title": "Cathie Wood Has Sold Palantir 4 Times in 3 Weeks. I Wouldn’t Follow Her Out",
+     "publisher": "TIKR",
+     "date": "2026-12-17",
+     "url": "https://www.tikr.com/blog/cathie-wood-just-sold-9-million-of-palantir?ref=yahoofinance"
     },
     {
-     "title": "Palantir CEO Alex Karp Calls Anthropic’s Dario Amodei ‘Absolute Titan’, But Warns Against One AI Giant Ruling Them All",
+     "title": "Billionaire CEO Alex Karp says that at his $425 billion firm, Palantir, he likes to hire the ‘unusually jagged’ talent that often gets fired elsewhere",
      "publisher": "Yahoo Finance",
-     "date": "2026-12-16",
-     "url": "https://finance.yahoo.com/technology/ai/articles/palantir-ceo-alex-karp-calls-163005956.html"
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/technology/ai/articles/billionaire-ceo-alex-karp-says-155418687.html"
     },
     {
-     "title": "Can Palantir Sustain Its Remarkable Rule of 40 Score of 158%?",
+     "title": "Palantir Technologies (PLTR) Rallied on Strong Operating Results",
      "publisher": "Yahoo Finance",
-     "date": "2026-12-15",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-sustain-remarkable-rule-40-134900549.html"
+     "date": "2026-12-16",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-rallied-strong-141923933.html"
     }
    ],
    "sources": {
@@ -168,13 +168,13 @@
    "fiscal_note": "8월 결산 — FY2027E는 2027년 8월 마감 회계연도",
    "note": null,
    "price": {
-    "value": 743.26,
-    "change_abs": 3.61,
-    "change_pct": 0.49,
-    "close_note": "Dec 15, 2026, 4:00 PM EST"
+    "value": 801.79,
+    "change_abs": 58.53,
+    "change_pct": 7.87,
+    "close_note": "Dec 16, 2026, 4:00 PM EST"
    },
-   "market_cap": 843550000000.0,
-   "enterprise_value": 775280000000.0,
+   "market_cap": 909980000000.0,
+   "enterprise_value": 841700000000.0,
    "shares_out": 1130000000.0,
    "float": 1130000000.0,
    "short": {
@@ -184,13 +184,13 @@
     "days_to_cover": 0.65
    },
    "multiples": {
-    "pe_ttm": 10.0,
-    "pe_fwd": 4.25,
-    "ps": 6.33,
-    "ps_fwd": 3.06,
-    "pb": 6.07,
+    "pe_ttm": 10.79,
+    "pe_fwd": 4.58,
+    "ps": 6.83,
+    "ps_fwd": 3.3,
+    "pb": 6.55,
     "peg": 0.05,
-    "p_fcf": 14.31
+    "p_fcf": 15.43
    },
    "ttm": {
     "revenue": 133190000000.0,
@@ -224,8 +224,8 @@
       "revenue": 133190000000,
       "eps": 75.52,
       "analysts": null,
-      "source": "StockAnalysis.com (2026-12-16 조회)",
-      "as_of": "2026-12-16"
+      "source": "StockAnalysis.com (2026-12-17 조회)",
+      "as_of": "2026-12-17"
      },
      {
       "year": 2027,
@@ -234,8 +234,8 @@
       "revenue": 275710000000,
       "eps": 175.05,
       "analysts": 43,
-      "source": "StockAnalysis.com (2026-12-16 조회)",
-      "as_of": "2026-12-16"
+      "source": "StockAnalysis.com (2026-12-17 조회)",
+      "as_of": "2026-12-17"
      },
      {
       "year": 2028,
@@ -270,34 +270,34 @@
    "earnings_date": "Dec 17, 2026",
    "news": [
     {
-     "title": "Micron earnings outlook holds despite weaker memory price forecasts",
-     "publisher": "proactiveinvestors.com",
-     "date": "2026-12-16",
-     "url": "https://www.proactiveinvestors.com/companies/news/1103617/micron-earnings-outlook-holds-despite-weaker-memory-price-forecasts-1103617.html"
-    },
-    {
-     "title": "Micron Stocks Rise 2.23% as Chipmakers Rebound Ahead of Thursday's Earnings Report",
-     "publisher": "Yahoo Finance",
-     "date": "2026-12-16",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-rise-2-23-185620098.html"
-    },
-    {
-     "title": "Micron At Four Times Earnings Is Still A Buy",
-     "publisher": "cdn.jwplayer.com",
-     "date": "2026-12-16",
-     "url": "https://cdn.jwplayer.com/previews/dl3umH6B"
-    },
-    {
-     "title": "Why Micron Stock Keeps Going Up",
+     "title": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.",
      "publisher": "Motley Fool",
-     "date": "2026-12-16",
-     "url": "https://www.fool.com/investing/2026/12/15/why-micron-is-gaining-again/"
+     "date": "2026-12-17",
+     "url": "https://www.fool.com/investing/2026/12/16/micron-reports-earnings-thursday-afternoon-3-things-that-could-send-the-stock-soaring/"
     },
     {
-     "title": "Micron Just Unlocked a $35 Billion Buyback Days Before December 17 Earnings",
-     "publisher": "247wallst.com",
-     "date": "2026-12-16",
-     "url": "https://247wallst.com/investing/2026/12/15/micron-just-unlocked-a-35-billion-buyback-days-before-december-17-earnings/"
+     "title": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
+     "publisher": "Yahoo Finance",
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures%3A-ai-leads.html"
+    },
+    {
+     "title": "Micron Technology (MU) Lands $8.5 Billion Advanced Memory Deal",
+     "publisher": "Yahoo Finance",
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/technology/articles/micron-technology-mu-lands-8-232236138.html"
+    },
+    {
+     "title": "Sandisk’s Margins Went From 30% to 85% Gross. Micron’s Are Already Past That. Can They Stay There?",
+     "publisher": "TIKR",
+     "date": "2026-12-17",
+     "url": "https://www.tikr.com/blog/sandisks-margins-went-from-30-to-85-gross-microns-are-already-past-that-can-they-stay-there?ref=yahoofinance"
+    },
+    {
+     "title": "Omdia Still Sees DRAM Prices Up 30% in 2027 After 322% This Year. Micron’s Bears Are a Year Early",
+     "publisher": "TIKR",
+     "date": "2026-12-17",
+     "url": "https://www.tikr.com/blog/omdia-still-sees-dram-prices-up-30-in-2027-after-322-this-year-microns-bears-are-a-year-early?ref=yahoofinance"
     }
    ],
    "sources": {
@@ -316,13 +316,13 @@
    "fiscal_note": "12월 결산",
    "note": "컨센서스상 2027E EPS가 2026E보다 낮게 잡혀 있습니다(출처: TenetInvesting/DeltaScreener). 일회성 항목이 섞인 기준 차이로 보이나 원문에 명시된 바는 없어, 연도 간 EPS 증감률은 참고만 하십시오.",
    "price": {
-    "value": 262.57,
-    "change_abs": -4.02,
-    "change_pct": -1.51,
-    "close_note": "Dec 15, 2026, 4:00 PM EST"
+    "value": 266.0,
+    "change_abs": 3.43,
+    "change_pct": 1.31,
+    "close_note": "Dec 16, 2026, 4:00 PM EST"
    },
-   "market_cap": 3230000000000.0,
-   "enterprise_value": 3110000000000.0,
+   "market_cap": 3270000000000.0,
+   "enterprise_value": 3160000000000.0,
    "shares_out": 12290000000.0,
    "float": 10950000000.0,
    "short": {
@@ -332,13 +332,13 @@
     "days_to_cover": 2.13
    },
    "multiples": {
-    "pe_ttm": 13.73,
-    "pe_fwd": 19.09,
-    "ps": 6.85,
-    "ps_fwd": 5.39,
-    "pb": 4.89,
-    "peg": 1.09,
-    "p_fcf": 163.47
+    "pe_ttm": 13.91,
+    "pe_fwd": 19.34,
+    "ps": 6.94,
+    "ps_fwd": 5.46,
+    "pb": 4.96,
+    "peg": 1.11,
+    "p_fcf": 165.61
    },
    "ttm": {
     "revenue": 471100000000.0,
@@ -372,8 +372,8 @@
       "revenue": 402840000000,
       "eps": 10.81,
       "analysts": null,
-      "source": "StockAnalysis.com (2026-12-16 조회)",
-      "as_of": "2026-12-16"
+      "source": "StockAnalysis.com (2026-12-17 조회)",
+      "as_of": "2026-12-17"
      },
      {
       "year": 2026,
@@ -428,16 +428,34 @@
    "earnings_date": "Feb 3, 2027",
    "news": [
     {
-     "title": "Kitchen Remodeler in Austin, Together Design & Build, Achieves a Five-Star Google Rating, Reinforcing Its Reputation Among Austin Homeowners",
-     "publisher": "Yahoo Finance",
-     "date": "2026-12-16",
-     "url": "https://finance.yahoo.com/real-estate/articles/kitchen-remodeler-austin-together-design-235500958.html"
+     "title": "Google’s latest service shutdown says a lot about where it’s headed",
+     "publisher": "TheStreet",
+     "date": "2026-12-17",
+     "url": "https://www.thestreet.com/crypto/technology/googles-latest-service-shutdown-says-a-lot-about-where-its-headed"
     },
     {
-     "title": "Chamath: AI Builders That Aren’t Meta or Google Will “Pay Massively” for Buildout Funding. So Where Does That Leave Oracle?",
-     "publisher": "TIKR",
-     "date": "2026-12-16",
-     "url": "https://www.tikr.com/blog/chamath-ai-builders-that-arent-meta-or-google-will-pay-massively-for-buildout-funding-so-where-does-that-leave-oracle?ref=yahoofinance"
+     "title": "Hudson Pacific Signs Renewal and Expansion Lease with Google at Rincon Center",
+     "publisher": "Yahoo Finance",
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/real-estate/articles/hudson-pacific-signs-renewal-expansion-220000103.html"
+    },
+    {
+     "title": "Alphabet (GOOGL) Rises Higher Than Market: Key Facts",
+     "publisher": "Yahoo Finance",
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-rises-higher-market-214504697.html"
+    },
+    {
+     "title": "Alphabet Inc. (GOOG) Outperforms Broader Market: What You Need to Know",
+     "publisher": "Yahoo Finance",
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-outperforms-broader-214504590.html"
+    },
+    {
+     "title": "Alphabet’s AI Chip Business Could Send GOOGL Stock Back Above $400",
+     "publisher": "Yahoo Finance",
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-ai-chip-business-could-210544139.html"
     }
    ],
    "sources": {
@@ -456,13 +474,13 @@
    "fiscal_note": "12월 결산 — 2025년 상장",
    "note": null,
    "price": {
-    "value": 14.6,
-    "change_abs": -0.44,
-    "change_pct": -2.93,
-    "close_note": "Dec 15, 2026, 4:00 PM EST"
+    "value": 14.9,
+    "change_abs": 0.3,
+    "change_pct": 2.05,
+    "close_note": "Dec 16, 2026, 4:00 PM EST"
    },
-   "market_cap": 7820000000.0,
-   "enterprise_value": 6200000000.0,
+   "market_cap": 7980000000.0,
+   "enterprise_value": 6360000000.0,
    "shares_out": 535630000.0,
    "float": 312190000.0,
    "short": {
@@ -473,12 +491,12 @@
    },
    "multiples": {
     "pe_ttm": null,
-    "pe_fwd": 42.54,
-    "ps": 5.59,
-    "ps_fwd": 4.51,
+    "pe_fwd": 43.41,
+    "ps": 5.72,
+    "ps_fwd": 4.53,
     "pb": 5.06,
     "peg": 2.25,
-    "p_fcf": 34.86
+    "p_fcf": 35.64
    },
    "ttm": {
     "revenue": 1400000000.0,
@@ -512,8 +530,8 @@
       "revenue": 1060000000,
       "eps": 0.3,
       "analysts": null,
-      "source": "StockAnalysis.com (2026-12-16 조회)",
-      "as_of": "2026-12-16"
+      "source": "StockAnalysis.com (2026-12-17 조회)",
+      "as_of": "2026-12-17"
      },
      {
       "year": 2026,
@@ -558,15 +576,21 @@
     ]
    },
    "growth": {
-    "rev_3y": 29.39,
-    "eps_3y": 18.73
+    "rev_3y": 29.33,
+    "eps_3y": 20.12
    },
    "target": {
-    "mean": 27.41,
-    "rating": "Buy"
+    "mean": 26.5,
+    "rating": "Hold"
    },
    "earnings_date": "Nov 4, 2026",
    "news": [
+    {
+     "title": "Figma vs. Synopsys: Which Technology Stock Is a Better Buy for 2027?",
+     "publisher": "Motley Fool",
+     "date": "2026-12-17",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/16/figma-vs-synopsys-which-technology-stock-is-a-better-buy-for-2027/"
+    },
     {
      "title": "Piper Sandler cuts Figma rating as growth comparisons toughen",
      "publisher": "Yahoo Finance",
@@ -590,12 +614,6 @@
      "publisher": "trefis.com",
      "date": "2026-12-11",
      "url": "https://www.trefis.com/stock/fig/articles/633594/what-will-decide-figma-stock-over-the-next-six-months/2026-12-10"
-    },
-    {
-     "title": "Everyone Thinks Figma Is Eating Adobe—The $10.45B Cash-Flow Gap Tells Another Story",
-     "publisher": "247wallst.com",
-     "date": "2026-12-11",
-     "url": "https://247wallst.com/investing/2026/12/10/everyone-thinks-figma-is-eating-adobe-the-10-45b-cash-flow-gap-tells-another-story/"
     }
    ],
    "sources": {
