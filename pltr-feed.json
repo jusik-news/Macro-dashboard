@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-17T09:08:23+09:00",
+  "updated_at": "2026-12-17T09:09:10+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "7b2f38ff2aaa",
+      "published_at": "2026-12-17T09:09:10+09:00",
+      "category": "슬롯1_PLTR거시",
+      "title": "[12/17 슬롯1] PLTR $183.49(+3.11%) · JP모간/UBS 최선호주 & 과열형 리플레이션·둔화기(긴축)",
+      "summary": "거시 국면: 2×2 표상 과열형 리플레이션(성장↑×물가↑), 실제 경기순환은 둔화기(긴축 국면). S&P 500 6,974.08(+1.17%), 나스닥100 선물 26,592(+3.28%), VIX 23.77(-6.42%), 미 10년물 4.90%, 2년물 4.71%(+19bp), DXY 106.59, 원/달러 1,351.68원, 11월 CPI YoY 3.68%(근원 2.89%). 1월 FOMC +25bp 인상 확률 선물 역산 79~86%대 유지. PLTR: JP모간 2027 사이버보안 최선호주(Overweight, 목표가 $262)·UBS 2027 11대 최선호주(연평균 매출성장률 68% 추정) 선정, Mizuho는 목표가 $245→$230 조정(Outperform). 미 농무부(USDA) ROOTS 플랫폼 $13M 수의계약 집행(기존 $300M BPA 상한 내). 아셴브레너 Situational Awareness Form D/A 누적 $4.51B(투자자 141명) 확대.",
+      "source_url": "https://jusik-news.github.io/Macro-dashboard/?date=2026-12-17&slot=1"
+    },
     {
       "id": "98fe7020ef94",
       "published_at": "2026-12-17T09:08:23+09:00",
