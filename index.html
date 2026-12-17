@@ -1366,7 +1366,7 @@ const LIVE = {
     curve: "+19bp", curve3m: "+51bp",
     hy: "3.76%p", ig: "0.94%p", bbb: "1.18%p",
     mich: "55.7", michPrev: "51.5", inflExp: "3.5%",
-    vix: "23.77", fg: "24.46",
+    vix: "25.40", fg: "24.46",
     gdpnow: "+1.6%", empire: "15.9"
   };
 
@@ -1388,7 +1388,7 @@ const LIVE = {
     { cat: "rates", label: "커브 · 12/15", name: "장단기 금리차 (10Y-2Y)", val: KEYS.curve, sub: "FRED T10Y2Y (전일 +14bp) · 10Y-3M " + KEYS.curve3m + " (12/11)" },
     { cat: "rates", label: "신용 · 12/14", name: "하이일드 스프레드 (HY)", val: KEYS.hy, cls: "up", sub: "FRED · 한 주 새 +25bp · IG " + KEYS.ig + " · BBB " + KEYS.bbb + " (12/04)" },
 
-    { cat: "market", label: "변동성 · 12/15", name: "VIX 지수", val: KEYS.vix, cls: "fear", sub: "전일비 약 +3.2% · 20 위 경계 구간" },
+    { cat: "market", label: "변동성 · 12/15", name: "VIX 지수", val: KEYS.vix, cls: "fear", sub: "12/15 종가(FRED) · 전일 24.61 대비 +3.2% · 20 위 경계 구간" },
     { cat: "market", label: "심리 · 12/11", name: "CNN 공포탐욕지수", val: KEYS.fg, cls: "fear", sub: "극단적 공포 구간 (전일 24.11 · 전주 33.66)" },
     { cat: "market", label: "지수 · 12/15", name: "나스닥 종합", val: "23,106.43", cls: "fear", sub: "전일비 -0.87% · 연초 대비 -0.6%" },
     { cat: "market", label: "지수 · 12/15", name: "S&P 500", val: "6,893.46", cls: "fear", sub: "전일비 -1.30% · 다우 -1.62% (47,713.51)" },
@@ -2341,7 +2341,7 @@ const STOCKS_DATA = {"generated_at":"2026-12-17 09:01 KST","generated_iso":"2026
       { who: "시장가격 기준", key: "market",
         why: ["기대인플레(10Y BEI) {bei}% · 한 달 전 {beiM1}%",
               "하이일드 3.60 → 3.85, CCC 13.59 → 13.74 (12/8 → 12/14)",
-              "2년물 4.83% → 4.72%, VIX 21.8 → 24.6 (12/8 → 12/14)",
+              "2년물 4.83% → 4.72% (12/8 → 12/14), VIX 21.8 → 25.4 (12/8 → 12/15)",
               "디스인플레이션은 물가 하락이 아니라 물가 상승률 둔화"] }
     ],
     signals: [
