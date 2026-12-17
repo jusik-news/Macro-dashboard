@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-16T14:05:20+09:00",
+  "updated_at": "2026-12-17T09:08:23+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "98fe7020ef94",
+      "published_at": "2026-12-17T09:08:23+09:00",
+      "category": "밤사이보고서",
+      "title": "[PLTR 밤사이] JP모간($262)·UBS 내년 최선호주 선정 & USDA ROOTS $13M 계약",
+      "summary": "JP모간이 팔란티어를 2027년 사이버보안 소프트웨어 최선호주(Overweight, 목표가 $262)로 선정했고, UBS도 내년 11대 최선호주에 포함했습니다(Mizuho는 목표가 $245→$230 조정, Outperform 유지). 미 농무부(USDA)는 직원 약 13,000명 근태 추적용 ROOTS 플랫폼 구축에 $13M 수의계약을 집행했습니다(기존 $300M BPA 상한 내 개별 건).",
+      "source_url": "https://www.gurufocus.com/news/9259929/pltr-jpmorgan-names-palantir-top-pick-with-262-price-target"
+    },
     {
       "id": "f0413d863d4a",
       "published_at": "2026-12-16T14:05:20+09:00",
