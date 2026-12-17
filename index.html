@@ -2194,7 +2194,7 @@ const STOCKS_DATA = {"generated_at":"2026-12-17 09:01 KST","generated_iso":"2026
     var keys = SD && SD.tickers ? Object.keys(SD.tickers) : [];
     var msg = stk$('stkMsg');
     if (!msg) return;
-    msg.innerHTML = '현재 <b>' + keys.join('·') + '</b>가 등록되어 있으며, 새 종목 추가는 피클 채팅으로 요청하시면 바로 반영됩니다.' +
+    msg.innerHTML = '현재 <b>' + keys.join('·') + '</b>가 등록되어 있습니다.' +
       (q ? '<br><span class="stk-src">입력한 티커: ' + esc(q) + '</span>' : '');
     msg.hidden = false;
   }
