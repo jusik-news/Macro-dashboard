@@ -1,0 +1,59 @@
+# 대시보드 자료를 매일 자동으로 갱신합니다.
+# - macro-data.json: FRED 일별·주별 지표 5년치 (유동성·신용·변동성 카드, 이력 차트, 시장가격 점수)
+# - ext-data.json: 추가 화면용 월평균 지표, 섹터 ETF, 국채 입찰, 연준 발표, 스테이블코인
+# - index.html: 상단 실시간 블록(재무부 금리·BEI, 실업수당, 달러·원화), 시장·금리 카드 값, 기준 시각
+# 받지 못한 항목은 직전 값을 그대로 둡니다. 국면 판단 문장, ISM·NFIB, 종목 탭은 이 작업이 건드리지 않습니다.
+name: fetch-macro
+
+on:
+  schedule:
+    - cron: "50 22 * * 1-5"   # 한국 시각 화~토 오전 7:50 (재무부 전날 금리 반영 뒤)
+    - cron: "30 12 * * 1-5"   # 한국 시각 월~금 밤 9:30 (FRED 전날 종가 반영 뒤)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-macro
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: FRED 자료 받기
+        continue-on-error: true
+        run: python scripts/fetch_fred.py macro-data.json.new macro-data.json
+      - name: 확장 화면 자료 받기
+        continue-on-error: true
+        run: python scripts/fetch_ext.py ext-data.json.new ext-data.json
+      - name: 실시간 블록과 시장 카드 갱신
+        continue-on-error: true
+        run: python scripts/update_live.py index.html
+      - name: 바뀐 경우에만 반영
+        run: |
+          for f in macro-data.json ext-data.json; do
+            if [ -s "$f.new" ] && python -c "import json,sys; json.load(open(sys.argv[1]))" "$f.new"; then
+              mv "$f.new" "$f"
+            else
+              echo "$f 새 자료 없음, 기존 파일 유지"; rm -f "$f.new"
+            fi
+          done
+          if git diff --quiet -- macro-data.json ext-data.json index.html; then
+            echo "변경 없음"; exit 0
+          fi
+          git config user.name "macro-bot"
+          git config user.email "macro-bot@users.noreply.github.com"
+          git add macro-data.json ext-data.json index.html
+          git commit -m "data: 대시보드 자동 갱신 $(TZ=Asia/Seoul date '+%F %H:%M') KST"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 15
+          done
+          exit 1

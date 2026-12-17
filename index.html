@@ -1352,6 +1352,9 @@ const LIVE = {
   }
 };
 /* AUTO-DATA-END */
+/* MARKET-AUTO-START */
+const MKT = {};
+/* MARKET-AUTO-END */
 
   /* 매일 갱신하는 핵심 수치 — 여기 한 곳만 고치면 지표 카드와 국면 판단 문장에 함께 반영됩니다. */
   const KEYS = {
@@ -1398,6 +1401,64 @@ const LIVE = {
     { cat: "market", label: "농산물 · 12/11", name: "옥수수 선물", val: "444.50¢", sub: "전일비 +2.95%" },
     { cat: "market", label: "농산물 · 12/11", name: "소맥(밀) 선물", val: "560.00¢", sub: "전일비 +3.51%" }
   ];
+
+  /* MARKET-AUTO 블록(매일 자동 수집)에 값이 있으면 시장·금리 카드의 숫자와 기준 날짜를 그 값으로 바꿉니다. 값이 없으면 위에 적힌 값을 그대로 씁니다. */
+  (() => {
+    const M = (typeof MKT === "object" && MKT) || {};
+    const ok = (k) => M[k] && M[k].value != null && M[k].date;
+    const dd = (iso) => { const p = String(iso).split("-"); return Number(p[1]) + "/" + Number(p[2]); };
+    const nf = (v, d) => Number(v).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+    const sg = (v, d) => (v == null || isNaN(v)) ? "확인 못 함" : (v > 0 ? "+" : "") + nf(v, d);
+    const pc = (a, b) => (a == null || !b) ? null : (a / b - 1) * 100;
+    const bp = (v) => Math.round(v * 100);
+    const at = (k, base) => (M[k].date !== base ? " (" + dd(M[k].date) + ")" : "");
+    const set = (name, k, f) => { const c = INDICATORS_BASE.find((x) => x.name === name); if (c && ok(k)) f(c, M[k]); };
+    const tone = (c, chg) => { if (chg != null && chg < 0) c.cls = "fear"; else delete c.cls; };
+
+    set("VIX 지수", "VIXCLS", (c, v) => {
+      c.label = "변동성 · " + dd(v.date); c.val = nf(v.value, 2);
+      c.sub = dd(v.date) + " 종가(FRED)" + (v.prev != null ? " · 전일 " + nf(v.prev, 2) + " 대비 " + sg(pc(v.value, v.prev), 1) + "%" : "") +
+        " · " + (v.value > 30 ? "30 위 위험 구간" : v.value > 20 ? "20 위 경계 구간" : "20 아래 안정 구간");
+      if (v.value > 20) c.cls = "fear"; else delete c.cls;
+    });
+    set("나스닥 종합", "NASDAQCOM", (c, v) => {
+      const chg = pc(v.value, v.prev);
+      c.label = "지수 · " + dd(v.date); c.val = nf(v.value, 2);
+      c.sub = "전일비 " + sg(chg, 2) + "%" + (v.ytd_base ? " · 연초 대비 " + sg(pc(v.value, v.ytd_base), 1) + "%" : "") + " · FRED";
+      tone(c, chg);
+    });
+    set("S&P 500", "SP500", (c, v) => {
+      const chg = pc(v.value, v.prev);
+      c.label = "지수 · " + dd(v.date); c.val = nf(v.value, 2);
+      c.sub = "전일비 " + sg(chg, 2) + "%" + (ok("DJIA") ? " · 다우 " + sg(pc(M.DJIA.value, M.DJIA.prev), 2) + "% (" + nf(M.DJIA.value, 2) + ")" + at("DJIA", v.date) : "") + " · FRED";
+      tone(c, chg);
+    });
+    set("WTI 원유 (2월물)", "DCOILWTICO", (c, v) => {
+      c.name = "WTI 원유 (현물)"; c.label = "원자재 · " + dd(v.date); c.val = "$" + nf(v.value, 2);
+      c.sub = "전일비 " + sg(pc(v.value, v.prev), 2) + "% · FRED" + (ok("GC=F") ? " · 금 $" + nf(M["GC=F"].value, 0) + " (" + sg(pc(M["GC=F"].value, M["GC=F"].prev), 2) + "%)" + at("GC=F", v.date) : "");
+    });
+    set("구리 선물 (HG=F)", "HG=F", (c, v) => { c.label = "원자재 · " + dd(v.date); c.val = "$" + nf(v.value, 2) + "/lb"; c.sub = "전일비 " + sg(pc(v.value, v.prev), 2) + "%"; });
+    set("옥수수 선물", "ZC=F", (c, v) => { c.label = "농산물 · " + dd(v.date); c.val = nf(v.value, 2) + "¢"; c.sub = "전일비 " + sg(pc(v.value, v.prev), 2) + "%"; });
+    set("소맥(밀) 선물", "ZW=F", (c, v) => { c.label = "농산물 · " + dd(v.date); c.val = nf(v.value, 2) + "¢"; c.sub = "전일비 " + sg(pc(v.value, v.prev), 2) + "%"; });
+    set("미 국채 2년물 (2Y)", "DGS2", (c, v) => {
+      c.label = "국채 · " + dd(v.date); c.val = nf(v.value, 2) + "%";
+      c.sub = "FRED DGS2" + (v.prev != null ? " (전일 " + nf(v.prev, 2) + "%)" : "") + (v.w1 != null ? " · 한 주 새 " + sg(bp(v.value - v.w1), 0) + "bp" : "");
+    });
+    set("미 국채 10년물 (10Y)", "DGS10", (c, v) => {
+      c.label = "국채 · " + dd(v.date); c.val = nf(v.value, 2) + "%";
+      c.sub = "FRED DGS10" + (ok("DGS30") ? " · 30Y " + nf(M.DGS30.value, 2) + "%" + at("DGS30", v.date) : "") + (ok("DGS3MO") ? " · 3M " + nf(M.DGS3MO.value, 2) + "%" + at("DGS3MO", v.date) : "");
+    });
+    set("장단기 금리차 (10Y-2Y)", "T10Y2Y", (c, v) => {
+      c.label = "커브 · " + dd(v.date); c.val = sg(bp(v.value), 0) + "bp";
+      c.sub = "FRED T10Y2Y" + (v.prev != null ? " (전일 " + sg(bp(v.prev), 0) + "bp)" : "") + (ok("T10Y3M") ? " · 10Y-3M " + sg(bp(M.T10Y3M.value), 0) + "bp" + at("T10Y3M", v.date) : "");
+    });
+    set("하이일드 스프레드 (HY)", "BAMLH0A0HYM2", (c, v) => {
+      c.label = "신용 · " + dd(v.date); c.val = nf(v.value, 2) + "%p";
+      c.sub = "FRED" + (v.w1 != null ? " · 한 주 새 " + sg(bp(v.value - v.w1), 0) + "bp" : "") +
+        (ok("BAMLC0A0CM") ? " · IG " + nf(M.BAMLC0A0CM.value, 2) + "%p" : "") + (ok("BAMLC0A4CBBB") ? " · BBB " + nf(M.BAMLC0A4CBBB.value, 2) + "%p" : "") +
+        (ok("BAMLC0A0CM") ? at("BAMLC0A0CM", v.date) : "");
+    });
+  })();
 
   /* ---------- 2×2 국면 ---------- */
   const REGIMES = [
@@ -2410,8 +2471,21 @@ const STOCKS_DATA = {"generated_at":"2026-12-18 07:46 KST","generated_iso":"2026
     SCORE.market.forEach((r) => {
       if (!r.sid) return;
       const o = (series[r.sid] || {}).obs || [];
-      if (o.length >= 2) { r.prev = o[0][1]; r.now = o[o.length - 1][1]; r.prevLabel = md(o[0][0]); r.src = "FRED " + md(o[o.length - 1][0]); }
+      if (o.length >= 2) { const b = o[Math.max(0, o.length - 5)]; r.prev = b[1]; r.now = o[o.length - 1][1]; r.prevLabel = md(b[0]); r.endLabel = md(o[o.length - 1][0]); r.src = "FRED " + md(o[o.length - 1][0]); }
     });
+    /* 시장가격 쪽 설명 두 줄을 받은 자료(최근 한 주)로 다시 씁니다. 자료가 없으면 위에 적힌 문장을 그대로 둡니다. */
+    const mr = (sid) => SCORE.market.find((r) => r.sid === sid && r.endLabel);
+    const span = (a) => " (" + a.prevLabel + " → " + a.endLabel + ")";
+    const two = (a, da, ua, na, b, db, ub, nb) => {
+      if (!a || !b) return null;
+      const s1 = na + " " + fmt(a.prev, da) + ua + " → " + fmt(a.now, da) + ua, s2 = nb + " " + fmt(b.prev, db) + ub + " → " + fmt(b.now, db) + ub;
+      return (a.prevLabel === b.prevLabel && a.endLabel === b.endLabel) ? s1 + ", " + s2 + span(a) : s1 + span(a) + ", " + s2 + span(b);
+    };
+    const mk = RV.calls.find((c) => c.key === "market");
+    if (mk) {
+      const l1 = two(mr("BAMLH0A0HYM2"), 2, "", "하이일드", mr("BAMLH0A3HYC"), 2, "", "CCC"); if (l1) mk.why[1] = l1;
+      const l2 = two(mr("DGS2"), 2, "%", "2년물", mr("VIXCLS"), 1, "", "VIX"); if (l2) mk.why[2] = l2;
+    }
     const res = renderScores();
     const tbl = (title, rows) => '<table class="sc-table"><caption class="pl-sub" style="text-align:left;padding:8px 0 2px;font-weight:700">' + esc(title) +
       '</caption><thead><tr><th>축</th><th>지표</th><th>직전 → 지금</th><th>점수</th></tr></thead><tbody>' +
@@ -2483,14 +2557,14 @@ const STOCKS_DATA = {"generated_at":"2026-12-18 07:46 KST","generated_iso":"2026
           valTxt = (c.unit === "bp" ? sgn(v, 0) : fmt(v, d)) + (c.unit === "T" ? "조 달러" : c.unit === "%p" ? "%p" : c.unit === "bp" ? "bp" : "");
           if (c.lo) st = v < c.bad ? ["st-bad", "위험"] : v < c.watch ? ["st-watch", "주의"] : ["st-good", "좋음"];
           else st = v > c.bad ? ["st-bad", "위험"] : v > c.watch ? ["st-watch", "주의"] : ["st-good", "좋음"];
-          if (o.length >= 2) { const p = o[0]; sub = md(p[0]) + " " + (c.unit === "bp" ? sgn(p[1], 0) : fmt(p[1], d)) + " → " + md(last[0]); }
+          if (o.length >= 2) { const p = o[Math.max(0, o.length - 5)]; sub = md(p[0]) + " " + (c.unit === "bp" ? sgn(p[1], 0) : fmt(p[1], d)) + " → " + md(last[0]); }
         }
         sub = md(last[0]) + " 기준 · " + sub;
       } else {
         sub = "값을 가져오지 못했습니다. 자동 수집 연결 후 채워집니다.";
       }
       return '<div class="pl-card"><div class="pl-top"><span class="pl-name">' + esc(c.name) + '</span><span class="pl-st ' + st[0] + '">' + esc(st[1]) + '</span></div>' +
-        '<div class="pl-val">' + esc(valTxt) + '</div>' + spark(o) +
+        '<div class="pl-val">' + esc(valTxt) + '</div>' + spark(o.slice(-5)) +
         '<div class="pl-sub">' + esc(sub) + '</div>' + (c.note ? '<div class="pl-sub">' + esc(c.note) + '</div>' : '') +
         '<div class="pl-sub">' + esc(c.rule) + '</div></div>';
     }).join("");
