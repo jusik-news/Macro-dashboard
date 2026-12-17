@@ -1105,7 +1105,7 @@
       <h1>거시·매크로 국면 대시보드</h1>
     </div>
     <div class="meta">
-      <span>기준 2026-12-18 07:46 KST·수집</span>
+      <span>기준 2026-12-18 08:25 KST·수집</span>
       <span class="pill" id="macroPill"><span class="dot"></span>스태그 압력 · 시장은 둔화 반영 (판단 엇갈림)</span>
     </div>
   </header>
@@ -1284,7 +1284,7 @@
 <script>
   /* AUTO-DATA-START */
 const LIVE = {
-  "as_of": "2026-12-18 07:46",
+  "as_of": "2026-12-18 08:25",
   "real10": {
     "date": "2026-12-17",
     "value": 2.86,
@@ -1308,13 +1308,13 @@ const LIVE = {
     "value": 4.99
   },
   "claims": {
-    "week": "2026-12-05",
-    "value": 193000,
-    "prev": 181000,
-    "ma4": 191750,
-    "release": "2026-12-10",
-    "src": "DOL ETA 주간 실업수당 보도자료",
-    "stale": "claims sources failed (FRED, DOL pdf)"
+    "week": "2026-12-12",
+    "value": 181000,
+    "prev": 195000,
+    "ma4": 187000,
+    "release": "2026-12-17",
+    "src": "FRED ICSA (미 노동부 주간 실업수당)",
+    "stale": null
   },
   "ism_mfg": {
     "period": "2026-11",
@@ -1342,18 +1342,148 @@ const LIVE = {
   },
   "dxy": {
     "date": "2026-12-17",
-    "value": 106.049,
-    "chg": -0.54
+    "value": 106.031,
+    "chg": -0.55
   },
   "usdkrw": {
     "date": "2026-12-17",
-    "value": 1339.85,
-    "chg": -0.08
+    "value": 1339.5,
+    "chg": -0.1
   }
 };
 /* AUTO-DATA-END */
 /* MARKET-AUTO-START */
-const MKT = {};
+const MKT = {
+  "VIXCLS": {
+    "date": "2026-12-16",
+    "value": 23.77,
+    "prev": 25.4,
+    "w1": 20.73,
+    "src": "FRED VIXCLS"
+  },
+  "SP500": {
+    "date": "2026-12-16",
+    "value": 6974.08,
+    "prev": 6893.46,
+    "w1": 7258.07,
+    "src": "FRED SP500",
+    "ytd_base": 6845.5
+  },
+  "NASDAQCOM": {
+    "date": "2026-12-16",
+    "value": 23448.5,
+    "prev": 23106.43,
+    "w1": 24063.38,
+    "src": "FRED NASDAQCOM",
+    "ytd_base": 23241.99
+  },
+  "DJIA": {
+    "date": "2026-12-17",
+    "value": 48973.79,
+    "prev": 47916.42,
+    "w1": 49148.59,
+    "src": "FRED DJIA",
+    "ytd_base": 48063.29
+  },
+  "DCOILWTICO": {
+    "date": "2026-12-15",
+    "value": 77.73,
+    "prev": 79.19,
+    "w1": 84.21,
+    "src": "FRED DCOILWTICO"
+  },
+  "DGS2": {
+    "date": "2026-12-16",
+    "value": 4.71,
+    "prev": 4.67,
+    "w1": 4.78,
+    "src": "FRED DGS2"
+  },
+  "DGS10": {
+    "date": "2026-12-16",
+    "value": 4.9,
+    "prev": 4.84,
+    "w1": 4.92,
+    "src": "FRED DGS10"
+  },
+  "DGS30": {
+    "date": "2026-12-16",
+    "value": 5.3,
+    "prev": 5.24,
+    "w1": 5.31,
+    "src": "FRED DGS30"
+  },
+  "DGS3MO": {
+    "date": "2026-12-16",
+    "value": 4.39,
+    "prev": 4.39,
+    "w1": 4.38,
+    "src": "FRED DGS3MO"
+  },
+  "T10Y2Y": {
+    "date": "2026-12-17",
+    "value": 0.18,
+    "prev": 0.19,
+    "w1": 0.15,
+    "src": "FRED T10Y2Y"
+  },
+  "T10Y3M": {
+    "date": "2026-12-17",
+    "value": 0.59,
+    "prev": 0.51,
+    "w1": 0.57,
+    "src": "FRED T10Y3M"
+  },
+  "BAMLH0A0HYM2": {
+    "date": "2026-12-16",
+    "value": 3.89,
+    "prev": 3.91,
+    "w1": 3.65,
+    "src": "FRED BAMLH0A0HYM2"
+  },
+  "BAMLC0A0CM": {
+    "date": "2026-12-16",
+    "value": 1.03,
+    "prev": 1.03,
+    "w1": 0.95,
+    "src": "FRED BAMLC0A0CM"
+  },
+  "BAMLC0A4CBBB": {
+    "date": "2026-12-16",
+    "value": 1.29,
+    "prev": 1.28,
+    "w1": 1.2,
+    "src": "FRED BAMLC0A4CBBB"
+  },
+  "HG=F": {
+    "date": "2026-12-17",
+    "value": 5.48,
+    "prev": 5.22,
+    "w1": 5.47,
+    "src": "Yahoo HG=F"
+  },
+  "ZC=F": {
+    "date": "2026-12-17",
+    "value": 441.0,
+    "prev": 437.75,
+    "w1": 431.75,
+    "src": "Yahoo ZC=F"
+  },
+  "ZW=F": {
+    "date": "2026-12-17",
+    "value": 551.25,
+    "prev": 546.25,
+    "w1": 541.0,
+    "src": "Yahoo ZW=F"
+  },
+  "GC=F": {
+    "date": "2026-12-17",
+    "value": 3712.9,
+    "prev": 3638.8,
+    "w1": 3745.8,
+    "src": "Yahoo GC=F"
+  }
+};
 /* MARKET-AUTO-END */
 
   /* 매일 갱신하는 핵심 수치 — 여기 한 곳만 고치면 지표 카드와 국면 판단 문장에 함께 반영됩니다. */
