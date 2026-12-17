@@ -1186,13 +1186,6 @@
     <div class="events">
       <div class="ev">
         <div>
-          <div class="ev-name">11월 PPI 발표</div>
-          <div class="ev-note">10월 +6.5% YoY 이후 추세 확인 · CPI +3.7% 이후 첫 물가 지표</div>
-        </div>
-        <div class="ev-time">12/15</div>
-      </div>
-      <div class="ev">
-        <div>
           <div class="ev-name">미시간대 소비자심리 최종치</div>
           <div class="ev-note">12월 예비 55.7 / 1년 기대 3.5%</div>
         </div>
@@ -1766,7 +1759,7 @@ const LIVE = {
     const next =
       '<div class="now-next">' +
         "<b>다음 확인 관문</b>" +
-        "<p>11월 CPI(" + k.cpiYoy + " YoY)는 여전히 2% 목표를 크게 웃돌았습니다. 다음 관문은 12/15 PPI와 12/23 PCE입니다(일정 카드는 아래). "
+        "<p>11월 CPI(" + k.cpiYoy + " YoY)는 여전히 2% 목표를 크게 웃돌았습니다. 다음 관문은 12/23 PCE입니다(일정 카드는 아래). "
         + "물가가 꺾이면 골디락스 방향으로, 고용 감소가 2~3개월 이어지고 물가가 고착되면 스태그플레이션 칸으로 이동합니다.</p>" +
       "</div>";
 
@@ -2362,7 +2355,7 @@ const STOCKS_DATA = {"generated_at":"2026-12-17 09:01 KST","generated_iso":"2026
               "디스인플레이션은 물가 하락이 아니라 물가 상승률 둔화"] }
     ],
     signals: [
-      { name: "11월 PCE · 12/18", rule: "근원 PCE 전월비 0.3% 이상이면 스태그 쪽, 0.2% 이하면 둔화 쪽", lean: "wait" },
+      { name: "11월 PCE · 12/23", rule: "근원 PCE 전월비 0.3% 이상이면 스태그 쪽, 0.2% 이하면 둔화 쪽", lean: "wait" },
       { name: "기대인플레 2% 선", rule: "10Y BEI가 2% 아래로 내려가면 둔화 쪽 확정에 가까움", lean: "auto-bei" },
       { name: "12월 고용 · 1/8", rule: "감소가 이어지면 둔화 쪽, 반등하면 스태그 압력 유지", lean: "wait" }
     ]
