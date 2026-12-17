@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-17T09:09:11+09:00",
+  "updated_at": "2026-12-17T09:09:12+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "086639db549c",
+      "published_at": "2026-12-17T09:09:12+09:00",
+      "category": "슬롯3_GOOGL",
+      "title": "[12/17 슬롯3] 구글 FTC $1B 합의·제미나이 티타늄 공개 & 오늘 밤(12/17) 美 실업수당·MU 실적",
+      "summary": "GOOGL $266.22(+1.39%): 미 FTC와 아동 프라이버시(COPPA) 위반 사상 최대 $1B(10억 달러) 민사 과징금 합의 및 학교·학부모 AI 검색 비활성화 기능 도입 발표. 동시에 사이버보안 특화 모델 제미나이 티타늄(Gemini Titanium) 공개(위즈 Red Agent 연계 제한적 공급). 파이퍼 샌들러는 구글 TPU 외판 매출 2028년 $104B 성장 가능성 전망. 오늘 밤(12/17 KST) 예정: 22:30 美 신규 실업수당 청구건수·11월 주택착공·12월 필라델피아 연은 지수, 장 마감 후 마이크론(MU) FQ1-27 실적 발표. [제미나이 슬롯3 차트 가이드] GOOGL 최근 4분기 OCF vs Capex 추이(Q3-26 $42.3B vs $51.4B).",
+      "source_url": "https://jusik-news.github.io/Macro-dashboard/?date=2026-12-17&slot=3"
+    },
     {
       "id": "8ab38d1b88ae",
       "published_at": "2026-12-17T09:09:11+09:00",
