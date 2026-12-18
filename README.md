@@ -18,14 +18,14 @@
 | `index.html` | 사이트 전체 (외부 의존성 없는 단일 HTML/CSS/JS) |
 | `.nojekyll` | GitHub Pages의 Jekyll 처리 생략 |
 | `manual.json` | 판단·월간 발표 값 (사람이나 매일 루틴이 고치는 유일한 해석 파일) |
-| `scripts/`, `.github/workflows/fetch-macro.yml` | 자동 갱신 |
+| `scripts/`, `.github/workflows/macro-update.yml` | 자동 갱신 |
 | `deploy.sh` | 푸시 → Pages 활성화 → 배포 검증까지 한 번에 수행 |
 
 GitHub Pages: `main` 브랜치 `/` 루트, 주소 `https://jusik-news.github.io/Macro-dashboard/` (대문자 `M`)
 
 ## 수치 갱신 방법
 
-### 자동 (GitHub Actions `fetch-macro`, 매시 17분 · manual.json이 올라오면 바로)
+### 자동 (GitHub Actions `macro-update`, 매시 17분 · manual.json이 올라오면 바로)
 
 - `macro-data.json`, `ext-data.json`: FRED·재무부·야후 등에서 받아 갱신 (`scripts/fetch_fred.py`, `scripts/fetch_ext.py`)
 - `index.html`의 `LIVE`·`MKT` 블록과 '기준 … KST·수집' 시각: `scripts/update_live.py`가 갱신. 바뀐 값이 없으면 커밋하지 않음
@@ -35,8 +35,6 @@ GitHub Pages: `main` 브랜치 `/` 루트, 주소 `https://jusik-news.github.io/
 
 `LIVE`·`MKT`·`MANUAL` 블록은 손으로 고치지 않습니다.
 
-깃허브의 매시 예약 실행은 `.github/workflows/fetch-macro.yml`의 예약 줄을 마지막으로 고친 계정으로 돕니다.
-이 줄은 저장소 소유자 계정(깃허브 웹 화면)으로만 고칩니다. Claude 계정으로 고치면 예약 실행이 멈출 수 있습니다.
 
 ### 사람이나 매일 루틴이 고치는 파일
 
