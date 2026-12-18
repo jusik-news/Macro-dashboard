@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-18T09:07:17+09:00",
+  "updated_at": "2026-12-18T10:04:59+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "8bf038de6a7a",
+      "published_at": "2026-12-18T10:04:59+09:00",
+      "category": "PLTR 공시",
+      "title": "알렉산더 무어 이사 Form 4 매도 (16,000주, 약 $2.87M)",
+      "summary": "• 거래 주체: 알렉산더 D. 무어(Alexander D. Moore, 이사)\n• 매도 내역: 2026-12-15 Class A 보통주 16,000주 장내 매도 (가중평균 약 $179.15, 총 약 $2,866,478)\n• 비고: 2025-12-11 체결된 Rule 10b5-1 사전 매매 계획에 따른 매도, 거래 후 보유 1,015,095주",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000028/xslF345X06/wk-form4_1797555703.xml"
+    },
     {
       "id": "8dca8c93dc03",
       "published_at": "2026-12-18T09:07:17+09:00",
