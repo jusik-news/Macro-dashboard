@@ -76,6 +76,14 @@ def main(out="macro-data.json", prev="macro-data.json"):
             obs = fetch_csv(sid, start)
         except Exception as e:
             print(sid, "실패:", e, file=sys.stderr)
+            if getattr(e, "code", None) and not failed:  # 첫 실패 한 번만 응답 내용을 남깁니다(차단 원인 확인용).
+                try:
+                    hdr = {k: v for k, v in e.headers.items() if k.lower() in ("server", "content-type", "retry-after", "x-cache", "via", "cf-ray")}
+                    body = e.read()[:400].decode("utf-8", "replace").replace("\n", " ")
+                    print("  응답 머리:", hdr, file=sys.stderr)
+                    print("  응답 본문:", body, file=sys.stderr)
+                except Exception:  # noqa: BLE001
+                    pass
             obs = []
         if not obs:
             failed.append(sid)
