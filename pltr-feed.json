@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-18T09:07:16+09:00",
+  "updated_at": "2026-12-18T09:07:17+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "8dca8c93dc03",
+      "published_at": "2026-12-18T09:07:17+09:00",
+      "category": "슬롯3_GOOGL",
+      "title": "[2026-12-18 슬롯3] GOOGL $279.92…Gemini Live Duplex 1·기업용 Gemini Minis 공개와 미시간대 소비심리 대기",
+      "summary": "GOOGL 마감 $279.92(PE 14.64, fwdPE 20.36). 보고 들으며 동시에 말하는 전이중 AI 모델 Gemini Live Duplex 1·Gemini Live 1과 기업용 Gemini Minis를 공개해 AI Capex 우려를 일부 완화. 추가로 의생명 임베딩 모델 EmbeddingGemma·Google Finance iOS 앱 발표. 오늘 밤(12/18 24:00 KST) 미시간대 소비심리 확정치·경기선행지수 발표 대기. [차트 포인트: PLTR·MU·GOOGL 4개 분기 매출·영업이익, GOOGL OCF($42.3B) vs Capex($51.4B)]",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
     {
       "id": "466bb94dbee1",
       "published_at": "2026-12-18T09:07:16+09:00",
