@@ -35,6 +35,9 @@ GitHub Pages: `main` 브랜치 `/` 루트, 주소 `https://jusik-news.github.io/
 
 `LIVE`·`MKT`·`MANUAL` 블록은 손으로 고치지 않습니다.
 
+깃허브의 매시 예약 실행은 `.github/workflows/fetch-macro.yml`의 예약 줄을 마지막으로 고친 계정으로 돕니다.
+이 줄은 저장소 소유자 계정(깃허브 웹 화면)으로만 고칩니다. Claude 계정으로 고치면 예약 실행이 멈출 수 있습니다.
+
 ### 사람이나 매일 루틴이 고치는 파일
 
 - `manual.json` (판단·월간 발표 값)
