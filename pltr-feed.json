@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-17T13:47:54+09:00",
+  "updated_at": "2026-12-18T09:07:14+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "83a5f0badcae",
+      "published_at": "2026-12-18T09:07:14+09:00",
+      "category": "슬롯1_PLTR거시",
+      "title": "[2026-12-18 슬롯1] PLTR $194.80·실업수당 57년 최저 속 1월 FOMC 인상 확률 81%",
+      "summary": "PLTR 마감 $194.80(PE 137.23, fwdPE 84.50). CFO 데이비드 글레이저 Form 144(9,000주, 약 $164.7만) 외 신규 계약·8-K 없음. 거시에서는 신규 실업수당 청구 181,000건(4주 평균 187,000건, 1969년 6월 이후 최저)으로 고용이 탄탄해 1월 FOMC +25bp 인상 확률이 81.1%를 유지. S&P500 7,196.60(+3.19%), VIX 20.38(-14.26%), 미 10Y 4.99%, 원/달러 1,337.98원. [차트 포인트: 실업수당 4주 평균 187k vs 1월 FOMC 확률]",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726012449/xsl144X01/primary_doc.xml"
+    },
     {
       "id": "25e1bfab906b",
       "published_at": "2026-12-17T13:47:54+09:00",
