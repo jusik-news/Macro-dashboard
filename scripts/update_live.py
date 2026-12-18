@@ -9,7 +9,7 @@
 받지 못한 항목은 직전 값을 그대로 둡니다. 숫자를 지어내지 않습니다.
 사용법: python scripts/update_live.py [index.html]
 """
-import csv, io, json, re, sys, urllib.request, urllib.parse, datetime as dt
+import csv, io, json, os, re, sys, urllib.request, urllib.parse, datetime as dt
 
 KST = dt.timezone(dt.timedelta(hours=9))
 UA = {"User-Agent": "macro-dashboard-fetch/1.0"}
@@ -129,6 +129,7 @@ def main(path="index.html"):
     live = read_const(html, "/* AUTO-DATA-START */", "/* AUTO-DATA-END */", "LIVE")
     mkt = read_const(html, "/* MARKET-AUTO-START */", "/* MARKET-AUTO-END */", "MKT")
     changed = 0
+    live_old, mkt_old = json.loads(json.dumps(live)), json.loads(json.dumps(mkt))
 
     # 1) 재무부 명목·실질 10년, BEI
     years = [today.year - 1, today.year]
@@ -187,13 +188,30 @@ def main(path="index.html"):
             mkt[sym] = entry(obs, 2, "Yahoo " + sym)
             changed += 1
 
-    if not changed:
-        print("받은 자료가 없어 그대로 둡니다.", *log, sep="\n")
+    # 5) 판단·월간 발표 값: manual.json을 MANUAL 블록에 넣고, ISM·NFIB는 LIVE에도 복사
+    man_path = os.path.join(os.path.dirname(os.path.abspath(path)), "manual.json")
+    man_old = read_const(html, "/* MANUAL-START */", "/* MANUAL-END */", "MANUAL")
+    man = man_old
+    if os.path.exists(man_path):
+        try:
+            man = json.load(open(man_path, encoding="utf-8"))
+        except Exception as e:
+            log.append(f"manual.json을 읽지 못해 직전 값 유지: {e}")
+    for k, v in (man.get("live") or {}).items():
+        live[k] = v
+
+    def core(d):  # 수집 시각과 '직전 값 유지' 표시는 비교에서 뺌
+        return {k: ({a: b for a, b in v.items() if a != "stale"} if isinstance(v, dict) else v)
+                for k, v in d.items() if k != "as_of"}
+    same = (core(live) == core(live_old) and mkt == mkt_old and man == man_old)
+    if same:
+        print("바뀐 값이 없어 그대로 둡니다. (받은 항목", changed, ")", *log, sep="\n")
         return
     stamp = now.strftime("%Y-%m-%d %H:%M")
     live["as_of"] = stamp
     html = write_const(html, "/* AUTO-DATA-START */", "/* AUTO-DATA-END */", "LIVE", live)
     html = write_const(html, "/* MARKET-AUTO-START */", "/* MARKET-AUTO-END */", "MKT", mkt)
+    html = write_const(html, "/* MANUAL-START */", "/* MANUAL-END */", "MANUAL", man)
     html, n = re.subn(r"기준 \d{4}-\d{2}-\d{2} \d{2}:\d{2} KST·수집", "기준 " + stamp + " KST·수집", html)
     if n != 1:
         log.append(f"기준 시각 줄을 {n}곳에서 찾음")

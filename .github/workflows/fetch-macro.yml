@@ -2,13 +2,17 @@
 # - macro-data.json: FRED 일별·주별 지표 5년치 (유동성·신용·변동성 카드, 이력 차트, 시장가격 점수)
 # - ext-data.json: 추가 화면용 월평균 지표, 섹터 ETF, 국채 입찰, 연준 발표, 스테이블코인
 # - index.html: 상단 실시간 블록(재무부 금리·BEI, 실업수당, 달러·원화), 시장·금리 카드 값, 기준 시각
-# 받지 못한 항목은 직전 값을 그대로 둡니다. 국면 판단 문장, ISM·NFIB, 종목 탭은 이 작업이 건드리지 않습니다.
+# - manual.json: 월간 발표 값과 해석(판단 부분)을 index.html의 MANUAL 블록에 넣습니다. manual.json이 바뀌어 올라오면 바로 실행됩니다.
+# 받지 못한 항목은 직전 값을 그대로 둡니다. 국면 판단 문장·배지·기준일은 화면에서 자동 계산됩니다.
 name: fetch-macro
 
 on:
   schedule:
     - cron: "17 * * * *"   # 1시간마다 매시 17분 (바뀐 값이 없으면 커밋하지 않음)
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [manual.json]
 
 permissions:
   contents: write
