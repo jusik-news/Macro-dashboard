@@ -11,6 +11,8 @@ ext-data.json 으로 저장합니다. 표준 라이브러리만 씁니다.
 """
 import os, csv, io, json, sys, time, urllib.request, urllib.parse, datetime as dt
 import xml.etree.ElementTree as ET
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fred_api
 
 UA = {"User-Agent": "macro-dashboard-fetch/1.0"}
 
@@ -95,6 +97,9 @@ def parse_csv(text):
 
 
 def fred_series(sid, freq, start):
+    api = fred_api.observations(sid, start, monthly_avg=(freq == "M"))
+    if api is not None:
+        return api
     q = {"id": sid, "cosd": start}
     if freq == "M":
         q.update({"fq": "Monthly", "fam": "avg"})

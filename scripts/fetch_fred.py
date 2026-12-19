@@ -2,7 +2,9 @@
 """FRED 공개 CSV에서 거시 지표를 모아 macro-data.json 으로 저장합니다.
 표준 라이브러리만 씁니다. API 키가 없어도 됩니다.
 값을 못 가져온 지표는 obs 를 빈 목록으로 두고, 지어내지 않습니다."""
-import csv, io, json, sys, urllib.request, datetime as dt
+import csv, io, json, os, sys, urllib.request, datetime as dt
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fred_api
 
 YEARS = 5
 SERIES = {
@@ -38,6 +40,9 @@ SERIES = {
 }
 
 def fetch_csv(sid, start):
+    api = fred_api.observations(sid, start)
+    if api is not None:
+        return api
     url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd={start}"
     req = urllib.request.Request(url, headers={"User-Agent": "macro-dashboard-fetch/1.0"})
     with urllib.request.urlopen(req, timeout=30) as r:
