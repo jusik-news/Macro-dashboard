@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-19T09:05:45+09:00",
+  "updated_at": "2026-12-19T09:05:47+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "873eeb259786",
+      "published_at": "2026-12-19T09:05:47+09:00",
+      "category": "슬롯2_메모리",
+      "title": "[2026-12-19] MU $806.37(-6.2%) · FQ1-27 사상 최대 실적($63.61B)과 선계약 $26.55B vs 중국 주문 축소 변수",
+      "summary": "마감 $806.37(PE 7.27 / fwdPE 4.19). MU FQ1-27 매출 $63,613M(+366.3% YoY)·Non-GAAP EPS $39.93·매출총이익률 87.0%, 장기 선계약 예치금 $26,551M(+13.66B QoQ), 자사주 매입 $36B 증액에도 가이던스($68.0B) 기대치 부합·고점론 속 주가 하락. 월가는 BofA $1,100 상향 vs 모건스탠리($1,000)·JP모건($1,075) 하향으로 엇갈림. 카운터포인트는 2026년 삼성 DRAM 매출 1위(38%) 탈환 전망, 디인포메이션은 중국 빅테크의 삼성·SK하이닉스 다년 계약 주문 축소 타진을 보도했습니다.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+    },
     {
       "id": "e3af27a436d3",
       "published_at": "2026-12-19T09:05:45+09:00",
