@@ -10,6 +10,8 @@
 사용법: python scripts/update_live.py [index.html]
 """
 import csv, io, json, os, re, sys, urllib.request, urllib.parse, datetime as dt
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fred_api
 
 KST = dt.timezone(dt.timedelta(hours=9))
 UA = {"User-Agent": "macro-dashboard-fetch/1.0"}
@@ -28,6 +30,9 @@ def get(url, headers=UA, timeout=30):
 
 
 def fred(sid, start):
+    api = fred_api.observations(sid, start)
+    if api is not None:
+        return api
     url = "https://fred.stlouisfed.org/graph/fredgraph.csv?" + urllib.parse.urlencode({"id": sid, "cosd": start})
     out = []
     for row in csv.reader(io.StringIO(get(url))):
