@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-19T09:05:48+09:00",
+  "updated_at": "2026-12-20T09:06:06+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "64b5f9139577",
+      "published_at": "2026-12-20T09:06:06+09:00",
+      "category": "슬롯3_GOOGL",
+      "title": "[2026-12-20] 구글 Ironwood TPU 생태계 확장 vs 나스닥 3연속 반등·미 경상수지 적자 확대",
+      "summary": "GOOGL $282.49(+0.92%, 시총 $3.45조, 52주 고점 $408.61 대비 -30%). Ai2 차세대 오픈모델 Olmo 초기 테스트가 구글 Ironwood TPU에서 구동되고 Anthropic 등 주요 연구소가 TPU를 임대 중. Google Research는 에이전트 토큰 사용량을 50% 줄이는 SpannerCG 오픈소스 공개. 한편 미국 3분기 경상수지 적자는 -3,614억 달러(GDP 4.4%, 전분기 대비 +39.0% 확대), 잠정주택매매지수 62.7(사상 최저)로 12/23 PCE 물가가 핵심 변수.",
+      "source_url": "https://thenextweb.com/news/ai2-olmo-google-cloud-tpu-next-open-model-preview#2026-12-20"
+    },
     {
       "id": "1851ae874001",
       "published_at": "2026-12-19T09:05:48+09:00",
