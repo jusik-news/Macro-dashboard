@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-20T09:06:06+09:00",
+  "updated_at": "2026-12-20T09:06:08+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "85bf4650b707",
+      "published_at": "2026-12-20T09:06:08+09:00",
+      "category": "슬롯2_메모리",
+      "title": "[2026-12-20] 마이크론 역대 최대 실적에도 -6.21% 조정 — HBM 완판·뉴욕 250억달러 패키징 vs 피크아웃 논쟁",
+      "summary": "MU $806.37(-6.21%). FQ1 FY2027 매출 $636.13억·GAAP 영업이익 $527.63억(이익률 82.9%)·2027년 HBM 완판에도 FQ2 매출 성장률 둔화(+17.3%→+6.9%)와 16Gb DRAM 현물가 하락($52.50, 고정가 $51과 격차 $1.50)·128Gb NAND 약세(-8%)가 주가 압박. 한편 마이크론 뉴욕주 마시 $250억 첫 HBM 패키징 공장 추진으로 한미반도체 등 국내 장비업계 기회 부각, 삼성전자 2026년 D램 매출 점유율 38% 1위 탈환 전망.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm#2026-12-20"
+    },
     {
       "id": "64b5f9139577",
       "published_at": "2026-12-20T09:06:06+09:00",
