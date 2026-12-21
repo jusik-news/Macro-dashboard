@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-21T09:03:00+09:00",
+  "updated_at": "2026-12-21T20:21:12+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "9513b0a82b70",
+      "published_at": "2026-12-21T20:21:12+09:00",
+      "category": "[PLTR 주요외신]",
+      "title": "로이터, 美 ICE 실시간 표적화 확대와 팔란티어 2.4억 달러 계약·의회 감시 강화 조명",
+      "summary": "로이터는 미국 이민세관단속국(ICE)이 2025년 이후 팔란티어에 '고급 사건 관리(case management) 기술' 명목으로 2억 4,000만 달러 이상을 발주하는 등 데이터·감시 도구를 대폭 확충해 실시간 단속('live targeting')에 나서고 있다고 보도했습니다. 다만 위법 체포 논란과 함께 내년 1월 민주당이 하원을 장악하면 팔란티어를 포함한 국토안보부(DHS) 계약 기업들에 대한 의회의 조사·감시가 한층 거세질 전망이라고 짚었습니다.",
+      "source_url": "https://www.reuters.com/legal/government/target-lists-live-targeting-ices-intelligence-expansion-reshapes-enforcement-2026-12-21/"
+    },
     {
       "id": "d7d1cd125026",
       "published_at": "2026-12-21T09:03:00+09:00",
