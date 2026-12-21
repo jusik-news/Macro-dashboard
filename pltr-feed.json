@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-21T09:02:59+09:00",
+  "updated_at": "2026-12-21T09:03:00+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "d7d1cd125026",
+      "published_at": "2026-12-21T09:03:00+09:00",
+      "category": "슬롯1_PLTR거시",
+      "title": "[12/21 슬롯1 · PLTR/거시] 나스닥 선물 +3% 반등·국채 10Y 4.98%, PLTR $204.26 마감",
+      "summary": "2026-12-21 09:05 KST 기준 2×2 국면은 과열형 리플레이션, 실제 경기·정책 국면은 둔화기(긴축). NQ=F 28,192.75(+3.00%), S&P500 7,301.33(+1.46%), VIX 17.39, 미 국채 2Y 4.81%/10Y 4.98%/실질10Y 2.84%, HY 스프레드 3.71%p, DXY 106.331, 원/달러 1,342.78원. PLTR $204.26 마감, 밤사이 신규 SEC 공시·계약 특이사항 없음. 12/23 11월 PCE 및 12/24 조기폐장·12/25 휴장 예정.",
+      "source_url": "https://jusik-news.github.io/Macro-dashboard/"
+    },
     {
       "id": "168cc3587966",
       "published_at": "2026-12-21T09:02:59+09:00",
