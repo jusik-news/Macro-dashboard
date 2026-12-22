@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-22T09:11:42+09:00",
+  "updated_at": "2026-12-22T09:11:44+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "0d4152b2bf65",
+      "published_at": "2026-12-22T09:11:44+09:00",
+      "category": "슬롯2_메모리",
+      "title": "[12/22 메모리·MU] 韓 12/1~20 반도체 수출 +237.3%, Argus MU 매수 유지·목표가 $1,200 하향",
+      "summary": "MU $800.00 (-0.79%). 관세청 12/1~20 집계 한국 반도체 수출 392.8억 달러(+237.3% YoY, 전체 수출의 49.8%, 일평균 21.2억 달러로 11월 수준 회복). Argus Research는 MU 투자의견 매수 유지·목표가 $1,500→$1,200 하향(ASP 상승률 둔화 반영), CITIC $1,625→$1,093 하향, UBS 매수·$1,100 유지. 전날 삼성전자 HBM4E 20조+α 투자 및 SK하이닉스 sHBM 상표 출원도 확인됨.",
+      "source_url": "https://www.vlsi.kr/en/korea-exports-december-1-20-2026-flash-en/"
+    },
     {
       "id": "5da1d8f0c805",
       "published_at": "2026-12-22T09:11:42+09:00",
