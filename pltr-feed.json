@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-21T20:21:12+09:00",
+  "updated_at": "2026-12-22T09:11:42+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "5da1d8f0c805",
+      "published_at": "2026-12-22T09:11:42+09:00",
+      "category": "슬롯3_GOOGL",
+      "title": "[12/22 GOOGL] 이탈리아 경쟁당국(AGCM) 제미나이 구독·사용량 한도 조사 착수 (+ 미 육군 클라우드 증액)",
+      "summary": "GOOGL $290.16 (+2.72%). 이탈리아 경쟁당국(AGCM)이 12/21 구글의 제미나이 등 구독형 AI 서비스 사용량 한도 안내 불명확성 및 컴퓨팅 자원 기반 한도 산정 일방 변경 혐의 조사에 착수함(MS Xbox Game Pass 조사도 병행). 전날 저녁에는 미 육군이 JWCC 구글 클라우드 계약을 약 $396M 증액(누적 $443M)한 소식이 보도됨.",
+      "source_url": "https://en.agcm.it/en/media/press-releases/2026/12/PS13224-PS13238"
+    },
     {
       "id": "9513b0a82b70",
       "published_at": "2026-12-21T20:21:12+09:00",
