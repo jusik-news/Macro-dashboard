@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-22T09:11:44+09:00",
+  "updated_at": "2026-12-22T09:11:46+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "6a35eb073642",
+      "published_at": "2026-12-22T09:11:46+09:00",
+      "category": "슬롯1_PLTR거시",
+      "title": "[12/22 거시·PLTR] 과열형 리플레이션(실제 둔화기·긴축) 속 10Y 4.98%, Yorkville Ives 2027 최선호주 PLTR 선정",
+      "summary": "S&P500 7,349.16(+0.66%), 나스닥 25,017.28(+0.52%), VIX 17.00, 10Y 4.98%(실시간 5.01%), 실질금리 2.84%, BEI 2.15%, DXY 106.15, USD/KRW 1,334.48원, WTI $81.82. 2×2 표상 과열형 리플레이션이나 고금리·CCC 13.49%p 부담의 실제 둔화기(긴축). PLTR $207.04(+1.36%). Yorkville Ives(댄 아이브스)가 2027년 AI 최선호주 5선(MSFT·PLTR·AAPL·CRWD·AMZN)에 PLTR 선정. 전날 로이터는 ICE 2.4억 달러+ 발주 및 의회 감시 강화를 보도. (제미나이 스파크 12/22 신규 섹션은 아직 미업로드)",
+      "source_url": "https://www.tipranks.com/news/yorkville-ives-names-5-tech-stocks-to-buy-for-2027-sees-3-trillion-ai-wave-ahead"
+    },
     {
       "id": "0d4152b2bf65",
       "published_at": "2026-12-22T09:11:44+09:00",
