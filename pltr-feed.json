@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-23T09:04:20+09:00",
+  "updated_at": "2026-12-23T09:04:21+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "358c1dfb5090",
+      "published_at": "2026-12-23T09:04:21+09:00",
+      "category": "슬롯2_메모리",
+      "title": "[12/23 아침] MU $773.91(-3.26%) · SK하이닉스 실리콘밸리 AI 테스트베드·인디애나 대기허가 초안·프로브카드 국산화",
+      "summary": "MU 마감가 $773.91(-3.26%), 미 의회 대중 반도체 수출 통제 법안 및 AI 반도체 동반 약세(NVDA -4.6%, AMD -5.8%). [SK하이닉스] ①산호세 남부 SK AI 테스트베드(1~5MW급 AI 데이터센터 실증) 개보수 착수(08:00 발송) ②美 인디애나 웨스트라피엣 HBM 공장 대기허가(FESOP 157-50020-00503) 초안 공개·30일 의견수렴(12/21~1/20)(08:35 발송) ③미국 의존도 80%+ HBM용 프로브카드 국산화(티에스이·마이크로투나노·피엠티 퀄테스트, 2028년 본격 양산 전망).",
+      "source_url": "https://www.in.gov/idem/public-notices/public-notices-all-regions/"
+    },
     {
       "id": "61353fc037db",
       "published_at": "2026-12-23T09:04:20+09:00",
