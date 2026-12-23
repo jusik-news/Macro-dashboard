@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-23T09:04:21+09:00",
+  "updated_at": "2026-12-23T09:04:23+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "6e0576008687",
+      "published_at": "2026-12-23T09:04:23+09:00",
+      "category": "슬롯1_PLTR거시",
+      "title": "[12/23 아침] S&P500 -0.42%·나스닥 -1.08% · 대중 칩 통제·유가 +3% · PLTR $205.75(-0.62%)",
+      "summary": "국면: 2×2 과열형 리플레이션 / 경기순환 둔화기(긴축). 기준금리 4.00~4.25%. 지표: S&P500 7,318.07(-0.42%), 나스닥 24,745.98(-1.08%), VIX 17.35(+2.06%), 10Y 5.01%(FRED 5.02%), 2Y 4.85%(FRED 4.86%), DXY 106.13, USD/KRW 1,337.08, WTI $84.32(+2.90%, 브렌트 $93.90 +3.6%). 이슈: 미 하원 대중 반도체 수출 통제 법안 통과·S&P 엔비디아 AA- 강등·호르무즈 유조선 피격 및 후티 사우디 공격. PLTR $205.75(-0.62%), 블룸버그 NATO AI 표적 식별 실험 내 경쟁·신뢰 이슈 보도. 오늘 22:30 KST 美 11월 PCE·Q3 GDP 3차 확정치 발표(12/24 조기폐장·12/25 휴장). 제미나이 스파크 12/23 섹션 미갱신(12/22 13:37 KST판 기준).",
+      "source_url": "https://jusik-news.github.io/Macro-dashboard/"
+    },
     {
       "id": "358c1dfb5090",
       "published_at": "2026-12-23T09:04:21+09:00",
@@ -58,14 +66,6 @@
       "title": "로이터, 美 ICE 실시간 표적화 확대와 팔란티어 2.4억 달러 계약·의회 감시 강화 조명",
       "summary": "로이터는 미국 이민세관단속국(ICE)이 2025년 이후 팔란티어에 '고급 사건 관리(case management) 기술' 명목으로 2억 4,000만 달러 이상을 발주하는 등 데이터·감시 도구를 대폭 확충해 실시간 단속('live targeting')에 나서고 있다고 보도했습니다. 다만 위법 체포 논란과 함께 내년 1월 민주당이 하원을 장악하면 팔란티어를 포함한 국토안보부(DHS) 계약 기업들에 대한 의회의 조사·감시가 한층 거세질 전망이라고 짚었습니다.",
       "source_url": "https://www.reuters.com/legal/government/target-lists-live-targeting-ices-intelligence-expansion-reshapes-enforcement-2026-12-21/"
-    },
-    {
-      "id": "d7d1cd125026",
-      "published_at": "2026-12-21T09:03:00+09:00",
-      "category": "슬롯1_PLTR거시",
-      "title": "[12/21 슬롯1 · PLTR/거시] 나스닥 선물 +3% 반등·국채 10Y 4.98%, PLTR $204.26 마감",
-      "summary": "2026-12-21 09:05 KST 기준 2×2 국면은 과열형 리플레이션, 실제 경기·정책 국면은 둔화기(긴축). NQ=F 28,192.75(+3.00%), S&P500 7,301.33(+1.46%), VIX 17.39, 미 국채 2Y 4.81%/10Y 4.98%/실질10Y 2.84%, HY 스프레드 3.71%p, DXY 106.331, 원/달러 1,342.78원. PLTR $204.26 마감, 밤사이 신규 SEC 공시·계약 특이사항 없음. 12/23 11월 PCE 및 12/24 조기폐장·12/25 휴장 예정.",
-      "source_url": "https://jusik-news.github.io/Macro-dashboard/"
     },
     {
       "id": "168cc3587966",
