@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-24T09:04:13+09:00",
+  "updated_at": "2026-12-24T19:51:36+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "d4122ea1f192",
+      "published_at": "2026-12-24T19:51:36+09:00",
+      "category": "PLTR 정부계약",
+      "title": "미 국토안보부(USCIS) $28.8M 신규 수주 · 교통부(FMCSA) $14.6M 계약 갱신",
+      "summary": "DHS 산하 USCIS가 OIT/CTO 시스템 개발 지원으로 팔란티어에 1년 $28,755,983.45(약 $28.8M) 신규 BPA Call(70SBUR27F00000016, 2026-12-22~2027-12-21)을 발주했다. 또한 DOT 산하 FMCSA의 화물차 등록 플랫폼 Motus 비상 복구·안정화 계약(693JJ427F00002N, 2026-10-09~2027-06-07)이 12-22 기준 $14,599,876.40(약 $14.6M)로 갱신됐다.",
+      "source_url": "https://foundrynews.org/posts/palantir-wins-28-8-million-uscis-order-for-immigration-agencys-technology-office"
+    },
     {
       "id": "a7a877492ed7",
       "published_at": "2026-12-24T09:04:13+09:00",
