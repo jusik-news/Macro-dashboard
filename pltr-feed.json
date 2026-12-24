@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-24T09:04:11+09:00",
+  "updated_at": "2026-12-24T09:04:12+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "2a2678a1cd0e",
+      "published_at": "2026-12-24T09:04:12+09:00",
+      "category": "슬롯2_메모리",
+      "title": "[2026-12-24 09:00 KST] MU Wolfspeed 9.6% 지분 13G 공시·MaryAnn Wright Form 4 매도",
+      "summary": "마감가 $771.03(-3.62%). [핵심 공시] 마이크론 Schedule 13G: 12/18 기준 SiC 반도체 Wolfspeed(WOLF) 보통주 5,721,299주(9.6%) 수동적 지분 보유(Mark Murphy CFO 서명, 선지급 워런트 2,883,398주는 9.99% 상한·규제승인 조건으로 제외). DEFA14A 주총 추가 위임장 자료 접수(12/23). Form 4: MaryAnn Wright 이사 12/21~23 총 5,000주 비계획 매도(약 $3.92M, 잔여 18,333주). 씨티 FY27/FY28 EPS +4%/+9% 상향(Buy·$1,000 유지). 메모리·HBM·HBF 밤사이 신규 속보 없음. (제미나이 스파크 문서는 2026-12-23 09:33 KST판 기준 최신)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926140573/xslSCHEDULE_13G_X02/primary_doc.xml"
+    },
     {
       "id": "50ece2cbc14b",
       "published_at": "2026-12-24T09:04:11+09:00",
