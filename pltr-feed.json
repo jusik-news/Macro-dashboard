@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-23T09:04:23+09:00",
+  "updated_at": "2026-12-24T09:04:11+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "50ece2cbc14b",
+      "published_at": "2026-12-24T09:04:11+09:00",
+      "category": "슬롯3_GOOGL",
+      "title": "[2026-12-24 09:00 KST] GOOGL 미시간 1GW 데이터센터 공사 재개·구글 HBM 수요 33.3% 전망",
+      "summary": "마감가 $289.42(-0.26%). [밤사이 신규] 미 미시간주 웨인 카운티, 구글 1GW 데이터센터(Project Cannoli, 5개 동·80만 sq ft) 공사 중단 명령 해제(11/20 중단→12/21 인허가 완료→12/23 재개 승인). [전일 주요] CPUC 산하 CPED 웨이모 미성년자 탑승 위반 387건 $2.5M 과징금 제안(2027-02-04 표결), 디지타임스 리서치 2027년 글로벌 HBM 비트 수요 비중 구글 33.3% 전망(엔비디아 38.6%, 합산 71.9%). 신규 자사 SEC 공시 없음. (참고: 제미나이 스파크 문서는 2026-12-23 09:33 KST판 기준 최신)",
+      "source_url": "https://constructionsentinel.com/news/wayne-county-google-data-center-resume/"
+    },
     {
       "id": "6e0576008687",
       "published_at": "2026-12-23T09:04:23+09:00",
