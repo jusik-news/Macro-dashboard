@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-25T09:12:36+09:00",
+  "updated_at": "2026-12-25T09:12:37+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "c5ed98212828",
+      "published_at": "2026-12-25T09:12:37+09:00",
+      "category": "슬롯3_GOOGL",
+      "title": "[12/25 슬롯3] 알파벳 $292.91 강세 · 워싱턴주 Gemini 학생 데이터 집단소송 제기",
+      "summary": "12/24 ET 조기 마감 기준 GOOGL $292.91(+1.21%), 시총 $3.52T~$3.54T. Gemini Helium(1M 컨텍스트) 출시 및 보안 특화 모델(Helium for cyber) 공급에 이어 Yorkville Ives의 Outperform·목표가 $400 유지 리포트로 12월 강세 지속. Q3 매출 $127.6B(+25%), 클라우드 $30.7B(+103%), 수주잔고 $561B vs 2026 Capex 가이던스 $195B~$205B(단기 FCF -$9.1B)가 핵심 균형축. 신규 리스크로 워싱턴주 학부모가 학교 계정 Gemini 학생 개인정보 수집·동의 미비를 주장하며 집단소송(Smith v. Google, 12/18 접수)을 제기해 12/16 FTC $1B 합의 직후 추가 소송으로 확대됨. S.6088 서명 후 60일 내 제정될 해외 데이터센터 원격 접속 규제도 클라우드 컴플라이언스 변수.",
+      "source_url": "https://www.seattletimes.com/business/technology/wa-parent-sues-google-over-gemini-ai-chatbot-collecting-student-data/"
+    },
     {
       "id": "997202d3a6c6",
       "published_at": "2026-12-25T09:12:36+09:00",
