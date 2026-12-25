@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-24T19:51:36+09:00",
+  "updated_at": "2026-12-25T09:12:34+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "2ac69819e7cb",
+      "published_at": "2026-12-25T09:12:34+09:00",
+      "category": "슬롯1_PLTR거시",
+      "title": "[12/25 슬롯1] 마이클 버리 PLTR 공매도 vs JP모건 톱픽 · 미중 휴전 6개월 연장 및 S.6088 서명 선언",
+      "summary": "12/24 ET 조기 마감 기준 PLTR $208.16(+0.16%), S&P500 7,430.93(+0.71%), 나스닥 25,187.15(+0.63%), SOX 9,743.25(-0.90%), VIX 14.82(-5.48%), 10Y 5.02%/2Y 4.85%/10Y-2Y +0.19%p, DXY 106.06, USD/KRW 1,333.70, WTI $80.93. 주간 신규 실업수당 청구 181,000건(전주 동일)으로 탄탄한 고용 속 2×2 표상 과열형 리플레이션·실제 둔화기(긴축) 국면 지속(1월 추가 인상 확률 약 85% 수준). 핵심 정책으로 트럼프 대통령이 거부권 없이 AI 칩 수출통제 강화 법안(S.6088) 서명을 선언했고, 미·중 무역 휴전은 2027-07-10까지 6개월 연장됨. PLTR은 마이클 버리가 시총 약 $500B 밸류를 비판하며 재차 공매도 발언(3Q 매출 +96% vs TCV +6% 괴리가 핵심 쟁점)한 반면 JP모건은 2027 Top Pick으로 맞섬. 11월 말 공매도 잔고는 5,390만 주(-3.58% MoM), UBS 424(b)(2) 연계증권(쿠폰 26.6%) 12/24 결제일 도래. 오늘(12/25) 크리스마스로 미국 증시·원유 선물 휴장.",
+      "source_url": "https://www.barchart.com/story/news/9427015/jpmorgan-calls-palantir-a-top-2027-pick-while-michael-burry-shorts-it-my-take-on-whether-you-should-buy-pltr-stock-now"
+    },
     {
       "id": "d4122ea1f192",
       "published_at": "2026-12-24T19:51:36+09:00",
