@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-26T09:11:01+09:00",
+  "updated_at": "2026-12-26T09:11:02+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "43f1007bb83f",
+      "published_at": "2026-12-26T09:11:02+09:00",
+      "category": "슬롯3_GOOGL",
+      "title": "2026-12-26 GOOGL 브리핑: $292.91(+1.21%), 앤트로픽 $2.1T 돌파로 지분 13.3% 약 $279B 부각",
+      "summary": "[피클 통합 브리핑 · 2026-12-26 09:00 KST · 제미나이 문서는 12/25 판 기준] 성탄절(12/25) 미국 휴장으로 12/24 마감 기준 GOOGL $292.91(+1.21%). 밤사이 신규 SEC 공시 없음. 핵심 신규 분석(Yahoo Finance·TIKR 12/25): 앤트로픽(ANT)이 12/24 사상 최고 종가 $157.05(시총 약 $2.1T)를 기록하면서 상장신고서상 알파벳 보유 지분(13.3%, 17.7억 주 Class N) 평가가치가 약 $279B(9월 말 기준 SpaceX 지분 약 $84B 별도)로 추산된다는 점이 부각됐습니다. 또한 앤트로픽은 2026년 4월~2033년 7월 구글 클라우드 호스팅 계약으로 최소 $121.3B 지출을 약정해 지분+클라우드 양면 수혜 구조로 평가됩니다. Google Cloud 공식 사례로 통신사 TIM의 BigQuery 7PB 통합 사례가 공개됐습니다. 제미나이 12/25 문서상 Q3 클라우드 매출 $30.7B(+103% YoY)·수주잔고 $561B, 2026년 Capex 가이던스 $195B~$205B로 단기 기본 FCF -$9.1B 부담 및 S.6088 해외 데이터센터 원격 접속 규제(60일 내 규칙)가 주요 반대 리스크입니다.",
+      "source_url": "https://finance.yahoo.com/technology/ai/articles/anthropic-hits-2-1-trillion-143719212.html"
+    },
     {
       "id": "041ac04abd77",
       "published_at": "2026-12-26T09:11:01+09:00",
