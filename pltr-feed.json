@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-26T09:11:02+09:00",
+  "updated_at": "2026-12-27T09:18:17+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "c1123ae73d5a",
+      "published_at": "2026-12-27T09:18:17+09:00",
+      "category": "슬롯1_PLTR거시",
+      "title": "[2026-12-27] PLTR PER 압축(125~146배) vs RPO $4.9B 정체 & S.6088·1월 FOMC 변수",
+      "summary": "12/24 ET 조기마감 기준 PLTR $208.16(+0.16%, 시총 $501.56B). 연초 400배+ PER은 순이익 급증으로 125~146배까지 압축됐으나 Q3 확정 RPO는 $4.9B(전분기 보합), TCV는 +6% YoY에 그쳐 마이클 버리 공매도($208 부근) 논거로 작동 중. 거시: S&P500 7,430.93(+0.71%), 나스닥 25,187.15(+0.63%), SOX 9,743.25(-0.90%), VIX 14.82, 10Y 5.02%, 10Y-2Y +0.19%p, DXY 106.06, 원달러 1,332.78. 국면: 2x2 표상 과열형 리플레이션 / 실제 둔화기(긴축). 1월 FOMC +25bp 인상 확률 85.0%(CME FedWatch), 12/31 04:00 KST FOMC 회의록, 2027-01-01 S.6088(공소시효 10년·벌금 4배) 서명 법정 마감. T. Rowe Price 2,220만 주(+188%) 보도는 11/16 Q3 13F 재인용.",
+      "source_url": "https://jusik-news.github.io/Macro-dashboard/#slot1-2026-12-27"
+    },
     {
       "id": "43f1007bb83f",
       "published_at": "2026-12-26T09:11:02+09:00",
