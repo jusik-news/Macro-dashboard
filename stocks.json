@@ -352,7 +352,7 @@
    "sector": "인터넷 · 검색광고 · 클라우드",
    "peer_group": "internet",
    "fiscal_note": "12월 결산",
-   "note": "컨센서스상 2027E EPS가 2026E보다 낮게 잡혀 있습니다(출처: TenetInvesting/DeltaScreener). 일회성 항목이 섞인 기준 차이로 보이나 원문에 명시된 바는 없어, 연도 간 EPS 증감률은 참고만 하십시오.",
+   "note": null,
    "price": {
     "value": 292.91,
     "change_abs": 3.49,
