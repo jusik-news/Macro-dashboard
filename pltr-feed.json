@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-27T09:18:19+09:00",
+  "updated_at": "2026-12-27T09:18:20+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "aaad2f95e9bd",
+      "published_at": "2026-12-27T09:18:20+09:00",
+      "category": "슬롯3_GOOGL",
+      "title": "[2026-12-27] 알파벳 자사주 매입 $40B→$0·보통주 매각 $43B 반전 & 증권소송 공지",
+      "summary": "12/24 ET 마감 GOOGL $292.91(+1.21%, 시총 $3.58T). 고점($402.62) 대비 약 27% 하락 배경은 자본 배분 급반전: 2025년 1~9월 자사주 매입 약 $40B에서 2026년 같은 기간 $0으로 중단, 반면 보통주 매각 약 $43B 조달(희석주식수 +1.4% YoY). Q3 Capex $51.4B(OCF 대비 -$9.1B, 마이너스 FCF). 투자손익 제외 실질 PER 약 27배(단순 TTM 15.29배). 12/26 ET Rosen Law Firm 알파벳 증권 집단소송 대표원고 모집 공지. 반면 구글 클라우드 분기 영업이익 3배+ 급증 및 보유 지분(앤트로픽 약 $279B·스페이스X 약 $84B, 합계 약 $364B)은 하방 지지 요인.",
+      "source_url": "https://jusik-news.github.io/Macro-dashboard/#slot3-2026-12-27"
+    },
     {
       "id": "92d0ef0543f0",
       "published_at": "2026-12-27T09:18:19+09:00",
