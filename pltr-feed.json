@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-28T07:29:06+09:00",
+  "updated_at": "2026-12-28T07:29:10+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "67d978df2e82",
+      "published_at": "2026-12-28T07:29:10+09:00",
+      "category": "슬롯3_GOOGL",
+      "title": "2026-12-28 아침취합: GOOGL 외부 TPU 전망과 12/28 미장 체크포인트",
+      "summary": "GOOGL 12/24 종가 $292.91(+1.21%). 트루이스트(12/24 CNBC, TIKR.com 인용)는 2027년 구글 외부 TPU 매출 $120~130B 전망(2026년 $10~11B 대비). 야간 선물(07:28 KST): NQ=F 28,246.50(+0.37%), ES=F 7,490.25(+0.66%), DXY 106.12, USD/KRW 1,332.78, 미 10년물 ^TNX 5.03%.",
+      "source_url": "https://www.gmt8press.com/flash/detail/1393177"
+    },
     {
       "id": "8dce471e43dc",
       "published_at": "2026-12-28T07:29:06+09:00",
