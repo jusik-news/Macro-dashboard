@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-27T09:18:20+09:00",
+  "updated_at": "2026-12-28T07:29:02+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "a1256c8ba8a3",
+      "published_at": "2026-12-28T07:29:02+09:00",
+      "category": "슬롯1_PLTR거시",
+      "title": "2026-12-28 아침취합: S.6088 무서명 자동 발효 허용과 PLTR 밸류에이션 논쟁",
+      "summary": "트럼프 대통령이 12/27 S.6088(수출통제 현대화법) 서명을 거부하면서도 거부권 없이 2027-01-01 자동 발효를 허용한다고 발표(AP/BBC). 중국 상무부는 대미 무역장벽 조사 2건 완료·발표 시점 미정. 거시(12/27 macro-data): WALCL $6.750조, SOFR 4.19%, 하이일드 3.55%p, 10Y-2Y +0.19%p, DGS10 5.02%. PLTR 12/24 종가 $208.16(+0.16%), PSR 68.82배·P/FCF 123.72배.",
+      "source_url": "https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d"
+    },
     {
       "id": "aaad2f95e9bd",
       "published_at": "2026-12-27T09:18:20+09:00",
