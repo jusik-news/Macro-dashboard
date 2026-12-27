@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-27T09:18:17+09:00",
+  "updated_at": "2026-12-27T09:18:19+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "92d0ef0543f0",
+      "published_at": "2026-12-27T09:18:19+09:00",
+      "category": "슬롯2_메모리",
+      "title": "[2026-12-27] SK하이닉스 HBM4E 8단(32GB) 조기 양산 개시 & S.6088 DRAM 대역폭 6,500GB/s",
+      "summary": "SK하이닉스가 12/27 공식 발표로 HBM4E 8단(32GB) 개발 완료·조기 양산 개시(1c 32Gb D램·12나노 베이스 다이·어드밴스드 MR-MUF, 핀당 16Gbps 이상·전력효율 20% 개선). 12월 3사 샘플링 경쟁에서 SK하이닉스가 조기 양산으로 선제 치고 나감. MU(12/24 ET $760.19, -1.41%): FY27 Q1 매출 $63.61B(+366%), Non-GAAP GM 87%, Adj FCF $36.52B, 2027년 HBM 완판·LTA 29건. Q2 2026 HBM 점유율 SK하이닉스 50%/삼성 33%/MU 18%, 2027년 출하 전망 삼성 40%/SK하이닉스 37%/MU 23%. 미 법원 D램 3사 반독점 소송은 11/14 소각하 기각 후 2027-01-12 1차 사건관리회의 예정. S.6088은 DRAM 대역폭 6,500GB/s 이상을 전면 통제 기준으로 명시.",
+      "source_url": "https://news.skhynix.co.kr/mass-production-hbm4e/"
+    },
     {
       "id": "c1123ae73d5a",
       "published_at": "2026-12-27T09:18:17+09:00",
