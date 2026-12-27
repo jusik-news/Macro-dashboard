@@ -2675,7 +2675,7 @@ const STOCKS_DATA = {"generated_at":"2026-12-18 07:46 KST","generated_iso":"2026
         '<div class="news-m">' + esc(n.publisher || '') + (n.date ? ' · ' + esc(n.date) : '') + '</div></a>';
     }).join('') : '<div class="stk-src">수집된 뉴스가 없습니다.</div>';
     return '<section class="card span2"><div class="card-head"><h2 class="card-title">최신 뉴스</h2>' +
-      '<span class="card-sub">' + list.length + '건 · Yahoo Finance 헤드라인 기준</span></div>' + items + '</section>';
+      '<span class="card-sub">' + list.length + '건 · ' + esc((t.sources && t.sources.news) || '헤드라인') + '</span></div>' + items + '</section>';
   }
 
   function srcHtml(t) {

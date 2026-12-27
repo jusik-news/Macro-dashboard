@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27 18:49 KST",
- "generated_iso": "2026-12-27T18:49:54+09:00",
+ "generated_at": "2026-12-27 19:56 KST",
+ "generated_iso": "2026-12-27T19:56:54+09:00",
  "tickers": {
   "PLTR": {
    "symbol": "PLTR",
@@ -17,12 +17,12 @@
     "close_date": "2026-12-24",
     "src": "Nasdaq"
    },
-   "market_cap": 501560880000.0,
-   "enterprise_value": 491220880000.0,
-   "shares_out": 2410000000.0,
-   "float": 2120000000.0,
+   "market_cap": 501560000000,
+   "enterprise_value": 491220000000,
+   "shares_out": 2410000000,
+   "float": 2120000000,
    "short": {
-    "interest": 52660000.0,
+    "interest": 52660000,
     "pct_float": 2.49,
     "pct_shares": 2.19,
     "days_to_cover": 2.04
@@ -30,17 +30,17 @@
    "multiples": {
     "pe_ttm": 146.64,
     "pe_fwd": 90.3,
-    "ps": 68.08,
-    "ps_fwd": 41.57,
-    "pb": 41.95,
-    "peg": 1.43,
-    "p_fcf": 122.4
+    "ps": 68.82,
+    "ps_fwd": 41.87,
+    "pb": 44.66,
+    "peg": 1.53,
+    "p_fcf": 123.72
    },
    "ttm": {
-    "revenue": 7290000000.0,
+    "revenue": 7290000000,
     "eps": 1.42,
-    "net_income": 3670000000.0,
-    "fcf": 4050000000.0,
+    "net_income": 3670000000,
+    "fcf": 4050000000,
     "gross_margin": 84.74,
     "profit_margin": 50.34,
     "roe": 40.91
@@ -77,19 +77,19 @@
       "is_estimate": true,
       "revenue": 8550000000,
       "eps": 1.71,
-      "analysts": 33,
-      "source": "StockAnalysis.com (2026-12-18 조회)",
-      "as_of": "2026-12-18"
+      "analysts": 34,
+      "source": "StockAnalysis.com (2026-12-27 조회)",
+      "as_of": "2026-12-27"
      },
      {
       "year": 2027,
       "label": "2027E",
       "is_estimate": true,
-      "revenue": 13230000000,
-      "eps": 2.54,
-      "analysts": 26,
-      "source": "DeltaScreener (Financial Modeling Prep 컨센서스, 2026-12-09 조회)",
-      "as_of": "2026-12-09"
+      "revenue": 13250000000,
+      "eps": 2.57,
+      "analysts": null,
+      "source": "StockAnalysis.com 예측 요약칸 (2026-12-27 조회, 추정 인원 미표시)",
+      "as_of": "2026-12-27"
      },
      {
       "year": 2028,
@@ -114,44 +114,44 @@
     ]
    },
    "growth": {
-    "rev_3y": 63.06,
-    "eps_3y": 71.83
+    "rev_3y": 63.29,
+    "eps_3y": 71.84
    },
    "target": {
-    "mean": 222.58,
+    "mean": 224.84,
     "rating": "Buy"
    },
    "earnings_date": "Feb 1, 2027",
    "news": [
     {
-     "title": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings",
-     "publisher": "Yahoo Finance",
-     "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html"
+     "title": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
+     "publisher": "TipRanks",
+     "date": "2026-12-23",
+     "url": "https://www.tipranks.com/news/cathie-woods-ark-buys-archer-aviation-again-cuts-palantir-stake"
     },
     {
-     "title": "Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats’ Products “Will Never Work”",
-     "publisher": "TIKR",
-     "date": "2026-12-18",
-     "url": "https://www.tikr.com/blog/palantir-soars-6-in-ai-rally-as-karp-says-sovereign-ai-copycats-products-will-never-work?ref=yahoofinance"
+     "title": "Michael Burry Exits Nvidia, Re-Shorts Palantir — Here’s What He Bought Instead",
+     "publisher": "TipRanks",
+     "date": "2026-12-22",
+     "url": "https://www.tipranks.com/news/michael-burry-exits-nvidia-re-shorts-palantir-heres-what-he-bought-instead"
     },
     {
-     "title": "Michael Burry Calls Palantir ‘a Bubble Stock With a Cult Following’ and Is Betting Against It. Shares Have Climbed 44% in Six Months",
-     "publisher": "247wallst.com",
-     "date": "2026-12-17",
-     "url": "https://247wallst.com/investing/2026/12/17/michael-burry-calls-palantir-a-bubble-stock-with-a-cult-following-and-is-betting-against-it-shares-have-climbed-44-in-six-months/"
+     "title": "Nvidia, Palantir, Amazon, Meta: Cathie Wood Sells $8.5M of These Four Tech Stocks, Bets $1.7M on One Underdog",
+     "publisher": "TipRanks",
+     "date": "2026-12-22",
+     "url": "https://www.tipranks.com/news/nvidia-palantir-amazon-meta-cathie-wood-sells-8-5m-of-these-four-tech-stocks-bets-1-7m-on-one-underdog"
     },
     {
-     "title": "PLTR Stock Rises Overnight: Alex Karp Says Products Of Companies Copying Palantir’s Sovereign AI ‘Will Not Work’",
-     "publisher": "Stocktwits",
-     "date": "2026-12-17",
-     "url": "https://stocktwits.com/news-articles/markets/equity/pltr-stock-alex-karp-palantir-sovereign-ai-defense-open-model/cNdcBa2Racy"
+     "title": "Palantir stock gains as CEO Karp signals AI growth without hiring",
+     "publisher": "Invezz",
+     "date": "2026-12-21",
+     "url": "https://invezz.com/news/2026/12/21/palantir-stock-gains-as-ceo-karp-signals-ai-growth-without-hiring/"
     },
     {
-     "title": "Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale",
-     "publisher": "Stocktwits",
-     "date": "2026-12-17",
-     "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-pltr-bubble-stock-cult-following-other-side-cathie-wood-nvda-sale/cNdcT4ORacX"
+     "title": "Yorkville Ives Names ‘5 Tech Stocks’ to Buy for 2027, Sees ‘$3 Trillion+’ AI Wave Ahead",
+     "publisher": "TipRanks",
+     "date": "2026-12-21",
+     "url": "https://www.tipranks.com/news/yorkville-ives-names-5-tech-stocks-to-buy-for-2027-sees-3-trillion-ai-wave-ahead"
     }
    ],
    "sources": {
@@ -159,21 +159,22 @@
     "balance": "StockAnalysis.com /financials/balance-sheet/ (최근 분기·회계연도)",
     "estimates_2026": "StockAnalysis.com /forecast/ (S&P Global 컨센서스)",
     "estimates_out_years": "notes/stocks_manual.json (DeltaScreener=Financial Modeling Prep 컨센서스)",
-    "news": "Yahoo Finance 헤드라인 RSS"
+    "news": "StockAnalysis.com 종목 뉴스 목록 (2026-12-27 조회)",
+    "stats_as_of": "2026-12-27 조회 (S&P Global, Dec 24 종가 기준)"
    },
    "price_base": {
-    "price": 194.8,
-    "close_note": "Dec 17, 2026, 4:00 PM EST",
-    "market_cap": 469370000000.0,
-    "enterprise_value": 459030000000.0,
+    "price": 208.16,
+    "close_note": "Dec 24, 2026, 1:00 PM EST",
+    "market_cap": 501560000000,
+    "enterprise_value": 491220000000,
     "multiples": {
-     "pe_ttm": 137.23,
-     "pe_fwd": 84.5,
-     "ps": 63.71,
-     "ps_fwd": 38.9,
-     "pb": 39.26,
-     "peg": 1.34,
-     "p_fcf": 114.54
+     "pe_ttm": 146.64,
+     "pe_fwd": 90.3,
+     "ps": 68.82,
+     "ps_fwd": 41.87,
+     "pb": 44.66,
+     "peg": 1.53,
+     "p_fcf": 123.72
     },
     "note": "출처가 낸 주가와 배수. 새 종가는 이 값 대비 비율로 다시 계산합니다."
    }
@@ -193,33 +194,33 @@
     "close_date": "2026-12-24",
     "src": "Nasdaq"
    },
-   "market_cap": 862767600000.0,
-   "enterprise_value": 794487600000.0,
-   "shares_out": 1130000000.0,
-   "float": 1130000000.0,
+   "market_cap": 859510000000,
+   "enterprise_value": 741610000000,
+   "shares_out": 1130000000,
+   "float": 1130000000,
    "short": {
-    "interest": 24410000.0,
-    "pct_float": 2.16,
-    "pct_shares": 2.15,
+    "interest": 24410000,
+    "pct_float": 2.17,
+    "pct_shares": 2.16,
     "days_to_cover": 0.65
    },
    "multiples": {
-    "pe_ttm": 10.23,
-    "pe_fwd": 4.05,
-    "ps": 6.5,
-    "ps_fwd": 3.13,
-    "pb": 5.79,
-    "peg": 0.04,
-    "p_fcf": 14.68
+    "pe_ttm": 6.86,
+    "pe_fwd": 3.95,
+    "ps": 4.69,
+    "ps_fwd": 2.9,
+    "pb": 4.68,
+    "peg": 0.06,
+    "p_fcf": 9.45
    },
    "ttm": {
-    "revenue": 133190000000.0,
-    "eps": 74.33,
-    "net_income": 84970000000.0,
-    "fcf": 58960000000.0,
-    "gross_margin": 80.72,
-    "profit_margin": 63.8,
-    "roe": 88.26
+    "revenue": 183160000000,
+    "eps": 110.85,
+    "net_income": 126940000000,
+    "fcf": 90980000000,
+    "gross_margin": 84.64,
+    "profit_margin": 69.31,
+    "roe": 104.48
    },
    "balance": {
     "basis": "FY 2026",
@@ -254,18 +255,18 @@
       "revenue": 278110000000,
       "eps": 180.22,
       "analysts": 36,
-      "source": "StockAnalysis.com (2026-12-24 조회)",
-      "as_of": "2026-12-24"
+      "source": "StockAnalysis.com (2026-12-27 조회)",
+      "as_of": "2026-12-27"
      },
      {
       "year": 2028,
       "label": "2028E",
       "is_estimate": true,
-      "revenue": 319450000000,
-      "eps": 206.48,
-      "analysts": 31,
-      "source": "DeltaScreener (Financial Modeling Prep 컨센서스, 2026-12-12 조회)",
-      "as_of": "2026-12-12"
+      "revenue": 315330000000,
+      "eps": 205.74,
+      "analysts": null,
+      "source": "StockAnalysis.com 예측 요약칸 (2026-12-27 조회, 추정 인원 미표시)",
+      "as_of": "2026-12-27"
      },
      {
       "year": 2029,
@@ -280,44 +281,44 @@
     ]
    },
    "growth": {
-    "rev_3y": 32.8,
-    "eps_3y": 37.12
+    "rev_3y": 33.42,
+    "eps_3y": 36.94
    },
    "target": {
-    "mean": 1394.58,
+    "mean": 1287.37,
     "rating": "Strong Buy"
    },
    "earnings_date": "Dec 17, 2026",
    "news": [
     {
-     "title": "Micron earnings: What they reveal about the AI boom",
-     "publisher": "Yahoo Finance",
-     "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/video/micron-earnings-what-they-reveal-about-the-ai-boom-213443400.html"
+     "title": "SK Hynix starts HBM4E mass production early, with first units for customer qualification",
+     "publisher": "StockAnalysis",
+     "date": "2026-12-27",
+     "url": "https://stockanalysis.com/news/sk-hynix-hbm4e-mass-production/"
     },
     {
-     "title": "Micron stock falls despite handily topping estimates amid high expectations",
-     "publisher": "Yahoo Finance",
-     "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html"
+     "title": "The S&P 500's earnings growth runs through Nvidia and Micron — for now",
+     "publisher": "Market Watch",
+     "date": "2026-12-26",
+     "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0"
     },
     {
-     "title": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings",
-     "publisher": "Yahoo Finance",
-     "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html"
+     "title": "SanDisk vs. Micron: Which Beaten-Down Memory Stock Looks Stronger for 2027?",
+     "publisher": "TipRanks",
+     "date": "2026-12-25",
+     "url": "https://www.tipranks.com/news/article/sandisk-vs-micron-which-beaten-down-memory-stock-looks-stronger-for-2027"
     },
     {
-     "title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
-     "publisher": "Motley Fool",
-     "date": "2026-12-18",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
+     "title": "Trump rules out veto of chip export bill with billions in chipmakers' China sales at stake",
+     "publisher": "StockAnalysis",
+     "date": "2026-12-25",
+     "url": "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/"
     },
     {
-     "title": "Micron Provides Strong Financial Outlook, Flags Demand Headwinds",
-     "publisher": "Yahoo Finance",
-     "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/technology/articles/micron-provides-strong-financial-outlook-215911711.html"
+     "title": "Micron's Wolfspeed Deal Bolsters Its AI Central Banker Ambitions",
+     "publisher": "Barrons",
+     "date": "2026-12-24",
+     "url": "https://www.barrons.com/articles/micron-stock-sk-hynix-wolfspeed-ai-3a9311cd"
     }
    ],
    "sources": {
@@ -325,21 +326,22 @@
     "balance": "StockAnalysis.com /financials/balance-sheet/ (최근 분기·회계연도)",
     "estimates_2026": "StockAnalysis.com /forecast/ (S&P Global 컨센서스)",
     "estimates_out_years": "notes/stocks_manual.json (DeltaScreener=Financial Modeling Prep 컨센서스)",
-    "news": "Yahoo Finance 헤드라인 RSS"
+    "news": "StockAnalysis.com 종목 뉴스 목록 (2026-12-27 조회)",
+    "stats_as_of": "2026-12-27 조회 (S&P Global, Dec 24 종가 기준)"
    },
    "price_base": {
-    "price": 859.81,
-    "close_note": "Dec 17, 2026, 4:00 PM EST",
-    "market_cap": 975830000000.0,
-    "enterprise_value": 907550000000.0,
+    "price": 760.19,
+    "close_note": "Dec 24, 2026, 1:00 PM EST",
+    "market_cap": 859510000000,
+    "enterprise_value": 741610000000,
     "multiples": {
-     "pe_ttm": 11.57,
-     "pe_fwd": 4.58,
-     "ps": 7.35,
-     "ps_fwd": 3.54,
-     "pb": 6.55,
-     "peg": 0.05,
-     "p_fcf": 16.6
+     "pe_ttm": 6.86,
+     "pe_fwd": 3.95,
+     "ps": 4.69,
+     "ps_fwd": 2.9,
+     "pb": 4.68,
+     "peg": 0.06,
+     "p_fcf": 9.45
     },
     "note": "출처가 낸 주가와 배수. 새 종가는 이 값 대비 비율로 다시 계산합니다."
    }
@@ -359,30 +361,30 @@
     "close_date": "2026-12-24",
     "src": "Nasdaq"
    },
-   "market_cap": 3599637040000.0,
-   "enterprise_value": 3489637040000.0,
-   "shares_out": 12290000000.0,
-   "float": 10950000000.0,
+   "market_cap": 3600000000000,
+   "enterprise_value": 3490000000000,
+   "shares_out": 12290000000,
+   "float": 10950000000,
    "short": {
-    "interest": 87520000.0,
+    "interest": 87520000,
     "pct_float": 0.8,
     "pct_shares": 0.71,
     "days_to_cover": 2.13
    },
    "multiples": {
     "pe_ttm": 15.32,
-    "pe_fwd": 21.3,
-    "ps": 7.59,
-    "ps_fwd": 5.96,
-    "pb": 5.19,
-    "peg": 1.16,
-    "p_fcf": 180.98
+    "pe_fwd": 21.25,
+    "ps": 7.64,
+    "ps_fwd": 6.01,
+    "pb": 5.46,
+    "peg": 1.21,
+    "p_fcf": 182.36
    },
    "ttm": {
-    "revenue": 471100000000.0,
+    "revenue": 471100000000,
     "eps": 19.12,
-    "net_income": 235310000000.0,
-    "fcf": 19750000000.0,
+    "net_income": 235310000000,
+    "fcf": 19750000000,
     "gross_margin": 60.86,
     "profit_margin": 50.03,
     "roe": 44.29
@@ -417,21 +419,21 @@
       "year": 2026,
       "label": "2026E",
       "is_estimate": true,
-      "revenue": 499640000000,
-      "eps": 19.61,
-      "analysts": 39,
-      "source": "TenetInvesting/DeltaScreener 컨센서스 (2026-12-11 조회, GAAP 기준)",
-      "as_of": "2026-12-11"
+      "revenue": 499610000000,
+      "eps": 12.87,
+      "analysts": 51,
+      "source": "StockAnalysis.com (2026-12-27 조회)",
+      "as_of": "2026-12-27"
      },
      {
       "year": 2027,
       "label": "2027E",
       "is_estimate": true,
-      "revenue": 637890000000,
-      "eps": 14.96,
-      "analysts": 41,
-      "source": "TenetInvesting/DeltaScreener 컨센서스 (2026-12-11 조회, GAAP 기준)",
-      "as_of": "2026-12-11"
+      "revenue": 638940000000,
+      "eps": 15.47,
+      "analysts": null,
+      "source": "StockAnalysis.com 예측 요약칸 (2026-12-27 조회, 추정 인원 미표시)",
+      "as_of": "2026-12-27"
      },
      {
       "year": 2028,
@@ -456,44 +458,44 @@
     ]
    },
    "growth": {
-    "rev_3y": 24.95,
-    "eps_3y": 20.23
+    "rev_3y": 25.04,
+    "eps_3y": 20.5
    },
    "target": {
-    "mean": 391.43,
+    "mean": 391.76,
     "rating": "Strong Buy"
    },
    "earnings_date": "Feb 3, 2027",
    "news": [
     {
-     "title": "Deepwater’s Munster Shifts From ‘Cautious To Cautiously Optimistic’ On Alphabet As Google Clamps Down On Rival AI Agents",
-     "publisher": "Stocktwits",
-     "date": "2026-12-18",
-     "url": "https://stocktwits.com/news-articles/markets/equity/deepwater-s-munster-shifts-from-cautious-to-cautiously-optimistic-on-alphabet-as-google-clamps-down-on-rival-ai-agents/cNdcurFRa2x"
+     "title": "Alphabet Looks Like a Bargain—and You Can Buy It for 20% Less Than Berkshire Did",
+     "publisher": "Barrons",
+     "date": "2026-12-27",
+     "url": "https://www.barrons.com/articles/alphabet-stock-berkshire-hathaway-d8c89f00"
     },
     {
-     "title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
-     "publisher": "Yahoo Finance",
-     "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/m/3c664bdc-c722-34c8-8b0b-8dc8e1a722ef/nvidia%2C-anthropic%2C-micron%2C.html"
+     "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech's 2027 Champs.",
+     "publisher": "WSJ",
+     "date": "2026-12-26",
+     "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826"
     },
     {
-     "title": "What a 55-Inch Smart TV Costs a Delhi Tenant Over an 11-Month Lease in 2026, Rented, Bought, on EMI or Second-Hand, as Rentomojo Lists a 55-Inch Google TV at ₹2,080 a Month and a 32-Inch at ₹803 on an 11-Month Plan",
-     "publisher": "Yahoo Finance",
-     "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/real-estate/articles/55-inch-smart-tv-costs-202300166.html"
+     "title": "Baird Names Alphabet a ‘Best Idea’ for 2027, Says Microsoft Concerns Are ‘Likely Overdone’",
+     "publisher": "TipRanks",
+     "date": "2026-12-25",
+     "url": "https://www.tipranks.com/news/baird-names-alphabet-a-best-idea-for-2027-says-microsoft-concerns-are-overdone"
     },
     {
-     "title": "Alphabet Soars 5% in AI Rally as Its TPU Delivers “Up to 3.24x” the Tokens per Dollar of Nvidia’s GB300",
-     "publisher": "TIKR",
-     "date": "2026-12-18",
-     "url": "https://www.tikr.com/blog/alphabet-soars-5-in-ai-rally-as-its-tpu-delivers-up-to-3-24x-the-tokens-per-dollar-of-nvidias-gb300?ref=yahoofinance"
+     "title": "Google's A.I. Agent Has Arrived.",
+     "publisher": "NYTimes",
+     "date": "2026-12-23",
+     "url": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html"
     },
     {
-     "title": "Clutch Report: B2B Buyers Now Start Their Provider Search in AI Almost as Often as Google",
-     "publisher": "Yahoo Finance",
-     "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/technology/ai/articles/clutch-report-b2b-buyers-now-191800327.html"
+     "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+     "publisher": "Reuters",
+     "date": "2026-12-23",
+     "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/"
     }
    ],
    "sources": {
@@ -501,21 +503,22 @@
     "balance": "StockAnalysis.com /financials/balance-sheet/ (최근 분기·회계연도)",
     "estimates_2026": "StockAnalysis.com /forecast/ (S&P Global 컨센서스)",
     "estimates_out_years": "notes/stocks_manual.json (DeltaScreener=Financial Modeling Prep 컨센서스)",
-    "news": "Yahoo Finance 헤드라인 RSS"
+    "news": "StockAnalysis.com 종목 뉴스 목록 (2026-12-27 조회)",
+    "stats_as_of": "2026-12-27 조회 (S&P Global, Dec 24 종가 기준)"
    },
    "price_base": {
-    "price": 279.92,
-    "close_note": "Dec 17, 2026, 4:00 PM EST",
-    "market_cap": 3440000000000.0,
-    "enterprise_value": 3330000000000.0,
+    "price": 292.91,
+    "close_note": "Dec 24, 2026, 1:00 PM EST",
+    "market_cap": 3600000000000,
+    "enterprise_value": 3490000000000,
     "multiples": {
-     "pe_ttm": 14.64,
-     "pe_fwd": 20.36,
-     "ps": 7.25,
-     "ps_fwd": 5.7,
-     "pb": 4.96,
-     "peg": 1.11,
-     "p_fcf": 172.95
+     "pe_ttm": 15.32,
+     "pe_fwd": 21.25,
+     "ps": 7.64,
+     "ps_fwd": 6.01,
+     "pb": 5.46,
+     "peg": 1.21,
+     "p_fcf": 182.36
     },
     "note": "출처가 낸 주가와 배수. 새 종가는 이 값 대비 비율로 다시 계산합니다."
    }
@@ -535,12 +538,12 @@
     "close_date": "2026-12-24",
     "src": "Nasdaq"
    },
-   "market_cap": 7564260000.0,
-   "enterprise_value": 5954260000.0,
-   "shares_out": 535630000.0,
-   "float": 312190000.0,
+   "market_cap": 7570000000,
+   "enterprise_value": 5950000000,
+   "shares_out": 535630000,
+   "float": 312190000,
    "short": {
-    "interest": 31420000.0,
+    "interest": 31420000,
     "pct_float": 10.06,
     "pct_shares": 5.87,
     "days_to_cover": 2.51
@@ -548,17 +551,17 @@
    "multiples": {
     "pe_ttm": null,
     "pe_fwd": 41.17,
-    "ps": 5.4,
-    "ps_fwd": 4.28,
-    "pb": 4.86,
-    "peg": 2.17,
-    "p_fcf": 33.67
+    "ps": 5.41,
+    "ps_fwd": 4.29,
+    "pb": 4.9,
+    "peg": 2.18,
+    "p_fcf": 33.73
    },
    "ttm": {
-    "revenue": 1400000000.0,
+    "revenue": 1400000000,
     "eps": -1.07,
-    "net_income": -562460000.0,
-    "fcf": 224360000.0,
+    "net_income": -562460000,
+    "fcf": 224360000,
     "gross_margin": 81.38,
     "profit_margin": -40.21,
     "roe": -38.36
@@ -596,8 +599,8 @@
       "revenue": 1500000000,
       "eps": 0.34,
       "analysts": 15,
-      "source": "Seeking Alpha/DeltaScreener 컨센서스 (2026-12-10 조회, 정규화 EPS)",
-      "as_of": "2026-12-10"
+      "source": "StockAnalysis.com (2026-12-27 조회)",
+      "as_of": "2026-12-27"
      },
      {
       "year": 2027,
@@ -605,9 +608,9 @@
       "is_estimate": true,
       "revenue": 1860000000,
       "eps": 0.4,
-      "analysts": 13,
-      "source": "DeltaScreener (Financial Modeling Prep 컨센서스, 2026-12-10 조회)",
-      "as_of": "2026-12-10"
+      "analysts": null,
+      "source": "StockAnalysis.com 예측 요약칸 (2026-12-27 조회, 추정 인원 미표시)",
+      "as_of": "2026-12-27"
      },
      {
       "year": 2028,
@@ -636,7 +639,7 @@
     "eps_3y": 20.12
    },
    "target": {
-    "mean": 25.32,
+    "mean": 23.88,
     "rating": "Hold"
    },
    "earnings_date": "Nov 4, 2026",
@@ -677,21 +680,22 @@
     "balance": "StockAnalysis.com /financials/balance-sheet/ (최근 분기·회계연도)",
     "estimates_2026": "StockAnalysis.com /forecast/ (S&P Global 컨센서스)",
     "estimates_out_years": "notes/stocks_manual.json (DeltaScreener=Financial Modeling Prep 컨센서스)",
-    "news": "Yahoo Finance 헤드라인 RSS"
+    "news": "Yahoo Finance 헤드라인 RSS (2026-12-18 수집, 12/27 StockAnalysis에 더 새 소식 없음)",
+    "stats_as_of": "2026-12-27 조회 (S&P Global, Dec 24 종가 기준)"
    },
    "price_base": {
-    "price": 15.0,
-    "close_note": "Dec 17, 2026, 4:00 PM EST",
-    "market_cap": 8029999999.999999,
-    "enterprise_value": 6420000000.0,
+    "price": 14.13,
+    "close_note": "Dec 24, 2026, 1:00 PM EST",
+    "market_cap": 7570000000,
+    "enterprise_value": 5950000000,
     "multiples": {
      "pe_ttm": null,
-     "pe_fwd": 43.71,
-     "ps": 5.73,
-     "ps_fwd": 4.54,
-     "pb": 5.16,
-     "peg": 2.3,
-     "p_fcf": 35.74
+     "pe_fwd": 41.17,
+     "ps": 5.41,
+     "ps_fwd": 4.29,
+     "pb": 4.9,
+     "peg": 2.18,
+     "p_fcf": 33.73
     },
     "note": "출처가 낸 주가와 배수. 새 종가는 이 값 대비 비율로 다시 계산합니다."
    }
