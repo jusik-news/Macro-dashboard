@@ -2682,7 +2682,10 @@ const STOCKS_DATA = {"generated_at":"2026-12-18 07:46 KST","generated_iso":"2026
     return '<section class="card span2"><div class="card-head"><h2 class="card-title">데이터 출처와 한계</h2>' +
       '<span class="card-sub">' + esc((SD && SD.generated_at) || '') + ' 수집</span></div>' +
       '<div class="stk-src">' +
-        '• <b>시세·배수·공매도·TTM 실적</b>: StockAnalysis.com /statistics/ — ' + esc(t.price && t.price.close_note ? t.price.close_note : '최근 종가') + ' 기준입니다.<br>' +
+        (t.price && t.price.src
+          ? '• <b>주가·등락</b>: ' + esc(t.price.src) + ' 종가(' + esc(t.price.close_note || '') + ')로 매일 자동 갱신합니다. 시가총액·EV·배수는 출처 값(' + esc((t.price_base && t.price_base.close_note) || '') + ' 기준)에 새 종가 비율을 곱해 다시 계산했습니다.<br>' +
+            '• <b>공매도·TTM 실적·발행주식수</b>: StockAnalysis.com /statistics/ — ' + esc((t.price_base && t.price_base.close_note) || '') + ' 기준입니다.<br>'
+          : '• <b>시세·배수·공매도·TTM 실적</b>: StockAnalysis.com /statistics/ — ' + esc(t.price && t.price.close_note ? t.price.close_note : '최근 종가') + ' 기준입니다.<br>') +
         '• <b>대차대조표</b>: StockAnalysis.com /financials/balance-sheet/ 최근 분기(또는 최근 회계연도) 기준.<br>' +
         '• <b>2026E 이후 컨센서스</b>: StockAnalysis.com /forecast/(S&P Global) 무료 공개 범위 + DeltaScreener(Financial Modeling Prep) 컨센서스. 무료 피드가 막아 둔 2027~2029년 값은 출처·기준일을 표 아래에 적었습니다.<br>' +
         '• <b>배수와 추정치의 기준이 다를 수 있습니다</b>: 배수는 출처 표기값 그대로이고, EPS 추정치는 출처별로 조정(비GAAP)·GAAP 기준이 섞여 있어 배수와 곱이 정확히 맞지 않을 수 있습니다.<br>' +
@@ -2757,10 +2760,16 @@ const STOCKS_DATA = {"generated_at":"2026-12-18 07:46 KST","generated_iso":"2026
     if (asOf) {
       if (!asOf.getAttribute('data-orig')) asOf.setAttribute('data-orig', asOf.textContent);
       asOf.textContent = name === 'stock'
-        ? '종목 기준 ' + ((SD && SD.generated_at) || '—')
+        ? stockStamp()
         : asOf.getAttribute('data-orig');
     }
     try { sessionStorage.setItem('stk_tab', name); } catch (e) {}
+  }
+
+  /* 머리말: 종가 기준일(자동 갱신 시)과 수집 시각 */
+  function stockStamp() {
+    if (SD && SD.prices_as_of) return '종가 기준 ' + SD.prices_as_of + ' · 수집 ' + (SD.generated_at || '—');
+    return '종목 기준 ' + ((SD && SD.generated_at) || '—');
   }
 
   function initStocks() {
@@ -2789,6 +2798,8 @@ const STOCKS_DATA = {"generated_at":"2026-12-18 07:46 KST","generated_iso":"2026
         .then(function (d) {
           if (d && d.tickers && d.generated_at && (!SD || String(d.generated_at) > String(SD.generated_at))) {
             SD = d;
+            var ps = document.getElementById('panel-stock'), ao = document.querySelectorAll('.meta > span')[0];
+            if (ps && !ps.hidden && ao) ao.textContent = stockStamp();
             buildChips();
             if (stkSym && SD.tickers[stkSym]) renderStock(stkSym);
           }

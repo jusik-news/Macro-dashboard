@@ -2,6 +2,7 @@
 # - macro-data.json: FRED 일별·주별 지표 5년치 (유동성·신용·변동성 카드, 이력 차트, 시장가격 점수)
 # - ext-data.json: 추가 화면용 월평균 지표, 섹터 ETF, 국채 입찰, 연준 발표, 스테이블코인
 # - index.html: 상단 실시간 블록(재무부 금리·BEI, 실업수당, 달러·원화), 시장·금리 카드 값, 기준 시각
+# - stocks.json: 종목 화면 주가·등락·시가총액·배수를 새 종가로 다시 계산 (scripts/update_stocks.py)
 # - manual.json: 월간 발표 값과 해석(판단 부분)을 index.html의 MANUAL 블록에 넣습니다. manual.json이 바뀌어 올라오면 바로 실행됩니다.
 # 받지 못한 항목은 직전 값을 그대로 둡니다. 국면 판단 문장·배지·기준일은 화면에서 자동 계산됩니다.
 name: macro-update
@@ -44,6 +45,9 @@ jobs:
       - name: 실시간 블록과 시장 카드 갱신
         continue-on-error: true
         run: python scripts/update_live.py index.html
+      - name: 종목 종가 갱신
+        continue-on-error: true
+        run: python scripts/update_stocks.py stocks.json
       - name: 바뀐 경우에만 반영
         run: |
           for f in macro-data.json ext-data.json; do
@@ -53,12 +57,12 @@ jobs:
               echo "$f 새 자료 없음, 기존 파일 유지"; rm -f "$f.new"
             fi
           done
-          if git diff --quiet -- macro-data.json ext-data.json index.html; then
+          if git diff --quiet -- macro-data.json ext-data.json index.html stocks.json; then
             echo "변경 없음"; exit 0
           fi
           git config user.name "macro-bot"
           git config user.email "macro-bot@users.noreply.github.com"
-          git add macro-data.json ext-data.json index.html
+          git add macro-data.json ext-data.json index.html stocks.json
           git commit -m "data: 대시보드 자동 갱신 $(TZ=Asia/Seoul date '+%F %H:%M') KST"
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0
