@@ -48,15 +48,20 @@ def nasdaq(sym):
 
 
 def closes(sym):
-    errs = []
+    """두 출처를 모두 물어 가장 최근 날짜까지 있는 쪽을 씁니다 (출처마다 반영 시각이 달라서)."""
+    errs, best = [], None
     for fn in (stooq, nasdaq):
         try:
             rows, src = fn(sym)
             if len(rows) >= 2:
-                return rows, src
+                if best is None or rows[-1][0] > best[0][-1][0]:
+                    best = (rows, src)
+                continue
             errs.append(f"{fn.__name__}: 자료 {len(rows)}건")
         except Exception as e:  # noqa: BLE001
             errs.append(f"{fn.__name__}: {e}")
+    if best:
+        return best
     raise RuntimeError("; ".join(errs))
 
 
