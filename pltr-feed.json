@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-28T20:10:05+09:00",
+  "updated_at": "2026-12-28T23:08:48+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "a5bcd27681ac",
+      "published_at": "2026-12-28T23:08:48+09:00",
+      "category": "뉴스_메모리",
+      "title": "MU·메모리 | 미국, 창신메모리(CXMT) 국방부 1260H 군사기업 명단 제외",
+      "summary": "미 국방부가 중국 최대 D램 업체 CXMT를 1260H 명단에서 제외(YMTC 미포함). 상무부 수출 통제는 별도로 유지되나 연방 조달·공급망 규제 부담이 낮아져 애플 등의 D램 채택 여건 완화 우려가 부각되며 MU 프리마켓 3~5%대 약세.",
+      "source_url": "https://cryptobriefing.com/us-removes-cxmt-from-1260h-list/"
+    },
     {
       "id": "c6ebdc84d89e",
       "published_at": "2026-12-28T20:10:05+09:00",
@@ -394,14 +402,6 @@
       "title": "미 국방부 자율 무인기 오케스트레이터(AVO) 챌린지 최종 선정",
       "summary": "1명의 운용자가 다종 무인기 함대를 지휘하는 미 국방부 AVO 챌린지에서 안두릴·스페이스X와 함께 최종 선정됐습니다(총 최대 1억 달러 규모).",
       "source_url": "https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/"
-    },
-    {
-      "id": "798450fc0951",
-      "published_at": "2026-12-16T09:12:11+09:00",
-      "category": "밤사이보고서",
-      "title": "Zeta Global·Palantir 전략적 파트너십 확대 (Tealium 연동)",
-      "summary": "Zeta Global의 Tealium 고객 데이터 플랫폼을 Palantir Foundry에 연동해 기업 자사 데이터 기반 AI 모델 파인튜닝을 지원합니다.",
-      "source_url": "https://www.quantisnow.com/insight/zeta-global-and-palantir-expand-strategic-partnership-to-include-tealium-6828944"
     }
   ]
 }
