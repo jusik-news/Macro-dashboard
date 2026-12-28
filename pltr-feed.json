@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-28T07:29:10+09:00",
+  "updated_at": "2026-12-28T13:09:01+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "84863e978342",
+      "published_at": "2026-12-28T13:09:01+09:00",
+      "category": "슬롯2_메모리",
+      "title": "2026-12-28 13시 속보: 골드만삭스 삼성·SK하이닉스, CLSA 마이크론 목표가 하향",
+      "summary": "골드만삭스(12/28): 2028년 D램(-19%)·낸드(-21%) 가격 하락 전망 반영해 삼성전자 50만→35만 원, SK하이닉스 350만→200만 원 하향(매수 유지, 2027~28 주주환원 17~22%). CLSA(12/28): 보수적 가격 가정으로 마이크론(MU) 목표가 $1,700→$1,300 하향(아웃퍼폼 유지, 2027 HBM 완판).",
+      "source_url": "https://gmteight.com/flash/detail/1621966"
+    },
     {
       "id": "67d978df2e82",
       "published_at": "2026-12-28T07:29:10+09:00",
