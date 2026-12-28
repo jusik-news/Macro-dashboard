@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-28T20:10:02+09:00",
+  "updated_at": "2026-12-28T20:10:04+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "3c983e41c209",
+      "published_at": "2026-12-28T20:10:04+09:00",
+      "category": "뉴스_GOOGL",
+      "title": "GOOGL | Google DeepMind, Gemini Carbon·Neon 암호 해독 차단 가드레일 도입",
+      "summary": "미 NSA·CISA 등의 양자내성암호(PQC) 전환 권고(12/2) 이후, 금지 사용 정책을 개정하고 Gemini Carbon·Neon에 기존 암호 체계를 약화·해독하는 요청 차단 보호장치를 적용. 방어적 보안·PQC 전환 연구는 허용.",
+      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
     {
       "id": "8fae736ea340",
       "published_at": "2026-12-28T20:10:02+09:00",
