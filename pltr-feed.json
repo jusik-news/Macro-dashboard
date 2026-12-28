@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-28T23:08:48+09:00",
+  "updated_at": "2026-12-29T07:27:23+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "f44d5161cffd",
+      "published_at": "2026-12-29T07:27:23+09:00",
+      "category": "뉴스_메모리",
+      "title": "MU·메모리 | CXMT 1260H 제외는 Hesai 판결 절차적 조치 — 재등재 가능·Section 5949 유지",
+      "summary": "미 연방관보(12/23 서명·12/28 열람·12/29 게재): 국방부가 Hesai v. DoD(8/18) 판결에 따라 CXMT를 1260H에서 제외했으나 재등재 가능(without prejudice)하며 FY2023 NDAA Section 5949(2027-12-23 연방 조달 금지)와 상무부 수출 통제는 그대로 유지.",
+      "source_url": "https://www.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows-5104896"
+    },
     {
       "id": "a5bcd27681ac",
       "published_at": "2026-12-28T23:08:48+09:00",
@@ -394,14 +402,6 @@
       "title": "[슬롯3 · 저녁] 2026-12-16 GOOGL(구글) & 미장 프리뷰 — 빅테크 데이터·인프라 축",
       "summary": "서사: 52주 신저가($262.07) 부근 구글, NYT 손잡고 다시 꺼낸 데이터 독점 카드. 팩트: GOOGL($262.57)이 뉴욕타임스(NYT)와 Google AI 콘텐츠 라이선스 계약을 확대했고, 파산한 스피릿항공의 비식별 사내 이메일(19.9억건)·팀즈 대화(6.6억건)를 1,000만 달러에 낙찰받았으며 판단 전용 모델 제미나이 디시전 2·음악 AI 리리아 4를 공개했습니다. 오늘 밤 미장 프리뷰: 미 동부시간 12/16 08:30 11월 소매판매, 09:15 산업생산·설비가동률, 10:00 기업재고 발표 예정. 개인적 시나리오·해석(투자 판단 책임 본인): 자체 TPU로 메모리 대량 매수자인 동시에 대중 데이터 플랫폼을 쥔 만큼 조정 구간에서도 AI 인프라 투자와 데이터 라이선스 확장 여부가 핵심 체크포인트.",
       "source_url": "https://jusik-news.github.io/Macro-dashboard/?date=2026-12-16&slot=3"
-    },
-    {
-      "id": "071092195823",
-      "published_at": "2026-12-16T09:12:12+09:00",
-      "category": "밤사이보고서",
-      "title": "미 국방부 자율 무인기 오케스트레이터(AVO) 챌린지 최종 선정",
-      "summary": "1명의 운용자가 다종 무인기 함대를 지휘하는 미 국방부 AVO 챌린지에서 안두릴·스페이스X와 함께 최종 선정됐습니다(총 최대 1억 달러 규모).",
-      "source_url": "https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/"
     }
   ]
 }
