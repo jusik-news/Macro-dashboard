@@ -47,18 +47,23 @@ def nasdaq(sym):
     return sorted(rows), "Nasdaq"
 
 
+DIAG = {}  # 출처별 최신 종가 날짜 (로그용)
+
+
 def closes(sym):
     """두 출처를 모두 물어 가장 최근 날짜까지 있는 쪽을 씁니다 (출처마다 반영 시각이 달라서)."""
     errs, best = [], None
     for fn in (stooq, nasdaq):
         try:
             rows, src = fn(sym)
+            DIAG.setdefault(sym, []).append(f"{src} {rows[-1][0] if rows else '자료 없음'}")
             if len(rows) >= 2:
                 if best is None or rows[-1][0] > best[0][-1][0]:
                     best = (rows, src)
                 continue
             errs.append(f"{fn.__name__}: 자료 {len(rows)}건")
         except Exception as e:  # noqa: BLE001
+            DIAG.setdefault(sym, []).append(f"{fn.__name__} 실패")
             errs.append(f"{fn.__name__}: {e}")
     if best:
         return best
@@ -132,6 +137,8 @@ def main(path="stocks.json"):
             dates.append(t["price"]["close_date"])
     for line in log:
         print(line)
+    for sym, parts in DIAG.items():
+        print(f"{sym} 출처별 최신 종가: " + ", ".join(parts))
     if not changed:
         print("종목 종가: 바뀐 값이 없어 그대로 둡니다."); return 0
     now = dt.datetime.now(KST)
