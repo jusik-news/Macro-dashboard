@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-28T13:09:01+09:00",
+  "updated_at": "2026-12-28T20:10:02+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "8fae736ea340",
+      "published_at": "2026-12-28T20:10:02+09:00",
+      "category": "뉴스_메모리",
+      "title": "MU | UBS, Buy·목표가 $1,100 유지 (2028~29 자사주 매입 여력 주목)",
+      "summary": "UBS는 낸드 약세(2027년 중반 하락 전환 예상)를 인정하면서도 2028년까지 DRAM 신뢰를 유지. 2028년까지 약 35%(X 요약은 약 40%·$344B, 확인 필요)·2029년 약 50% 자사주 매입 여력과 총마진 약 60% 하단 방어를 전망.",
+      "source_url": "https://wwwcn.aastocks.com/en/stocks/news/aafn-con/NOW.1561192/latest-news/AAFN"
+    },
     {
       "id": "84863e978342",
       "published_at": "2026-12-28T13:09:01+09:00",
