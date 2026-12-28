@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-28T20:10:04+09:00",
+  "updated_at": "2026-12-28T20:10:05+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "c6ebdc84d89e",
+      "published_at": "2026-12-28T20:10:05+09:00",
+      "category": "뉴스_거시",
+      "title": "반도체 수출규제 | 중국 외교부, S.6088 자동 발효 시 대응 재경고",
+      "summary": "트럼프 대통령의 무서명 발효 허용(2027-01-01 예정) 이후 중국 외교부도 28일 단호한 대응을 경고. 다만 X 일부의 희토류 전면 금수 설은 12/23 로이터 검토 중 보도의 재확산이며 공식 발효된 보복 조치는 없음.",
+      "source_url": "https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd"
+    },
     {
       "id": "3c983e41c209",
       "published_at": "2026-12-28T20:10:04+09:00",
