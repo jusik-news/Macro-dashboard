@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-29T20:07:46+09:00",
+  "updated_at": "2026-12-29T23:07:38+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "06c2a493e364",
+      "published_at": "2026-12-29T23:07:38+09:00",
+      "category": "뉴스_PLTR",
+      "title": "PLTR 생태계 | Surf Air Mobility(SRFM), Tuvoli 최대 3,070만 달러 인수…팔란티어 기반 SurfOS 확장",
+      "summary": "12/29 발표: Surf Air Mobility가 민간 항공 결제·예약 플랫폼 Tuvoli(고객 280곳+, 누적 거래액 40억 달러+, 2026 예상 매출 약 930만 달러)를 현금·주식·성과연동 조건으로 최대 약 3,070만 달러에 인수 합의(2027 Q1 마감 예정). 팔란티어(PLTR)와 공동 개발한 SurfOS의 2027년 소프트웨어 매출(Tuvoli 포함) 2,500만 달러 초과 전망.",
+      "source_url": "https://ca.investing.com/news/stock-market-news/surf-air-mobility-to-acquire-tuvoli-for-up-to-307m-93CH-5030662"
+    },
     {
       "id": "43b8d6d03cf5",
       "published_at": "2026-12-29T20:07:46+09:00",
@@ -394,14 +402,6 @@
       "title": "[12/17 슬롯3] 구글 FTC $1B 합의·제미나이 티타늄 공개 & 오늘 밤(12/17) 美 실업수당·MU 실적",
       "summary": "GOOGL $266.22(+1.39%): 미 FTC와 아동 프라이버시(COPPA) 위반 사상 최대 $1B(10억 달러) 민사 과징금 합의 및 학교·학부모 AI 검색 비활성화 기능 도입 발표. 동시에 사이버보안 특화 모델 제미나이 티타늄(Gemini Titanium) 공개(위즈 Red Agent 연계 제한적 공급). 파이퍼 샌들러는 구글 TPU 외판 매출 2028년 $104B 성장 가능성 전망. 오늘 밤(12/17 KST) 예정: 22:30 美 신규 실업수당 청구건수·11월 주택착공·12월 필라델피아 연은 지수, 장 마감 후 마이크론(MU) FQ1-27 실적 발표. [제미나이 슬롯3 차트 가이드] GOOGL 최근 4분기 OCF vs Capex 추이(Q3-26 $42.3B vs $51.4B).",
       "source_url": "https://jusik-news.github.io/Macro-dashboard/?date=2026-12-17&slot=3"
-    },
-    {
-      "id": "8ab38d1b88ae",
-      "published_at": "2026-12-17T09:09:11+09:00",
-      "category": "슬롯2_메모리",
-      "title": "[12/17 슬롯2] 애플·마이크론 $8.5B 美 메모리 동맹 & 삼성 텍사스 180조·HBM4E 조기 양산",
-      "summary": "MU $801.76(+7.87%, 시총 $1조 돌파): 애플 자체 5G 모뎀용 커스텀 LPDDR5X를 버지니아 매나사스 공장에서 2028~2030년 이후까지 공급하는 약 $8.5B 계약 체결(마이크론 $1B+ 증설 투자). 12/17(내일 새벽) FQ1-27 실적 발표 앞둔 컨센서스 매출 $61.99B~$62.16B·EPS $38.32~$38.44. BofA는 매수·Top 5 픽 유지하되 업황 피크 우려로 목표가 $1,550→$950 하향(웨드부시 $1,200·캔터 $1,500). 삼성전자(174,000원): 美 텍사스 투자 최대 $133B(180조 원) 확대, 2nm 이하 팹 3곳 추가 및 HBM용 베이스다이·첨단 패키징 현지화. SK하이닉스(1,176,000원): 20조 자사주 매입 마무리(95.6%+) 및 Q3 HBM 점유율 44% 1위. [제미나이 슬롯2 대표 블로그] 애플이 먼저 꺼낸 $8.5B 수표와 메모리 3사 영업이익률 비교(MU GAAP 80.7% vs 삼성 DS 72.4% vs SK하이닉스 79.7%).",
-      "source_url": "https://jusik-news.github.io/Macro-dashboard/?date=2026-12-17&slot=2"
     }
   ]
 }
