@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-29T09:05:46+09:00",
+  "updated_at": "2026-12-29T09:05:51+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "08d995ba3e9f",
+      "published_at": "2026-12-29T09:05:51+09:00",
+      "category": "슬롯3_GOOGL",
+      "title": "2026-12-29 아침취합: GOOGL $290.16·Gemini 안전장치 및 1/5 정책 개정",
+      "summary": "GOOGL 12/28 마감 $290.16(-0.94%), NVDA $141.85(+0.01%). DeepMind Gemini Carbon·Neon 암호 해독 차단 가드레일 도입(전날 발송)에 이어 2027-01-05 개정 AI 금지 사용 정책 시행 예정(AI 생성물 오인 유발·모델 추출 금지 명문화). Piper Sandler는 $395 구글·삼성·Warby Parker 스마트글래스 마케팅 부진을 지적(2027 판매 추정치 컨센서스 -8%).",
+      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
     {
       "id": "7919c99e9d7d",
       "published_at": "2026-12-29T09:05:46+09:00",
@@ -42,14 +50,6 @@
       "title": "반도체 수출규제 | 중국 외교부, S.6088 자동 발효 시 대응 재경고",
       "summary": "트럼프 대통령의 무서명 발효 허용(2027-01-01 예정) 이후 중국 외교부도 28일 단호한 대응을 경고. 다만 X 일부의 희토류 전면 금수 설은 12/23 로이터 검토 중 보도의 재확산이며 공식 발효된 보복 조치는 없음.",
       "source_url": "https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd"
-    },
-    {
-      "id": "3c983e41c209",
-      "published_at": "2026-12-28T20:10:04+09:00",
-      "category": "뉴스_GOOGL",
-      "title": "GOOGL | Google DeepMind, Gemini Carbon·Neon 암호 해독 차단 가드레일 도입",
-      "summary": "미 NSA·CISA 등의 양자내성암호(PQC) 전환 권고(12/2) 이후, 금지 사용 정책을 개정하고 Gemini Carbon·Neon에 기존 암호 체계를 약화·해독하는 요청 차단 보호장치를 적용. 방어적 보안·PQC 전환 연구는 허용.",
-      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     },
     {
       "id": "8fae736ea340",
