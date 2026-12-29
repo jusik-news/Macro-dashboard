@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-30T07:31:21+09:00",
+  "updated_at": "2026-12-30T07:31:23+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "176d486ea0d9",
+      "published_at": "2026-12-30T07:31:23+09:00",
+      "category": "슬롯2_메모리",
+      "title": "2026-12-30 아침취합: CXMT 1260H 관보 게재(Section 5949 유지)·MU -4.54% 급락·12/31 중국 공장 허가",
+      "summary": "미 국방부 CXMT 1260H 명단 제외(12/29 연방관보 게재, Hesai 판결 절차적 제외·재등재 가능). 연방 조달 금지(NDAA Section 5949)와 상무부 장비 규제는 유지. MU $712.35(-4.54%, 일부 집계 $712.48/-4.53% 확인 필요), 삼성전자 181,100원(+1.34%), SK하이닉스 1,157,000원(+2.03%). 공상시보(Counterpoint 인용) 2026 Q3 CXMT DRAM 점유율 9%(4위).",
+      "source_url": "https://money.udn.com/money/story/5599/9968137?from=edn_world_index"
+    },
     {
       "id": "f9a842cb41a7",
       "published_at": "2026-12-30T07:31:21+09:00",
@@ -394,14 +402,6 @@
       "title": "[2026-12-18 슬롯1] PLTR $194.80·실업수당 57년 최저 속 1월 FOMC 인상 확률 81%",
       "summary": "PLTR 마감 $194.80(PE 137.23, fwdPE 84.50). CFO 데이비드 글레이저 Form 144(9,000주, 약 $164.7만) 외 신규 계약·8-K 없음. 거시에서는 신규 실업수당 청구 181,000건(4주 평균 187,000건, 1969년 6월 이후 최저)으로 고용이 탄탄해 1월 FOMC +25bp 인상 확률이 81.1%를 유지. S&P500 7,196.60(+3.19%), VIX 20.38(-14.26%), 미 10Y 4.99%, 원/달러 1,337.98원. [차트 포인트: 실업수당 4주 평균 187k vs 1월 FOMC 확률]",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726012449/xsl144X01/primary_doc.xml"
-    },
-    {
-      "id": "25e1bfab906b",
-      "published_at": "2026-12-17T13:47:54+09:00",
-      "category": "PLTR 한국뉴스",
-      "title": "아크 인베스트(ARKK), PLTR 이틀 연속 매도",
-      "summary": "캐시 우드의 아크 인베스트(ARKK)가 16일(현지시간) 팔란티어(PLTR) 2,443주(약 44.7만 달러, 기준가 $182.96)를 추가 매도했습니다. 직전일 50,600주(약 900만 달러) 매도에 이어 이틀간 총 53,043주(약 950만 달러) 규모를 축소했으며, 같은 날 NVDA·META·AMZN 지분도 함께 줄였습니다.",
-      "source_url": "https://kr.benzinga.com/news/usa/trading/%EC%BA%90%EC%8B%9C-%EC%9A%B0%EB%93%9C-%EC%97%94%EB%B9%84%EB%94%94%EC%95%84-%EB%A7%A4%EB%8F%84-%EC%A7%80%EC%86%8D%EB%A9%94%ED%83%80%ED%8C%94%EB%9E%80%ED%8B%B0%EC%96%B4/"
     }
   ]
 }
