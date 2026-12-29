@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-29T09:05:51+09:00",
+  "updated_at": "2026-12-29T13:07:19+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "84d9e187bdea",
+      "published_at": "2026-12-29T13:07:19+09:00",
+      "category": "뉴스_GOOGL",
+      "title": "GOOGL | 웨이모, 펜실베이니아 첫 무인(운전기사 없는) 운행 허가 획득",
+      "summary": "PennDOT(12/28)이 Act 130 기준 충족을 인정해 필라델피아·피츠버그 등 4개 카운티 일부 지역 무인 운행을 최초 승인(초기 75대, 고속도로 제외, 직원 탑승부터 시작). 상업용 유료 호출은 PUC·PPA 추가 승인 필요(2027년 일반 공개 목표).",
+      "source_url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/statewide/2026/waymo-meets-legal-requirements-under-act-130-to-operate-driverless-vehicles-first-application-approved-in-select-municipalities"
+    },
     {
       "id": "08d995ba3e9f",
       "published_at": "2026-12-29T09:05:51+09:00",
@@ -394,14 +402,6 @@
       "title": "[PLTR 밤사이] JP모간($262)·UBS 내년 최선호주 선정 & USDA ROOTS $13M 계약",
       "summary": "JP모간이 팔란티어를 2027년 사이버보안 소프트웨어 최선호주(Overweight, 목표가 $262)로 선정했고, UBS도 내년 11대 최선호주에 포함했습니다(Mizuho는 목표가 $245→$230 조정, Outperform 유지). 미 농무부(USDA)는 직원 약 13,000명 근태 추적용 ROOTS 플랫폼 구축에 $13M 수의계약을 집행했습니다(기존 $300M BPA 상한 내 개별 건).",
       "source_url": "https://www.gurufocus.com/news/9259929/pltr-jpmorgan-names-palantir-top-pick-with-262-price-target"
-    },
-    {
-      "id": "f0413d863d4a",
-      "published_at": "2026-12-16T14:05:20+09:00",
-      "category": "슬롯1_PLTR거시",
-      "title": "[슬롯1 · 오전] 2026-12-16 PLTR & 거시 시황 — 미·중 데이터 패권 서사",
-      "summary": "서사: 중국에 하드웨어 데이터 수집 상징 DJI가 있다면 미국 국방·정부 데이터 OS 핵심은 팔란티어(PLTR $177.96). 거시 팩트: 2×2 표상 과열형 리플레이션(성장↑×물가↑)이나 실제 경기순환은 물가 재가속이 겹친 3단계 둔화기(연준 긴축 국면). S&P 500 6,893.46(-1.30%), 나스닥 -1.18%, VIX 25.40(+3.21%), 미 10년물 4.84%, 원/달러 1,343.45원, 11월 근원 PPI +0.4%(예상 +0.2% 상회)·뉴욕주 제조업지수 15.9 상회. PLTR 팩트: 미 국방부(DIU) 자율 무인기 오케스트레이터(AVO) 챌린지 최종 선정(총 최대 1억 달러), Zeta Global·Tealium 소버린 AI 연동 확대, 알렉스 카프 G20 만찬 참석, 미 상원 블루멘탈 의원 백악관 연회장 기부금 추가 자료 요구(2027.1.4 기한), 신규 13F/SEC 공시 없음(Q3 D.E. Shaw 13.9억·GQG 9.55억 달러 보유). 개인적 시나리오·해석(투자 판단 책임 본인): 정치적 견제는 단기 변동성이지만 지정학 긴장이 상수화될수록 전장 OS·데이터 주권 예산은 구조적으로 확대.",
-      "source_url": "https://jusik-news.github.io/Macro-dashboard/?date=2026-12-16&slot=1"
     }
   ]
 }
