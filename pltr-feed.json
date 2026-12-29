@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-29T13:07:19+09:00",
+  "updated_at": "2026-12-29T13:07:37+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "d7664537a351",
+      "published_at": "2026-12-29T13:07:37+09:00",
+      "category": "뉴스_메모리",
+      "title": "반도체·메모리 | 에버코어 ISI, 2027년 중반 칩 랠리 둔화·연말 공급과잉 경고",
+      "summary": "에버코어 ISI는 하이퍼스케일러 설비투자 증가율이 2026년 113% → 2027년 46%로 둔화되고 2027년 말 공급이 수요를 따라잡아 재고 조정이 올 수 있다고 경고. 마이크론(2028년)·SK하이닉스(2030년) 부족 전망과 엇갈리며 월드트레이드증권 CEO도 시점에 반박.",
+      "source_url": "https://www.benzinga.com/markets/tech/26/12/64469480/evercore-chip-rally-late-innings-inventory-correction-mugalli-dead-wrong"
+    },
     {
       "id": "84d9e187bdea",
       "published_at": "2026-12-29T13:07:19+09:00",
@@ -394,14 +402,6 @@
       "title": "[12/17 슬롯1] PLTR $183.49(+3.11%) · JP모간/UBS 최선호주 & 과열형 리플레이션·둔화기(긴축)",
       "summary": "거시 국면: 2×2 표상 과열형 리플레이션(성장↑×물가↑), 실제 경기순환은 둔화기(긴축 국면). S&P 500 6,974.08(+1.17%), 나스닥100 선물 26,592(+3.28%), VIX 23.77(-6.42%), 미 10년물 4.90%, 2년물 4.71%(+19bp), DXY 106.59, 원/달러 1,351.68원, 11월 CPI YoY 3.68%(근원 2.89%). 1월 FOMC +25bp 인상 확률 선물 역산 79~86%대 유지. PLTR: JP모간 2027 사이버보안 최선호주(Overweight, 목표가 $262)·UBS 2027 11대 최선호주(연평균 매출성장률 68% 추정) 선정, Mizuho는 목표가 $245→$230 조정(Outperform). 미 농무부(USDA) ROOTS 플랫폼 $13M 수의계약 집행(기존 $300M BPA 상한 내). 아셴브레너 Situational Awareness Form D/A 누적 $4.51B(투자자 141명) 확대.",
       "source_url": "https://jusik-news.github.io/Macro-dashboard/?date=2026-12-17&slot=1"
-    },
-    {
-      "id": "98fe7020ef94",
-      "published_at": "2026-12-17T09:08:23+09:00",
-      "category": "밤사이보고서",
-      "title": "[PLTR 밤사이] JP모간($262)·UBS 내년 최선호주 선정 & USDA ROOTS $13M 계약",
-      "summary": "JP모간이 팔란티어를 2027년 사이버보안 소프트웨어 최선호주(Overweight, 목표가 $262)로 선정했고, UBS도 내년 11대 최선호주에 포함했습니다(Mizuho는 목표가 $245→$230 조정, Outperform 유지). 미 농무부(USDA)는 직원 약 13,000명 근태 추적용 ROOTS 플랫폼 구축에 $13M 수의계약을 집행했습니다(기존 $300M BPA 상한 내 개별 건).",
-      "source_url": "https://www.gurufocus.com/news/9259929/pltr-jpmorgan-names-palantir-top-pick-with-262-price-target"
     }
   ]
 }
