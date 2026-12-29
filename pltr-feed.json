@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-29T09:05:40+09:00",
+  "updated_at": "2026-12-29T09:05:46+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "7919c99e9d7d",
+      "published_at": "2026-12-29T09:05:46+09:00",
+      "category": "슬롯2_메모리",
+      "title": "2026-12-29 아침취합: CXMT 1260H 절차적 제외 확인(Section 5949 유지)·목표가 충돌",
+      "summary": "MU $746.26(-1.81%, 6거래일 연속 하락), 삼성전자 178,700원, SK하이닉스 1,134,000원. 미 연방관보(12/23 서명·12/28 열람·12/29 게재): CXMT 1260H 제외는 Hesai v. DoD(8/18) 절차적 패소 판결 때문이며 재등재 가능(without prejudice). FY2023 NDAA Section 5949(2027-12-23 연방 조달 금지)와 상무부 수출 통제는 유지. 전날 발송분: 골드만삭스 삼성(50만→35만)·SK하이닉스(350만→200만) 하향(매수 유지), CLSA MU $1,700→$1,300 하향(아웃퍼폼 유지), UBS MU Buy·$1,100 유지(자사주 여력 수치 충돌 병기).",
+      "source_url": "https://www.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows-5104896"
+    },
     {
       "id": "72fe2f9149b9",
       "published_at": "2026-12-29T09:05:40+09:00",
@@ -18,14 +26,6 @@
       "title": "PLTR | 1월 민주당 양원 장악 앞두고 감독·소환장 리스크 부각 — 1/4 답변 기한",
       "summary": "2027년 1월 민주당 의회 장악을 앞두고 상원 조사소위 리처드 블루멘탈 의원의 2027-01-04 답변 기한(백악관 볼룸 $10M 기부 질의)과 하원 민주당 DHS/ICE 계약 질의가 부각됨. 트럼프 11/20 행정명령(백악관 사전 통보 의무)으로 양측 압박 구도.",
       "source_url": "https://x.com/Morpheu5Watcher/status/2137666286671085710"
-    },
-    {
-      "id": "f44d5161cffd",
-      "published_at": "2026-12-29T07:27:23+09:00",
-      "category": "뉴스_메모리",
-      "title": "MU·메모리 | CXMT 1260H 제외는 Hesai 판결 절차적 조치 — 재등재 가능·Section 5949 유지",
-      "summary": "미 연방관보(12/23 서명·12/28 열람·12/29 게재): 국방부가 Hesai v. DoD(8/18) 판결에 따라 CXMT를 1260H에서 제외했으나 재등재 가능(without prejudice)하며 FY2023 NDAA Section 5949(2027-12-23 연방 조달 금지)와 상무부 수출 통제는 그대로 유지.",
-      "source_url": "https://www.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows-5104896"
     },
     {
       "id": "a5bcd27681ac",
