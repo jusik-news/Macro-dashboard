@@ -57,6 +57,8 @@ jobs:
               echo "$f 새 자료 없음, 기존 파일 유지"; rm -f "$f.new"
             fi
           done
+          # 글자만 읽는 도구도 화면과 같은 국면 문구를 보도록, 화면과 같은 계산으로 상단 배지·요약을 적어 둡니다.
+          python scripts/update_regime_text.py index.html macro-data.json || echo "국면 문구 갱신 실패, 기존 문구 유지"
           if git diff --quiet -- macro-data.json ext-data.json index.html stocks.json; then
             echo "변경 없음"; exit 0
           fi
