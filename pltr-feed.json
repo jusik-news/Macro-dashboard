@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-30T07:31:23+09:00",
+  "updated_at": "2026-12-30T07:31:24+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "76256d9cd657",
+      "published_at": "2026-12-30T07:31:24+09:00",
+      "category": "슬롯3_GOOGL",
+      "title": "2026-12-30 아침취합: GOOGL $285.55(-1.59%)·Gemini 4 Hydrogen/Carbon 코드 유출 공시(8-K)",
+      "summary": "구글이 12/29 SEC 8-K와 공식 블로그에서 12/24~25 직원 자격증명 취약점으로 테스트 환경에 침입한 공격자가 Gemini 4 Hydrogen·Carbon 모델 코드 사본을 탈취했다고 공시. 고객·학습 데이터 접근이나 모델 변조, 차세대 미공개 모델 접근 정황은 없으며 사법당국과 조사 중.",
+      "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
     {
       "id": "176d486ea0d9",
       "published_at": "2026-12-30T07:31:23+09:00",
@@ -394,14 +402,6 @@
       "title": "[2026-12-18 슬롯2·대표블로그] 범용 DRAM($1.98/Gb)이 HBM($1.82/Gb) 추월…마이크론 $636.1억 사상 최대·뉴욕 $250억 투자",
       "summary": "카운터포인트리서치 기준 이번 분기 범용 DRAM 평균가($1.98/Gb)가 HBM($1.82/Gb)을 상회(내년 베라 루빈 HBM4E 양산 시 재역전 전망). 마이크론(MU $859.81, 시간외 -6% 안팎)은 FQ1-27 매출 $636.1억(+366%)·조정 EPS $39.93로 예상 상회, 2분기 가이던스 $680억·자사주 매입 $360억 증액·2027 HBM 완판·뉴욕 마시 $250억 패키징 공장(울프스피드 $6억 협력 포함) 발표. 반면 미 의회 NDAA 초안에는 수출통제 강화 3개 조항이 추가돼 본토 내재화 기조는 더욱 강화. [차트 포인트: 범용 DRAM vs HBM 가격, 메모리 3사 영업이익률]",
       "source_url": "https://www.etnews.com/20261218000066"
-    },
-    {
-      "id": "83a5f0badcae",
-      "published_at": "2026-12-18T09:07:14+09:00",
-      "category": "슬롯1_PLTR거시",
-      "title": "[2026-12-18 슬롯1] PLTR $194.80·실업수당 57년 최저 속 1월 FOMC 인상 확률 81%",
-      "summary": "PLTR 마감 $194.80(PE 137.23, fwdPE 84.50). CFO 데이비드 글레이저 Form 144(9,000주, 약 $164.7만) 외 신규 계약·8-K 없음. 거시에서는 신규 실업수당 청구 181,000건(4주 평균 187,000건, 1969년 6월 이후 최저)으로 고용이 탄탄해 1월 FOMC +25bp 인상 확률이 81.1%를 유지. S&P500 7,196.60(+3.19%), VIX 20.38(-14.26%), 미 10Y 4.99%, 원/달러 1,337.98원. [차트 포인트: 실업수당 4주 평균 187k vs 1월 FOMC 확률]",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726012449/xsl144X01/primary_doc.xml"
     }
   ]
 }
