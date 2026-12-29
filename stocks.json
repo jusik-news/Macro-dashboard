@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29 12:22 KST",
- "generated_iso": "2026-12-29T12:22:52+09:00",
+ "generated_at": "2026-12-30 07:19 KST",
+ "generated_iso": "2026-12-30T07:19:02+09:00",
  "tickers": {
   "PLTR": {
    "symbol": "PLTR",
@@ -22,10 +22,10 @@
    "shares_out": 2410000000,
    "float": 2120000000,
    "short": {
-    "interest": 52660000,
-    "pct_float": 2.49,
-    "pct_shares": 2.19,
-    "days_to_cover": 2.04
+    "interest": 50410000,
+    "pct_float": 2.38,
+    "pct_shares": 2.09,
+    "days_to_cover": 2.53
    },
    "multiples": {
     "pe_ttm": 145.7,
@@ -160,7 +160,8 @@
     "estimates_2026": "StockAnalysis.com /forecast/ (S&P Global 컨센서스)",
     "estimates_out_years": "notes/stocks_manual.json (DeltaScreener=Financial Modeling Prep 컨센서스)",
     "news": "StockAnalysis.com 종목 뉴스 목록 (2026-12-27 조회)",
-    "stats_as_of": "2026-12-27 조회 (S&P Global, Dec 24 종가 기준)"
+    "stats_as_of": "2026-12-27 조회 (S&P Global, Dec 24 종가 기준)",
+    "short": "12/15 결제일 기준(12/24 공시), StockAnalysis.com 2026-12-29 조회"
    },
    "price_base": {
     "price": 208.16,
@@ -199,10 +200,10 @@
    "shares_out": 1130000000,
    "float": 1130000000,
    "short": {
-    "interest": 24410000,
-    "pct_float": 2.17,
-    "pct_shares": 2.16,
-    "days_to_cover": 0.65
+    "interest": 26200000,
+    "pct_float": 2.32,
+    "pct_shares": 2.32,
+    "days_to_cover": 0.67
    },
    "multiples": {
     "pe_ttm": 6.73,
@@ -327,7 +328,8 @@
     "estimates_2026": "StockAnalysis.com /forecast/ (S&P Global 컨센서스)",
     "estimates_out_years": "notes/stocks_manual.json (DeltaScreener=Financial Modeling Prep 컨센서스)",
     "news": "StockAnalysis.com 종목 뉴스 목록 + 미 국방부 관보 원문 (2026-12-29 확인)",
-    "stats_as_of": "2026-12-27 조회 (S&P Global, Dec 24 종가 기준)"
+    "stats_as_of": "2026-12-27 조회 (S&P Global, Dec 24 종가 기준)",
+    "short": "12/15 결제일 기준(12/24 공시), StockAnalysis.com 2026-12-29 조회"
    },
    "price_base": {
     "price": 760.19,
@@ -366,10 +368,10 @@
    "shares_out": 12290000000,
    "float": 10950000000,
    "short": {
-    "interest": 87520000,
+    "interest": 87540000,
     "pct_float": 0.8,
     "pct_shares": 0.71,
-    "days_to_cover": 2.13
+    "days_to_cover": 2.35
    },
    "multiples": {
     "pe_ttm": 15.18,
@@ -504,7 +506,8 @@
     "estimates_2026": "StockAnalysis.com /forecast/ (S&P Global 컨센서스)",
     "estimates_out_years": "notes/stocks_manual.json (DeltaScreener=Financial Modeling Prep 컨센서스)",
     "news": "StockAnalysis.com 종목 뉴스 목록 (12/27) + COINOTAG (2026-12-29 확인)",
-    "stats_as_of": "2026-12-27 조회 (S&P Global, Dec 24 종가 기준)"
+    "stats_as_of": "2026-12-27 조회 (S&P Global, Dec 24 종가 기준)",
+    "short": "12/15 결제일 기준(12/24 공시), StockAnalysis.com 2026-12-29 조회"
    },
    "price_base": {
     "price": 292.91,
@@ -543,10 +546,10 @@
    "shares_out": 535630000,
    "float": 312190000,
    "short": {
-    "interest": 31420000,
-    "pct_float": 10.06,
-    "pct_shares": 5.87,
-    "days_to_cover": 2.51
+    "interest": 36220000,
+    "pct_float": 11.6,
+    "pct_shares": 6.76,
+    "days_to_cover": 2.92
    },
    "multiples": {
     "pe_ttm": null,
@@ -642,7 +645,7 @@
     "mean": 23.88,
     "rating": "Hold"
    },
-   "earnings_date": "Nov 4, 2026",
+   "earnings_date": "Feb 17, 2027",
    "news": [
     {
      "title": "Figma vs. Synopsys: Which Technology Stock Is a Better Buy for 2027?",
@@ -681,7 +684,8 @@
     "estimates_2026": "StockAnalysis.com /forecast/ (S&P Global 컨센서스)",
     "estimates_out_years": "notes/stocks_manual.json (DeltaScreener=Financial Modeling Prep 컨센서스)",
     "news": "Yahoo Finance 헤드라인 RSS (2026-12-18 수집, 12/27 StockAnalysis에 더 새 소식 없음)",
-    "stats_as_of": "2026-12-27 조회 (S&P Global, Dec 24 종가 기준)"
+    "stats_as_of": "2026-12-27 조회 (S&P Global, Dec 24 종가 기준)",
+    "short": "12/15 결제일 기준(12/24 공시), StockAnalysis.com 2026-12-29 조회"
    },
    "price_base": {
     "price": 14.13,

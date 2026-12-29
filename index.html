@@ -1564,7 +1564,7 @@ const MANUAL = {
     "michPrev": "51.5",
     "inflExp": "3.5%",
     "vix": "23.77",
-    "fg": "49",
+    "fg": "52",
     "gdpnow": "+0.8%",
     "empire": "15.9"
   },
@@ -1649,10 +1649,10 @@ const MANUAL = {
     },
     {
       "cat": "market",
-      "label": "심리 · 12/23",
+      "label": "심리 · 12/28",
       "name": "CNN 공포탐욕지수",
-      "val": "49",
-      "sub": "중립 구간 (전일 44 · 전주 28)"
+      "val": "52",
+      "sub": "중립 구간 (전일 52)"
     }
   ],
   "live": {
@@ -2762,7 +2762,7 @@ const STOCKS_DATA = {"generated_at":"2026-12-18 07:46 KST","generated_iso":"2026
       '<div class="stk-src">' +
         (t.price && t.price.src
           ? '• <b>주가·등락</b>: ' + esc(t.price.src) + ' 종가(' + esc(t.price.close_note || '') + ')로 매일 자동 갱신합니다. 시가총액·EV·배수는 출처 값(' + esc((t.price_base && t.price_base.close_note) || '') + ' 기준)에 새 종가 비율을 곱해 다시 계산했습니다.<br>' +
-            '• <b>공매도·TTM 실적·발행주식수</b>: StockAnalysis.com /statistics/ — ' + esc((t.price_base && t.price_base.close_note) || '') + ' 기준입니다.<br>'
+            '• <b>공매도·TTM 실적·발행주식수</b>: StockAnalysis.com /statistics/ — ' + esc((t.price_base && t.price_base.close_note) || '') + ' 기준입니다.' + (t.sources && t.sources.short ? ' 공매도 잔고는 ' + esc(t.sources.short) + '입니다.' : '') + '<br>'
           : '• <b>시세·배수·공매도·TTM 실적</b>: StockAnalysis.com /statistics/ — ' + esc(t.price && t.price.close_note ? t.price.close_note : '최근 종가') + ' 기준입니다.<br>') +
         '• <b>대차대조표</b>: StockAnalysis.com /financials/balance-sheet/ 최근 분기(또는 최근 회계연도) 기준.<br>' +
         '• <b>2026E 이후 컨센서스</b>: StockAnalysis.com /forecast/(S&P Global) 무료 공개 범위 + DeltaScreener(Financial Modeling Prep) 컨센서스. 무료 피드가 막아 둔 2027~2029년 값은 출처·기준일을 표 아래에 적었습니다.<br>' +
