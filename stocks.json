@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30 12:18 KST",
- "generated_iso": "2026-12-30T12:18:48+09:00",
+ "generated_at": "2026-12-31 07:17 KST",
+ "generated_iso": "2026-12-31T07:17:51+09:00",
  "tickers": {
   "PLTR": {
    "symbol": "PLTR",
@@ -77,19 +77,19 @@
       "is_estimate": true,
       "revenue": 8550000000,
       "eps": 1.71,
-      "analysts": 34,
-      "source": "StockAnalysis.com (2026-12-27 조회)",
-      "as_of": "2026-12-27"
+      "analysts": 35,
+      "source": "StockAnalysis.com (2026-12-30 조회)",
+      "as_of": "2026-12-30"
      },
      {
       "year": 2027,
       "label": "2027E",
       "is_estimate": true,
-      "revenue": 13250000000,
+      "revenue": 13260000000,
       "eps": 2.57,
       "analysts": null,
-      "source": "StockAnalysis.com 예측 요약칸 (2026-12-27 조회, 추정 인원 미표시)",
-      "as_of": "2026-12-27"
+      "source": "StockAnalysis.com 예측 요약칸 (2026-12-30 조회, 추정 인원 미표시)",
+      "as_of": "2026-12-30"
      },
      {
       "year": 2028,
@@ -292,6 +292,12 @@
    "earnings_date": "Dec 17, 2026",
    "news": [
     {
+     "title": "Beijing plans phased, small-scale retaliation against US chip curbs",
+     "publisher": "The Inference (블룸버그 보도 인용)",
+     "date": "2026-12-30",
+     "url": "https://theinference.org/article/china-plans-warning-shots-first-as-us-chip-curbs-become-law-on-january-2"
+    },
+    {
      "title": "Notice of Removal of Designated Chinese Military Company: ChangXin Memory Technologies (CXMT)",
      "publisher": "미 국방부 · Federal Register 공개 열람",
      "date": "2026-12-28",
@@ -314,12 +320,6 @@
      "publisher": "Market Watch",
      "date": "2026-12-26",
      "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0"
-    },
-    {
-     "title": "Trump rules out veto of chip export bill with billions in chipmakers' China sales at stake",
-     "publisher": "StockAnalysis",
-     "date": "2026-12-25",
-     "url": "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/"
     }
    ],
    "sources": {
@@ -327,7 +327,7 @@
     "balance": "StockAnalysis.com /financials/balance-sheet/ (최근 분기·회계연도)",
     "estimates_2026": "StockAnalysis.com /forecast/ (S&P Global 컨센서스)",
     "estimates_out_years": "notes/stocks_manual.json (DeltaScreener=Financial Modeling Prep 컨센서스)",
-    "news": "StockAnalysis.com 종목 뉴스 목록 + 미 국방부 관보 원문 (2026-12-29 확인)",
+    "news": "StockAnalysis.com 종목 뉴스 목록 + 미 국방부 관보 원문 + The Inference (2026-12-31 확인)",
     "stats_as_of": "2026-12-27 조회 (S&P Global, Dec 24 종가 기준)",
     "short": "12/15 결제일 기준(12/24 공시), StockAnalysis.com 2026-12-29 조회"
    },
@@ -421,21 +421,21 @@
       "year": 2026,
       "label": "2026E",
       "is_estimate": true,
-      "revenue": 499610000000,
-      "eps": 12.87,
-      "analysts": 51,
-      "source": "StockAnalysis.com (2026-12-27 조회)",
-      "as_of": "2026-12-27"
+      "revenue": 499620000000,
+      "eps": 12.63,
+      "analysts": 52,
+      "source": "StockAnalysis.com (2026-12-30 조회)",
+      "as_of": "2026-12-30"
      },
      {
       "year": 2027,
       "label": "2027E",
       "is_estimate": true,
-      "revenue": 638940000000,
-      "eps": 15.47,
+      "revenue": 639850000000,
+      "eps": 15.49,
       "analysts": null,
-      "source": "StockAnalysis.com 예측 요약칸 (2026-12-27 조회, 추정 인원 미표시)",
-      "as_of": "2026-12-27"
+      "source": "StockAnalysis.com 예측 요약칸 (2026-12-30 조회, 추정 인원 미표시)",
+      "as_of": "2026-12-30"
      },
      {
       "year": 2028,
