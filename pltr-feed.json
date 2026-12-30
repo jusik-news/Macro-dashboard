@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-30T13:11:01+09:00",
+  "updated_at": "2026-12-30T13:11:14+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "12e67f5cc003",
+      "published_at": "2026-12-30T13:11:14+09:00",
+      "category": "뉴스_메모리",
+      "title": "양쯔메모리(YMTC) 3기 중국산 장비 비중 첫 50% 돌파·창신(CXMT) 12월 장비 3건 투자",
+      "summary": "중국 界面新聞·新浪財經가 광파증권·국원증권 리포트를 인용해 YMTC 3기 공장의 중국산 장비 조달 비중이 처음 50%를 넘었고, CXMT가 12월 들어 翱捷創芯·中興通訊·武漢聯訊에 연이어 투자했다고 보도(증권사 인용 수치, 공식 공시 확인 필요).",
+      "source_url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwiws0922072.shtml"
+    },
     {
       "id": "91334066863b",
       "published_at": "2026-12-30T13:11:01+09:00",
@@ -394,14 +402,6 @@
       "title": "알렉산더 무어 이사 Form 4 매도 (16,000주, 약 $2.87M)",
       "summary": "• 거래 주체: 알렉산더 D. 무어(Alexander D. Moore, 이사)\n• 매도 내역: 2026-12-15 Class A 보통주 16,000주 장내 매도 (가중평균 약 $179.15, 총 약 $2,866,478)\n• 비고: 2025-12-11 체결된 Rule 10b5-1 사전 매매 계획에 따른 매도, 거래 후 보유 1,015,095주",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000028/xslF345X06/wk-form4_1797555703.xml"
-    },
-    {
-      "id": "8dca8c93dc03",
-      "published_at": "2026-12-18T09:07:17+09:00",
-      "category": "슬롯3_GOOGL",
-      "title": "[2026-12-18 슬롯3] GOOGL $279.92…Gemini Live Duplex 1·기업용 Gemini Minis 공개와 미시간대 소비심리 대기",
-      "summary": "GOOGL 마감 $279.92(PE 14.64, fwdPE 20.36). 보고 들으며 동시에 말하는 전이중 AI 모델 Gemini Live Duplex 1·Gemini Live 1과 기업용 Gemini Minis를 공개해 AI Capex 우려를 일부 완화. 추가로 의생명 임베딩 모델 EmbeddingGemma·Google Finance iOS 앱 발표. 오늘 밤(12/18 24:00 KST) 미시간대 소비심리 확정치·경기선행지수 발표 대기. [차트 포인트: PLTR·MU·GOOGL 4개 분기 매출·영업이익, GOOGL OCF($42.3B) vs Capex($51.4B)]",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
     }
   ]
 }
