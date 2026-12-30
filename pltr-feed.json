@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-31T07:34:00+09:00",
+  "updated_at": "2026-12-31T07:34:02+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "4645634630e5",
+      "published_at": "2026-12-31T07:34:02+09:00",
+      "category": "슬롯3_GOOGL",
+      "title": "[2026-12-31] 알파벳 8-K Gemini 4 코드 유출 공시 여파 · GOOGL $282.05(-1.23%) · 보안주 강세",
+      "summary": "알파벳(GOOGL)이 12/24~25 테스트 환경 침입으로 Gemini 4 Hydrogen·Carbon 코드가 탈취된 사건을 8-K로 공시한 데 이어 FT가 FBI 수사 착수를 보도하며 GOOGL 12/30 $282.05(-1.23%) 마감. 유출 코드량과 모델 가중치 포함 여부는 아직 미공개(확인 못 함). 고객·사용자·학습 데이터 유출 흔적은 없다고 발표. 사이버보안 종목은 2거래일 연속 역행 강세(SentinelOne +7.7%, Okta +4.8%, CrowdStrike +3.4%, Palo Alto Networks +3.0%). 빌 애크먼 DEFCON 1 발언 및 PLTR CISO 마이크 로사피오 X 보안 팁 게시와 맞물려 AI 보안 테마 부각.",
+      "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
     {
       "id": "e5aedc084449",
       "published_at": "2026-12-31T07:34:00+09:00",
@@ -50,14 +58,6 @@
       "title": "FBI, 구글 Gemini 4 코드 유출 수사(FT 보도)·가중치 탈취 여부는 미공개",
       "summary": "FT 보도에 따르면 FBI가 구글 Gemini 4 Hydrogen·Carbon 코드 유출 사건을 수사 중(FBI는 확인·부인 거부). 구글은 모델 가중치(weights) 탈취 여부를 아직 공개하지 않았으며, 코드만으로 모델 재구축은 어렵지만 가중치 유출 시 안전장치 우회 위험이 제기됨.",
       "source_url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"
-    },
-    {
-      "id": "76256d9cd657",
-      "published_at": "2026-12-30T07:31:24+09:00",
-      "category": "슬롯3_GOOGL",
-      "title": "2026-12-30 아침취합: GOOGL $285.55(-1.59%)·Gemini 4 Hydrogen/Carbon 코드 유출 공시(8-K)",
-      "summary": "구글이 12/29 SEC 8-K와 공식 블로그에서 12/24~25 직원 자격증명 취약점으로 테스트 환경에 침입한 공격자가 Gemini 4 Hydrogen·Carbon 모델 코드 사본을 탈취했다고 공시. 고객·학습 데이터 접근이나 모델 변조, 차세대 미공개 모델 접근 정황은 없으며 사법당국과 조사 중.",
-      "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
     },
     {
       "id": "176d486ea0d9",
