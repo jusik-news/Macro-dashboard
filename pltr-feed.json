@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-30T07:31:24+09:00",
+  "updated_at": "2026-12-30T13:11:01+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "91334066863b",
+      "published_at": "2026-12-30T13:11:01+09:00",
+      "category": "뉴스_GOOGL",
+      "title": "FBI, 구글 Gemini 4 코드 유출 수사(FT 보도)·가중치 탈취 여부는 미공개",
+      "summary": "FT 보도에 따르면 FBI가 구글 Gemini 4 Hydrogen·Carbon 코드 유출 사건을 수사 중(FBI는 확인·부인 거부). 구글은 모델 가중치(weights) 탈취 여부를 아직 공개하지 않았으며, 코드만으로 모델 재구축은 어렵지만 가중치 유출 시 안전장치 우회 위험이 제기됨.",
+      "source_url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"
+    },
     {
       "id": "76256d9cd657",
       "published_at": "2026-12-30T07:31:24+09:00",
@@ -394,14 +402,6 @@
       "title": "[2026-12-18 슬롯3] GOOGL $279.92…Gemini Live Duplex 1·기업용 Gemini Minis 공개와 미시간대 소비심리 대기",
       "summary": "GOOGL 마감 $279.92(PE 14.64, fwdPE 20.36). 보고 들으며 동시에 말하는 전이중 AI 모델 Gemini Live Duplex 1·Gemini Live 1과 기업용 Gemini Minis를 공개해 AI Capex 우려를 일부 완화. 추가로 의생명 임베딩 모델 EmbeddingGemma·Google Finance iOS 앱 발표. 오늘 밤(12/18 24:00 KST) 미시간대 소비심리 확정치·경기선행지수 발표 대기. [차트 포인트: PLTR·MU·GOOGL 4개 분기 매출·영업이익, GOOGL OCF($42.3B) vs Capex($51.4B)]",
       "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-    },
-    {
-      "id": "466bb94dbee1",
-      "published_at": "2026-12-18T09:07:16+09:00",
-      "category": "슬롯2_메모리",
-      "title": "[2026-12-18 슬롯2·대표블로그] 범용 DRAM($1.98/Gb)이 HBM($1.82/Gb) 추월…마이크론 $636.1억 사상 최대·뉴욕 $250억 투자",
-      "summary": "카운터포인트리서치 기준 이번 분기 범용 DRAM 평균가($1.98/Gb)가 HBM($1.82/Gb)을 상회(내년 베라 루빈 HBM4E 양산 시 재역전 전망). 마이크론(MU $859.81, 시간외 -6% 안팎)은 FQ1-27 매출 $636.1억(+366%)·조정 EPS $39.93로 예상 상회, 2분기 가이던스 $680억·자사주 매입 $360억 증액·2027 HBM 완판·뉴욕 마시 $250억 패키징 공장(울프스피드 $6억 협력 포함) 발표. 반면 미 의회 NDAA 초안에는 수출통제 강화 3개 조항이 추가돼 본토 내재화 기조는 더욱 강화. [차트 포인트: 범용 DRAM vs HBM 가격, 메모리 3사 영업이익률]",
-      "source_url": "https://www.etnews.com/20261218000066"
     }
   ]
 }
