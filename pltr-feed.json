@@ -1,8 +1,16 @@
 {
-  "updated_at": "2027-01-01T07:28:35+09:00",
+  "updated_at": "2027-01-01T07:28:36+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "9e6ca0d9d34b",
+      "published_at": "2027-01-01T07:28:36+09:00",
+      "category": "슬롯2_메모리",
+      "title": "[2027-01-01 슬롯2] MU $680.03(-2.61%) 9거래일 연속 하락·삼성/SK BIS 허가 해 넘길 듯·YMTC IPO 중지",
+      "summary": "12/31(목 ET) MU $680.03(-2.61%, 9거래일 연속 하락), NVDA $134.85(-1.33%), SOX 9,339.92(-1.60%). 한국(12/30): 삼성전자 176,100원(-2.76%), SK하이닉스 1,124,000원(-2.85%). 삼성·SK 중국 공장 2027년 BIS 연간 허가는 12/31 저녁 기준 미발표로 해를 넘길 전망(기존 설비 가동 유지, 장기화 시 부품·수리 건별 허가 전환). 중국 메모리: YMTC 상하이 과창판 330억 위안 IPO 심사 중지(재무자료 유효기간 만료, 北京日報), 레노버 ThinkBook 14 G10이 삼성 대신 CXMT 16GB DDR5·YMTC 512GB SSD 동시 탑재(NewsPim), 애플이 삼성 모바일 D램 약 30% 인상 수용(Investing.com). 대만 工商時報(1/1): 중국 팹 외국 장비·부품 의존 및 S.6088 다자 통제 압박 지속. 鉅亨網(12/31): 한·중 NAND 전략 분화로 YMTC에 성숙·소비자급 공간 제공 전망.",
+      "source_url": "https://www.yna.co.kr/view/AKR20261231123500003"
+    },
     {
       "id": "2c4af3142672",
       "published_at": "2027-01-01T07:28:35+09:00",
@@ -394,14 +402,6 @@
       "title": "[12/22 GOOGL] 이탈리아 경쟁당국(AGCM) 제미나이 구독·사용량 한도 조사 착수 (+ 미 육군 클라우드 증액)",
       "summary": "GOOGL $290.16 (+2.72%). 이탈리아 경쟁당국(AGCM)이 12/21 구글의 제미나이 등 구독형 AI 서비스 사용량 한도 안내 불명확성 및 컴퓨팅 자원 기반 한도 산정 일방 변경 혐의 조사에 착수함(MS Xbox Game Pass 조사도 병행). 전날 저녁에는 미 육군이 JWCC 구글 클라우드 계약을 약 $396M 증액(누적 $443M)한 소식이 보도됨.",
       "source_url": "https://en.agcm.it/en/media/press-releases/2026/12/PS13224-PS13238"
-    },
-    {
-      "id": "9513b0a82b70",
-      "published_at": "2026-12-21T20:21:12+09:00",
-      "category": "[PLTR 주요외신]",
-      "title": "로이터, 美 ICE 실시간 표적화 확대와 팔란티어 2.4억 달러 계약·의회 감시 강화 조명",
-      "summary": "로이터는 미국 이민세관단속국(ICE)이 2025년 이후 팔란티어에 '고급 사건 관리(case management) 기술' 명목으로 2억 4,000만 달러 이상을 발주하는 등 데이터·감시 도구를 대폭 확충해 실시간 단속('live targeting')에 나서고 있다고 보도했습니다. 다만 위법 체포 논란과 함께 내년 1월 민주당이 하원을 장악하면 팔란티어를 포함한 국토안보부(DHS) 계약 기업들에 대한 의회의 조사·감시가 한층 거세질 전망이라고 짚었습니다.",
-      "source_url": "https://www.reuters.com/legal/government/target-lists-live-targeting-ices-intelligence-expansion-reshapes-enforcement-2026-12-21/"
     }
   ]
 }
