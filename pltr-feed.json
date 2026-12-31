@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-31T20:12:18+09:00",
+  "updated_at": "2026-12-31T23:12:03+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "ed8c725e4440",
+      "published_at": "2026-12-31T23:12:03+09:00",
+      "category": "뉴스_GOOGL",
+      "title": "[GOOGL·AI 보안] 앤스로픽, 구글 Gemini 4 해킹 직후 유사 침입 차단·2027 보안 최우선 선언",
+      "summary": "구글 Gemini 4 코드 유출 직후 앤스로픽도 유사 해킹 시도를 탐지·차단(소스코드·고객 데이터·모델 가중치 피해 없음). 다리오 아모데이 CEO는 개발 속도 둔화를 감수하고 2027년 보안 투자를 대폭 확대하겠다고 발표(AFP·Reuters/The Hacker News). 구글 건과 동일 공격자 여부는 미확인.",
+      "source_url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+    },
     {
       "id": "043d01be7b31",
       "published_at": "2026-12-31T20:12:18+09:00",
@@ -394,14 +402,6 @@
       "title": "[12/21 슬롯2 · 메모리/MU] 삼성 올해 영업익 70% 범용 D램·HBM 7%…2028년 수급 논쟁 가열",
       "summary": "MU $806.37(12/18 마감), 월가 목표가 하향(모간스탠리 $1,000·니덤 $1,100·TD코웬 $1,200·프리덤 $1,250, 매수 유지). 키움증권은 올해 삼성전자 영업익 70%가 범용 D램, HBM은 7%지만 하락기 안전판(2028년 63%)이 될 것으로 분석. 마이크론·KB증권은 2028년 이후도 부족 지속을, 골드만삭스·트렌드포스는 공급과잉 전환을 경계했고 SK하이닉스는 모바일 낸드 유지를 택했습니다.",
       "source_url": "https://www.yna.co.kr/view/AKR20261219030100003"
-    },
-    {
-      "id": "e4836db833a2",
-      "published_at": "2026-12-21T09:02:57+09:00",
-      "category": "슬롯3_GOOGL",
-      "title": "[12/21 슬롯3 · GOOGL] JCB와 AI 쇼핑·결제 플랫폼 합의 및 첫 EU 세무보고서 공개",
-      "summary": "GOOGL $282.49(12/18 마감). 일본 JCB와 구글 클라우드가 AP2 기반 AI 쇼핑·결제 공통 플랫폼 개발에 기본 합의(2027회계연도 실증). 한편 알파벳은 첫 EU 국가별 세무보고서를 공개해 유럽 매출 1,010억 달러·아일랜드 외 EU 법인세 3.62억 달러를 기록했습니다.",
-      "source_url": "https://www.newspim.com/news/view/20261221000038"
     }
   ]
 }
