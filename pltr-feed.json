@@ -1,8 +1,16 @@
 {
-  "updated_at": "2027-01-02T07:26:55+09:00",
+  "updated_at": "2027-01-02T07:26:57+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "029758e609fb",
+      "published_at": "2027-01-02T07:26:57+09:00",
+      "category": "슬롯2_메모리",
+      "title": "[2027-01-02] 삼성·SK 중국 공장 BIS 연간 허가 공백 · YMTC IPO 절차적 중지 · 12월 수출 +258.5%",
+      "summary": "삼성·SK 중국 공장 2026년분 BIS 연간 허가가 12/31 만료된 뒤 1/2 07:23 현재까지 2027년 갱신 발표가 없다(기존 설비 가동 지속, 통제 장비·부품 건별 심사 전환). MU 12/31 마감 $680.03(-2.61%, 9거래일 연속 하락), 1/1 HBM 가격 재설정 시작(FY27E P/E 3.9배·총이익률 1Q27 86.7% vs TTM 84.64% 병기). 한국 12월 반도체 수출 744.5억$(+258.5%, 조업일수 24.0일). YMTC 과창판 330억 위안 IPO 중지는 2026-03-31 재무자료 만료에 따른 절차적 중단(2025 매출 631.8억·순이익 142.1억 위안).",
+      "source_url": "https://kivorent.news/stories/samsung-sk-hynix-china-fab-licences-lapse-2027"
+    },
     {
       "id": "c1bafafedf36",
       "published_at": "2027-01-02T07:26:55+09:00",
@@ -394,14 +402,6 @@
       "title": "[12/23 아침] MU $773.91(-3.26%) · SK하이닉스 실리콘밸리 AI 테스트베드·인디애나 대기허가 초안·프로브카드 국산화",
       "summary": "MU 마감가 $773.91(-3.26%), 미 의회 대중 반도체 수출 통제 법안 및 AI 반도체 동반 약세(NVDA -4.6%, AMD -5.8%). [SK하이닉스] ①산호세 남부 SK AI 테스트베드(1~5MW급 AI 데이터센터 실증) 개보수 착수(08:00 발송) ②美 인디애나 웨스트라피엣 HBM 공장 대기허가(FESOP 157-50020-00503) 초안 공개·30일 의견수렴(12/21~1/20)(08:35 발송) ③미국 의존도 80%+ HBM용 프로브카드 국산화(티에스이·마이크로투나노·피엠티 퀄테스트, 2028년 본격 양산 전망).",
       "source_url": "https://www.in.gov/idem/public-notices/public-notices-all-regions/"
-    },
-    {
-      "id": "61353fc037db",
-      "published_at": "2026-12-23T09:04:20+09:00",
-      "category": "슬롯3_GOOGL",
-      "title": "[12/23 아침] GOOGL $289.92(-0.08%) · GM 온스타 제미나이 AI 비서 협력·딥마인드 보안 에이전트",
-      "summary": "마감가 $289.92(-0.08%). [공식발표] 구글 클라우드·GM, 2027 캐딜락 리릭(LYRIQ)부터 GCX 차량용 에이전트·제미나이 프론티어 모델 기반 온스타 AI 비서 탑재(2027년 전 차종 확대). [보안] 구글 딥마인드, 프롬프트 인젝션 3배 감소 실시간 보안 감독 에이전트 공개. [참고] 제미나이 스파크 12/23 신규 섹션은 아직 미갱신 상태(12/22 13:37 KST판 기준).",
-      "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/"
     }
   ]
 }
