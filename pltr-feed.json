@@ -1,8 +1,16 @@
 {
-  "updated_at": "2027-01-02T07:26:57+09:00",
+  "updated_at": "2027-01-02T07:26:58+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "fd8cce406cc0",
+      "published_at": "2027-01-02T07:26:58+09:00",
+      "category": "슬롯3_GOOGL",
+      "title": "[2027-01-02] GOOGL 12/31 종가 $281.25(-0.28%) 확정 · Gemini Flash API 2배 인상 · Neon 2 포착",
+      "summary": "12/31 최종 종가는 $281.25(-0.28%, 듀엣 야후·구글 금융 확인 확정값; 제미나이 원고 $280.87/-0.42%와 불일치 주의). 1/1부로 Gemini 3.6·3.7·3.8 Flash 유료 API 표준 요금이 2배 인상($0.75/$3.75→$1.50/$7.50)됐고, Sashiko 설계 문서(12/28)에서 미출시 Gemini 4 Neon 2가 리눅스 커널 미수정 교착 상태를 탐지한 것이 확인됐다(출시일·가격 미정, CVE 없음).",
+      "source_url": "https://cybersecuritynews.com/gemini-4-neon-2/"
+    },
     {
       "id": "029758e609fb",
       "published_at": "2027-01-02T07:26:57+09:00",
@@ -18,14 +26,6 @@
       "title": "[2027-01-02] PLTR 육군 NGC2 최대 $9.26억 공개(집행 $9.3M) · ECMA/CVSA/구리 15% 동시 발효",
       "summary": "미국 신정 휴장(1/1) 기준 직전 정규장 12/31 마감 PLTR $210.54(-1.12%), S&P 500 7,265.61, 10년물 5.20%. 미 국방부 90일 지연 공개로 육군 NGC2 5년 최대 $926.15M 과업(W9128Z27FA002, 10/2 체결, 현재 기간 $45.5M, 집행 약정 $9.3M)이 확인됐다. 1/1 ECMA(S.6088)·중국차 금지(CVSA)·정제 구리 15% 관세가 동시 발효됐고 중국 공식 보복은 아직 없으며 1/10 희토류 유예 만료가 다음 시험대다. 거시 as_of 1/1: WALCL 6.75조$, TGA 8,994억$, 역레포 222.8억$, HY 3.56%p, 10Y-2Y 0.23%p.",
       "source_url": "https://orangeslices.ai/palantir-awarded-926m-u-s-army-ngc2-product-delivery-task/"
-    },
-    {
-      "id": "1a4323828e1f",
-      "published_at": "2027-01-01T23:06:57+09:00",
-      "category": "뉴스_GOOGL",
-      "title": "[GOOGL] 미출시 모델 Gemini 4 Neon 2, 리눅스 커널 미수정 교착 상태 탐지",
-      "summary": "Sashiko 설계 문서(12/28)에서 미출시 gemini-4-neon-2-high가 리눅스 커밋 14건 블라인드 테스트 중 인텔 오디오 드라이버(CATPT) 미수정 교착 상태를 탐지한 것이 확인됐다(출시일·가격 미정, CVE 없음, 비교 테스트 미실시).",
-      "source_url": "https://cybersecuritynews.com/gemini-4-neon-2/"
     },
     {
       "id": "298ef288c471",
