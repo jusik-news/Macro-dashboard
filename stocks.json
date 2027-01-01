@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31 12:18 KST",
- "generated_iso": "2026-12-31T12:18:43+09:00",
+ "generated_at": "2027-01-01 11:50 KST",
+ "generated_iso": "2027-01-01T11:50:12+09:00",
  "tickers": {
   "PLTR": {
    "symbol": "PLTR",
@@ -10,15 +10,15 @@
    "fiscal_note": "12월 결산",
    "note": null,
    "price": {
-    "value": 212.92,
-    "change_abs": 4.39,
-    "change_pct": 2.11,
-    "close_note": "Dec 30, 2026",
-    "close_date": "2026-12-30",
+    "value": 210.54,
+    "change_abs": -2.38,
+    "change_pct": -1.12,
+    "close_note": "Dec 31, 2026",
+    "close_date": "2026-12-31",
     "src": "Nasdaq"
    },
-   "market_cap": 513029190000.0,
-   "enterprise_value": 502689190000.0,
+   "market_cap": 507294590000.0,
+   "enterprise_value": 496954590000.0,
    "shares_out": 2410000000,
    "float": 2120000000,
    "short": {
@@ -28,13 +28,13 @@
     "days_to_cover": 2.53
    },
    "multiples": {
-    "pe_ttm": 149.99,
-    "pe_fwd": 92.36,
-    "ps": 70.39,
-    "ps_fwd": 42.83,
-    "pb": 45.68,
-    "peg": 1.56,
-    "p_fcf": 126.55
+    "pe_ttm": 148.32,
+    "pe_fwd": 91.33,
+    "ps": 69.61,
+    "ps_fwd": 42.35,
+    "pb": 45.17,
+    "peg": 1.55,
+    "p_fcf": 125.13
    },
    "ttm": {
     "revenue": 7290000000,
@@ -188,15 +188,15 @@
    "fiscal_note": "8월 결산 — FY2027E는 2027년 8월 마감 회계연도",
    "note": null,
    "price": {
-    "value": 698.22,
-    "change_abs": -14.13,
-    "change_pct": -1.98,
-    "close_note": "Dec 30, 2026",
-    "close_date": "2026-12-30",
+    "value": 680.03,
+    "change_abs": -18.19,
+    "change_pct": -2.61,
+    "close_note": "Dec 31, 2026",
+    "close_date": "2026-12-31",
     "src": "Nasdaq"
    },
-   "market_cap": 789443520000.0,
-   "enterprise_value": 671543520000.0,
+   "market_cap": 768876970000.0,
+   "enterprise_value": 650976970000.0,
    "shares_out": 1130000000,
    "float": 1130000000,
    "short": {
@@ -206,13 +206,13 @@
     "days_to_cover": 0.67
    },
    "multiples": {
-    "pe_ttm": 6.3,
-    "pe_fwd": 3.63,
-    "ps": 4.31,
-    "ps_fwd": 2.66,
-    "pb": 4.3,
-    "peg": 0.06,
-    "p_fcf": 8.68
+    "pe_ttm": 6.14,
+    "pe_fwd": 3.53,
+    "ps": 4.2,
+    "ps_fwd": 2.59,
+    "pb": 4.19,
+    "peg": 0.05,
+    "p_fcf": 8.45
    },
    "ttm": {
     "revenue": 183160000000,
@@ -356,15 +356,15 @@
    "fiscal_note": "12월 결산",
    "note": null,
    "price": {
-    "value": 282.05,
-    "change_abs": -3.5,
-    "change_pct": -1.23,
-    "close_note": "Dec 30, 2026",
-    "close_date": "2026-12-30",
+    "value": 281.25,
+    "change_abs": -0.8,
+    "change_pct": -0.28,
+    "close_note": "Dec 31, 2026",
+    "close_date": "2026-12-31",
     "src": "Nasdaq"
    },
-   "market_cap": 3466525550000.0,
-   "enterprise_value": 3356525550000.0,
+   "market_cap": 3456693180000.0,
+   "enterprise_value": 3346693180000.0,
    "shares_out": 12290000000,
    "float": 10950000000,
    "short": {
@@ -374,13 +374,13 @@
     "days_to_cover": 2.35
    },
    "multiples": {
-    "pe_ttm": 14.75,
-    "pe_fwd": 20.46,
-    "ps": 7.36,
-    "ps_fwd": 5.79,
-    "pb": 5.26,
-    "peg": 1.17,
-    "p_fcf": 175.6
+    "pe_ttm": 14.71,
+    "pe_fwd": 20.4,
+    "ps": 7.34,
+    "ps_fwd": 5.77,
+    "pb": 5.24,
+    "peg": 1.16,
+    "p_fcf": 175.1
    },
    "ttm": {
     "revenue": 471100000000,
@@ -534,15 +534,15 @@
    "fiscal_note": "12월 결산 — 2025년 상장",
    "note": null,
    "price": {
-    "value": 13.89,
-    "change_abs": -0.22,
-    "change_pct": -1.56,
-    "close_note": "Dec 30, 2026",
-    "close_date": "2026-12-30",
+    "value": 13.69,
+    "change_abs": -0.2,
+    "change_pct": -1.44,
+    "close_note": "Dec 31, 2026",
+    "close_date": "2026-12-31",
     "src": "Nasdaq"
    },
-   "market_cap": 7441420000.0,
-   "enterprise_value": 5821420000.0,
+   "market_cap": 7334270000.0,
+   "enterprise_value": 5714270000.0,
    "shares_out": 535630000,
    "float": 312190000,
    "short": {
@@ -553,12 +553,12 @@
    },
    "multiples": {
     "pe_ttm": null,
-    "pe_fwd": 40.47,
-    "ps": 5.32,
-    "ps_fwd": 4.22,
-    "pb": 4.82,
-    "peg": 2.14,
-    "p_fcf": 33.16
+    "pe_fwd": 39.89,
+    "ps": 5.24,
+    "ps_fwd": 4.16,
+    "pb": 4.75,
+    "peg": 2.11,
+    "p_fcf": 32.68
    },
    "ttm": {
     "revenue": 1400000000,
@@ -705,5 +705,5 @@
    }
   }
  },
- "prices_as_of": "2026-12-30"
+ "prices_as_of": "2026-12-31"
 }
