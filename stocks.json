@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01 11:50 KST",
- "generated_iso": "2027-01-01T11:50:12+09:00",
+ "generated_at": "2027-01-02 07:17 KST",
+ "generated_iso": "2027-01-02T07:17:09+09:00",
  "tickers": {
   "PLTR": {
    "symbol": "PLTR",
@@ -470,6 +470,18 @@
    "earnings_date": "Feb 3, 2027",
    "news": [
     {
+     "title": "Judge Rejects Google, Meta, TikTok Bid to Block California Youth Social Media Law",
+     "publisher": "GV Wire (로이터 보도)",
+     "date": "2026-12-30",
+     "url": "https://gvwire.com/2026/12/30/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law/"
+    },
+    {
+     "title": "Alphabet 8-K: attacker copied code from two Gemini models (material cybersecurity incident)",
+     "publisher": "SEC (Alphabet 8-K)",
+     "date": "2026-12-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
+    },
+    {
      "title": "Alphabet (Google) (GOOGL) DeepMind Restricts 2 Gemini Models Over Cryptanalysis Risk",
      "publisher": "COINOTAG",
      "date": "2026-12-28",
@@ -486,18 +498,6 @@
      "publisher": "WSJ",
      "date": "2026-12-26",
      "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826"
-    },
-    {
-     "title": "Baird Names Alphabet a ‘Best Idea’ for 2027, Says Microsoft Concerns Are ‘Likely Overdone’",
-     "publisher": "TipRanks",
-     "date": "2026-12-25",
-     "url": "https://www.tipranks.com/news/baird-names-alphabet-a-best-idea-for-2027-says-microsoft-concerns-are-overdone"
-    },
-    {
-     "title": "Google's A.I. Agent Has Arrived.",
-     "publisher": "NYTimes",
-     "date": "2026-12-23",
-     "url": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html"
     }
    ],
    "sources": {
@@ -505,7 +505,7 @@
     "balance": "StockAnalysis.com /financials/balance-sheet/ (최근 분기·회계연도)",
     "estimates_2026": "StockAnalysis.com /forecast/ (S&P Global 컨센서스)",
     "estimates_out_years": "notes/stocks_manual.json (DeltaScreener=Financial Modeling Prep 컨센서스)",
-    "news": "StockAnalysis.com 종목 뉴스 목록 (12/27) + COINOTAG (2026-12-29 확인)",
+    "news": "StockAnalysis.com 종목 뉴스 목록 (12/27) + COINOTAG + SEC 공시 + GV Wire (2027-01-02 확인)",
     "stats_as_of": "2026-12-27 조회 (S&P Global, Dec 24 종가 기준)",
     "short": "12/15 결제일 기준(12/24 공시), StockAnalysis.com 2026-12-29 조회"
    },
