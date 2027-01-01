@@ -1,8 +1,16 @@
 {
-  "updated_at": "2027-01-01T13:06:59+09:00",
+  "updated_at": "2027-01-01T23:06:57+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "1a4323828e1f",
+      "published_at": "2027-01-01T23:06:57+09:00",
+      "category": "뉴스_GOOGL",
+      "title": "[GOOGL] 미출시 모델 Gemini 4 Neon 2, 리눅스 커널 미수정 교착 상태 탐지",
+      "summary": "Sashiko 설계 문서(12/28)에서 미출시 gemini-4-neon-2-high가 리눅스 커밋 14건 블라인드 테스트 중 인텔 오디오 드라이버(CATPT) 미수정 교착 상태를 탐지한 것이 확인됐다(출시일·가격 미정, CVE 없음, 비교 테스트 미실시).",
+      "source_url": "https://cybersecuritynews.com/gemini-4-neon-2/"
+    },
     {
       "id": "298ef288c471",
       "published_at": "2027-01-01T13:06:59+09:00",
@@ -394,14 +402,6 @@
       "title": "Form 4 — CFO 데이비드 글레이저 스톡옵션 9,000주 행사·매도",
       "summary": "2026-09-16 체결된 Rule 10b5-1 사전 계획에 따라 2026-12-17 스톡옵션 9,000주(행사가 $4.72) 행사 후 전량 장내 매도($187.12, 총 약 168만 달러). 보유 보통주 638,671주는 변동 없고 잔여 스톡옵션 205,487주.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1321655/000182394026000016/xslF345X06/wk-form4_1797901421.xml"
-    },
-    {
-      "id": "6a35eb073642",
-      "published_at": "2026-12-22T09:11:46+09:00",
-      "category": "슬롯1_PLTR거시",
-      "title": "[12/22 거시·PLTR] 과열형 리플레이션(실제 둔화기·긴축) 속 10Y 4.98%, Yorkville Ives 2027 최선호주 PLTR 선정",
-      "summary": "S&P500 7,349.16(+0.66%), 나스닥 25,017.28(+0.52%), VIX 17.00, 10Y 4.98%(실시간 5.01%), 실질금리 2.84%, BEI 2.15%, DXY 106.15, USD/KRW 1,334.48원, WTI $81.82. 2×2 표상 과열형 리플레이션이나 고금리·CCC 13.49%p 부담의 실제 둔화기(긴축). PLTR $207.04(+1.36%). Yorkville Ives(댄 아이브스)가 2027년 AI 최선호주 5선(MSFT·PLTR·AAPL·CRWD·AMZN)에 PLTR 선정. 전날 로이터는 ICE 2.4억 달러+ 발주 및 의회 감시 강화를 보도. (제미나이 스파크 12/22 신규 섹션은 아직 미업로드)",
-      "source_url": "https://www.tipranks.com/news/yorkville-ives-names-5-tech-stocks-to-buy-for-2027-sees-3-trillion-ai-wave-ahead"
     }
   ]
 }
