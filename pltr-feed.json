@@ -1,8 +1,16 @@
 {
-  "updated_at": "2027-01-02T07:26:58+09:00",
+  "updated_at": "2027-01-02T13:04:43+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "5fd141a12b09",
+      "published_at": "2027-01-02T13:04:43+09:00",
+      "category": "뉴스_GOOGL",
+      "title": "[GOOGL] 뉴욕주 AI 안전법 RAISE Act 1/1 발효 — 중대 사고 72시간 내 보고 의무",
+      "summary": "뉴욕주 RAISE Act가 2027-01-01 발효되며 Google LLC를 포함해 앤스로픽·메타·MS·오픈AI·SpaceX SI 등 6곳이 대규모 프론티어 개발사로 등록했다. 중대 안전사고 시 72시간 내 DIGIT 보고(인명 위험 시 24시간), 신규 모델 투명성 보고·분기 위험평가 의무가 부과되며 위반 시 최초 최대 $1M·재범 $3M 벌금이다.",
+      "source_url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+    },
     {
       "id": "fd8cce406cc0",
       "published_at": "2027-01-02T07:26:58+09:00",
@@ -394,14 +402,6 @@
       "title": "[12/23 아침] S&P500 -0.42%·나스닥 -1.08% · 대중 칩 통제·유가 +3% · PLTR $205.75(-0.62%)",
       "summary": "국면: 2×2 과열형 리플레이션 / 경기순환 둔화기(긴축). 기준금리 4.00~4.25%. 지표: S&P500 7,318.07(-0.42%), 나스닥 24,745.98(-1.08%), VIX 17.35(+2.06%), 10Y 5.01%(FRED 5.02%), 2Y 4.85%(FRED 4.86%), DXY 106.13, USD/KRW 1,337.08, WTI $84.32(+2.90%, 브렌트 $93.90 +3.6%). 이슈: 미 하원 대중 반도체 수출 통제 법안 통과·S&P 엔비디아 AA- 강등·호르무즈 유조선 피격 및 후티 사우디 공격. PLTR $205.75(-0.62%), 블룸버그 NATO AI 표적 식별 실험 내 경쟁·신뢰 이슈 보도. 오늘 22:30 KST 美 11월 PCE·Q3 GDP 3차 확정치 발표(12/24 조기폐장·12/25 휴장). 제미나이 스파크 12/23 섹션 미갱신(12/22 13:37 KST판 기준).",
       "source_url": "https://jusik-news.github.io/Macro-dashboard/"
-    },
-    {
-      "id": "358c1dfb5090",
-      "published_at": "2026-12-23T09:04:21+09:00",
-      "category": "슬롯2_메모리",
-      "title": "[12/23 아침] MU $773.91(-3.26%) · SK하이닉스 실리콘밸리 AI 테스트베드·인디애나 대기허가 초안·프로브카드 국산화",
-      "summary": "MU 마감가 $773.91(-3.26%), 미 의회 대중 반도체 수출 통제 법안 및 AI 반도체 동반 약세(NVDA -4.6%, AMD -5.8%). [SK하이닉스] ①산호세 남부 SK AI 테스트베드(1~5MW급 AI 데이터센터 실증) 개보수 착수(08:00 발송) ②美 인디애나 웨스트라피엣 HBM 공장 대기허가(FESOP 157-50020-00503) 초안 공개·30일 의견수렴(12/21~1/20)(08:35 발송) ③미국 의존도 80%+ HBM용 프로브카드 국산화(티에스이·마이크로투나노·피엠티 퀄테스트, 2028년 본격 양산 전망).",
-      "source_url": "https://www.in.gov/idem/public-notices/public-notices-all-regions/"
     }
   ]
 }
