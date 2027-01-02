@@ -1,8 +1,16 @@
 {
-  "updated_at": "2027-01-02T13:04:43+09:00",
+  "updated_at": "2027-01-02T13:04:44+09:00",
   "ticker": "PLTR",
   "description": "Palantir (PLTR) latest filings, contracts, and news summaries",
   "items": [
+    {
+      "id": "4450b4aa31ef",
+      "published_at": "2027-01-02T13:04:44+09:00",
+      "category": "뉴스_PLTR",
+      "title": "[PLTR·GOOGL] 앤스로픽 Opus 5.6 무보관(ZDR) 자동 승계 종료 — 팔란티어 호출 차단 보도",
+      "summary": "Claude Opus 5.6(12/21 출시)이 기본 30일 데이터 보관 대상(Covered Models)에 포함돼 ZDR 고객은 API 400·구글 클라우드 403 오류가 발생한다. The Information 인용 보도(OfficeChai)에 따르면 팔란티어는 ZDR 보장 없는 모델 호출을 차단해 Opus 5.6 제공이 사실상 막힌 상태다(앤스로픽 공식 확인 없음).",
+      "source_url": "https://officechai.com/ai/anthropic-ends-automatic-zero-data-retention-on-claude-opus-5-6-some-enterprise-customers-say-they-cant-use-it/"
+    },
     {
       "id": "5fd141a12b09",
       "published_at": "2027-01-02T13:04:43+09:00",
@@ -394,14 +402,6 @@
       "title": "[2026-12-24 09:00 KST] GOOGL 미시간 1GW 데이터센터 공사 재개·구글 HBM 수요 33.3% 전망",
       "summary": "마감가 $289.42(-0.26%). [밤사이 신규] 미 미시간주 웨인 카운티, 구글 1GW 데이터센터(Project Cannoli, 5개 동·80만 sq ft) 공사 중단 명령 해제(11/20 중단→12/21 인허가 완료→12/23 재개 승인). [전일 주요] CPUC 산하 CPED 웨이모 미성년자 탑승 위반 387건 $2.5M 과징금 제안(2027-02-04 표결), 디지타임스 리서치 2027년 글로벌 HBM 비트 수요 비중 구글 33.3% 전망(엔비디아 38.6%, 합산 71.9%). 신규 자사 SEC 공시 없음. (참고: 제미나이 스파크 문서는 2026-12-23 09:33 KST판 기준 최신)",
       "source_url": "https://constructionsentinel.com/news/wayne-county-google-data-center-resume/"
-    },
-    {
-      "id": "6e0576008687",
-      "published_at": "2026-12-23T09:04:23+09:00",
-      "category": "슬롯1_PLTR거시",
-      "title": "[12/23 아침] S&P500 -0.42%·나스닥 -1.08% · 대중 칩 통제·유가 +3% · PLTR $205.75(-0.62%)",
-      "summary": "국면: 2×2 과열형 리플레이션 / 경기순환 둔화기(긴축). 기준금리 4.00~4.25%. 지표: S&P500 7,318.07(-0.42%), 나스닥 24,745.98(-1.08%), VIX 17.35(+2.06%), 10Y 5.01%(FRED 5.02%), 2Y 4.85%(FRED 4.86%), DXY 106.13, USD/KRW 1,337.08, WTI $84.32(+2.90%, 브렌트 $93.90 +3.6%). 이슈: 미 하원 대중 반도체 수출 통제 법안 통과·S&P 엔비디아 AA- 강등·호르무즈 유조선 피격 및 후티 사우디 공격. PLTR $205.75(-0.62%), 블룸버그 NATO AI 표적 식별 실험 내 경쟁·신뢰 이슈 보도. 오늘 22:30 KST 美 11월 PCE·Q3 GDP 3차 확정치 발표(12/24 조기폐장·12/25 휴장). 제미나이 스파크 12/23 섹션 미갱신(12/22 13:37 KST판 기준).",
-      "source_url": "https://jusik-news.github.io/Macro-dashboard/"
     }
   ]
 }
